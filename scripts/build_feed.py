@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Build one podcast RSS feed per show folder in episodes/, plus a combined feed.
+"""Build one podcast RSS feed per show folder in episodes/.
 
 Usage: build_feed.py <base_url> <output_dir>
 
 - Each show in SHOWS gets <folder>.xml from the files in episodes/<folder>/.
-- feed.xml is the original combined feed: every episode from every show.
 - Each file's GUID and web address come from its filename, not its folder, so
   moving a file between shows never changes the episode's identity. Filenames
   must therefore be unique across all the shows.
@@ -34,8 +33,6 @@ SHOWS = {  # folder in episodes/ -> (title, description)
         "Revised for Clarity", "Articles from revisedforclarity.com."),
     "custom-books": ("Custom Books", "Custom books and other narrations."),
 }
-COMBINED_TITLE = "Claude Audio"
-COMBINED_DESCRIPTION = "Personal narrations."
 FEED_AUTHOR = "John"
 EPISODES_DIR = Path("episodes")
 AUDIO_TYPES = {
@@ -156,9 +153,7 @@ def main() -> int:
         shows[show].append(load_episode(p, base_url))
         shutil.copy2(p, out_eps / p.name)
 
-    everything = [e for episodes in shows.values() for e in episodes]
     feeds = [(f"{name}.xml", *SHOWS[name], shows[name]) for name in SHOWS]
-    feeds.append(("feed.xml", COMBINED_TITLE, COMBINED_DESCRIPTION, everything))
 
     links = []
     for filename, title, description, episodes in feeds:

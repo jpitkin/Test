@@ -9,9 +9,6 @@ show's podcast feed.
 | Revised for Clarity | `episodes/revised-for-clarity/` | `https://jpitkin.github.io/Test/revised-for-clarity.xml` |
 | Custom Books | `episodes/custom-books/` | `https://jpitkin.github.io/Test/custom-books.xml` |
 
-`https://jpitkin.github.io/Test/feed.xml` is the original "Claude Audio" feed.
-It still carries every episode from all three shows.
-
 - Add an episode: upload a file to the show's folder (web upload or `git push`).
   The feeds rebuild automatically in a minute or two.
 - Move an episode to another show: move the file to that show's folder.
