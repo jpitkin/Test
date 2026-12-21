@@ -1,14 +1,28 @@
-# Audio feed
+# Audio feeds
 
-Any audio file placed in `episodes/` becomes an episode in a podcast feed.
+Any audio file placed in one of the show folders becomes an episode in that
+show's podcast feed.
 
-- Feed URL: `https://jpitkin.github.io/Test/feed.xml`
-- Add an episode: upload a file to `episodes/` (web upload or `git push`).
-  The feed rebuilds automatically in a minute or two.
-- Remove an episode: delete the file from `episodes/`.
+| Show | Folder | Feed address |
+| --- | --- | --- |
+| Today I Will | `episodes/today-i-will/` | `https://jpitkin.github.io/Test/today-i-will.xml` |
+| Revised for Clarity | `episodes/revised-for-clarity/` | `https://jpitkin.github.io/Test/revised-for-clarity.xml` |
+| Custom Books | `episodes/custom-books/` | `https://jpitkin.github.io/Test/custom-books.xml` |
+
+`https://jpitkin.github.io/Test/feed.xml` is the original "Claude Audio" feed.
+It still carries every episode from all three shows.
+
+- Add an episode: upload a file to the show's folder (web upload or `git push`).
+  The feeds rebuild automatically in a minute or two.
+- Move an episode to another show: move the file to that show's folder.
+- Remove an episode: delete the file.
+
+A file placed directly in `episodes/`, or with the same name as one in another
+show, stops the build, and the published feeds stay as they were.
 
 Do not rename a file after it has been published: the episode ID is based on
 the filename, so a rename makes it look like a new episode and loses its
 playback position.
 
-The repository and the published files are public.
+The repository and the published files are public. GitHub Pages allows 1 GB in
+total.
