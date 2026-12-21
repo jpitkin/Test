@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
-"""Build a podcast RSS feed from every audio file in episodes/.
+"""Build one podcast RSS feed per show folder in episodes/, plus a combined feed.
 
 Usage: build_feed.py <base_url> <output_dir>
 
-- Each file's GUID is derived from its filename, so adding a new file
-  never changes the identity of existing episodes.
+- Each show in SHOWS gets <folder>.xml from the files in episodes/<folder>/.
+- feed.xml is the original combined feed: every episode from every show.
+- Each file's GUID and web address come from its filename, not its folder, so
+  moving a file between shows never changes the episode's identity. Filenames
+  must therefore be unique across all the shows.
 - Each file's publish date is the date it was first committed to git,
-  so dates stay stable too. (Needs a full clone: fetch-depth 0.)
+  so dates stay stable too, even after a move. (Needs a full clone:
+  fetch-depth 0.)
 - Title comes from the ID3 title tag if present, else the filename.
 """
 import hashlib
@@ -24,8 +28,14 @@ try:
 except ImportError:  # feed still works without durations/tags
     MutagenFile = None
 
-FEED_TITLE = "Claude Audio"
-FEED_DESCRIPTION = "Personal narrations."
+SHOWS = {  # folder in episodes/ -> (title, description)
+    "today-i-will": ("Today I Will", "Short books from Today I Will."),
+    "revised-for-clarity": (
+        "Revised for Clarity", "Articles from revisedforclarity.com."),
+    "custom-books": ("Custom Books", "Custom books and other narrations."),
+}
+COMBINED_TITLE = "Claude Audio"
+COMBINED_DESCRIPTION = "Personal narrations."
 FEED_AUTHOR = "John"
 EPISODES_DIR = Path("episodes")
 AUDIO_TYPES = {
@@ -42,7 +52,8 @@ def first_commit_date(path: Path) -> datetime:
     """Date the file was first added to git; falls back to file mtime."""
     try:
         out = subprocess.run(
-            ["git", "log", "--diff-filter=A", "--format=%aI", "--", str(path)],
+            ["git", "log", "--follow", "-M100%", "--diff-filter=A",
+             "--format=%aI", "--", str(path)],
             capture_output=True, text=True, check=True,
         ).stdout.split()
         if out:
@@ -74,47 +85,32 @@ def fmt_duration(seconds: int) -> str:
     return f"{h}:{m:02d}:{s:02d}"
 
 
-def main() -> int:
-    if len(sys.argv) != 3:
-        print(__doc__)
-        return 2
-    base_url = sys.argv[1].rstrip("/")
-    out_dir = Path(sys.argv[2])
-    out_eps = out_dir / "episodes"
-    out_eps.mkdir(parents=True, exist_ok=True)
+def load_episode(path: Path, base_url: str) -> dict:
+    title, duration = read_tags(path)
+    return {
+        "path": path,
+        "title": title or path.stem.replace("_", " ").replace("-", " ").strip(),
+        "duration": duration,
+        "date": first_commit_date(path),
+        "guid": "claude-audio-" + hashlib.sha1(path.name.encode()).hexdigest(),
+        "url": f"{base_url}/episodes/{quote(path.name)}",
+        "size": path.stat().st_size,
+        "type": AUDIO_TYPES[path.suffix.lower()],
+    }
 
-    files = sorted(
-        p for p in EPISODES_DIR.iterdir()
-        if p.is_file() and p.suffix.lower() in AUDIO_TYPES
-    ) if EPISODES_DIR.is_dir() else []
 
-    episodes = []
-    for p in files:
-        title, duration = read_tags(p)
-        episodes.append({
-            "path": p,
-            "title": title or p.stem.replace("_", " ").replace("-", " ").strip(),
-            "duration": duration,
-            "date": first_commit_date(p),
-            "guid": "claude-audio-" + hashlib.sha1(p.name.encode()).hexdigest(),
-            "url": f"{base_url}/episodes/{quote(p.name)}",
-            "size": p.stat().st_size,
-            "type": AUDIO_TYPES[p.suffix.lower()],
-        })
-        shutil.copy2(p, out_eps / p.name)
-
-    episodes.sort(key=lambda e: (e["date"], e["path"].name), reverse=True)
-    now = format_datetime(datetime.now(timezone.utc))
-
+def render_feed(title: str, description: str, base_url: str, episodes: list) -> str:
+    episodes = sorted(
+        episodes, key=lambda e: (e["date"], e["path"].name), reverse=True)
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">',
         "<channel>",
-        f"<title>{escape(FEED_TITLE)}</title>",
+        f"<title>{escape(title)}</title>",
         f"<link>{escape(base_url)}/</link>",
-        f"<description>{escape(FEED_DESCRIPTION)}</description>",
+        f"<description>{escape(description)}</description>",
         "<language>en-us</language>",
-        f"<lastBuildDate>{now}</lastBuildDate>",
+        f"<lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>",
         f"<itunes:author>{escape(FEED_AUTHOR)}</itunes:author>",
         "<itunes:block>Yes</itunes:block>",
     ]
@@ -131,16 +127,52 @@ def main() -> int:
             lines.append(f"<itunes:duration>{fmt_duration(e['duration'])}</itunes:duration>")
         lines.append("</item>")
     lines += ["</channel>", "</rss>", ""]
+    return "\n".join(lines)
 
-    (out_dir / "feed.xml").write_text("\n".join(lines), encoding="utf-8")
+
+def main() -> int:
+    if len(sys.argv) != 3:
+        print(__doc__)
+        return 2
+    base_url = sys.argv[1].rstrip("/")
+    out_dir = Path(sys.argv[2])
+    out_eps = out_dir / "episodes"
+    out_eps.mkdir(parents=True, exist_ok=True)
+
+    shows = {name: [] for name in SHOWS}
+    seen = {}
+    for p in sorted(EPISODES_DIR.rglob("*")):
+        if not p.is_file() or p.suffix.lower() not in AUDIO_TYPES:
+            continue
+        show = p.parent.name if p.parent.parent == EPISODES_DIR else None
+        if show not in SHOWS:
+            print(f"Error: {p} is not in a show folder. Move it to one of: "
+                  + ", ".join(f"{EPISODES_DIR}/{name}/" for name in SHOWS))
+            return 1
+        if p.name in seen:
+            print(f"Error: {p} has the same filename as {seen[p.name]}. Rename the new one.")
+            return 1
+        seen[p.name] = p
+        shows[show].append(load_episode(p, base_url))
+        shutil.copy2(p, out_eps / p.name)
+
+    everything = [e for episodes in shows.values() for e in episodes]
+    feeds = [(f"{name}.xml", *SHOWS[name], shows[name]) for name in SHOWS]
+    feeds.append(("feed.xml", COMBINED_TITLE, COMBINED_DESCRIPTION, everything))
+
+    links = []
+    for filename, title, description, episodes in feeds:
+        (out_dir / filename).write_text(
+            render_feed(title, description, base_url, episodes), encoding="utf-8")
+        links.append(f"<li>{escape(title)}: {len(episodes)} episode(s). "
+                     f"<a href=\"{filename}\">{filename}</a></li>")
+        print(f"Built {base_url}/{filename} with {len(episodes)} episode(s)")
     (out_dir / "index.html").write_text(
         "<!doctype html><meta charset=utf-8><meta name=robots content=noindex>"
-        f"<title>{escape(FEED_TITLE)}</title>"
-        f"<p>{len(episodes)} episode(s). Feed: <a href=\"feed.xml\">feed.xml</a></p>\n",
+        "<title>Audio feeds</title><ul>" + "".join(links) + "</ul>\n",
         encoding="utf-8",
     )
     (out_dir / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
-    print(f"Built feed with {len(episodes)} episode(s) at {base_url}/feed.xml")
     return 0
 
 
