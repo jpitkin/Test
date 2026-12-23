@@ -1,0 +1,360 @@
+1
+00:00:00,540 --> 00:00:02,780
+A Mistake Indeed
+
+2
+00:00:02,780 --> 00:00:07,100
+The fault that counts is the one left standing
+
+3
+00:00:07,100 --> 00:00:12,060
+“To make a mistake and not correct it is to make a mistake indeed.”
+
+4
+00:00:12,060 --> 00:00:14,620
+Confucius
+
+5
+00:00:14,620 --> 00:00:16,780
+Plain Restatement
+
+6
+00:00:16,780 --> 00:00:22,680
+An error you know about but leave uncorrected is an error that counts against you.
+
+7
+00:00:22,680 --> 00:00:24,920
+The first slip is unremarkable.
+
+8
+00:00:24,920 --> 00:00:26,920
+Stumbling is ordinary.
+
+9
+00:00:26,920 --> 00:00:29,320
+You are judged by what happens next:
+
+10
+00:00:29,320 --> 00:00:32,760
+whether you let the fault stand once you have seen it.
+
+11
+00:00:32,760 --> 00:00:36,920
+Confucius uses ‘mistake’ twice, for two different things.
+
+12
+00:00:36,920 --> 00:00:38,820
+The first is forgivable.
+
+13
+00:00:38,820 --> 00:00:42,100
+The one you leave in place is the one that counts.
+
+14
+00:00:42,100 --> 00:00:49,060
+The point is less to be careful beforehand than to be honest and responsive afterward.
+
+15
+00:00:49,060 --> 00:00:51,540
+Origin & Context
+
+16
+00:00:51,540 --> 00:00:58,200
+This saying is the whole of Chapter 30 of Book 15 (Wei Ling Gong) of the Analects,
+
+17
+00:00:58,200 --> 00:01:00,520
+the compilation of Confucius’s sayings
+
+18
+00:01:00,520 --> 00:01:03,960
+and exchanges assembled by later generations of
+
+19
+00:01:03,960 --> 00:01:08,120
+his disciples rather than written by his own hand.
+
+20
+00:01:08,120 --> 00:01:09,960
+Within Confucian thought,
+
+21
+00:01:09,960 --> 00:01:16,000
+the correction of faults is not a minor courtesy but a pillar of self-cultivation:
+
+22
+00:01:16,000 --> 00:01:21,680
+the ongoing project of refining one’s character through honest self-examination.
+
+23
+00:01:21,680 --> 00:01:27,520
+Commentaries connect this saying to Confucius’s praise of his favored student Yan Hui,
+
+24
+00:01:27,520 --> 00:01:32,560
+singled out for ‘not repeating a mistake’, the ideal in practice.
+
+25
+00:01:32,560 --> 00:01:38,360
+Book 1 carries a companion instruction: do not be afraid to correct your faults.
+
+26
+00:01:38,360 --> 00:01:42,947
+The theme runs across the whole text, not just this chapter.
+
+27
+00:01:42,947 --> 00:01:45,720
+Central Claim
+
+28
+00:01:45,720 --> 00:01:47,800
+Erring is not the problem.
+
+29
+00:01:47,800 --> 00:01:53,400
+Knowing about a fault and doing nothing about it is the fault that truly matters.
+
+30
+00:01:53,400 --> 00:01:57,560
+The claim measures virtue by response, not performance.
+
+31
+00:01:57,560 --> 00:02:00,840
+What matters is not whether you got things right the first time
+
+32
+00:02:00,840 --> 00:02:03,960
+but what you did once you knew you had not.
+
+33
+00:02:03,960 --> 00:02:09,480
+That standard is reachable: perfection is not required, but responsiveness is.
+
+34
+00:02:09,480 --> 00:02:12,220
+Wherever a fault can still be corrected,
+
+35
+00:02:12,220 --> 00:02:16,940
+the door to amends stays open as long as you are willing to walk back through it.
+
+36
+00:02:16,940 --> 00:02:21,580
+So an error left uncorrected is not a single event fading into the past
+
+37
+00:02:21,580 --> 00:02:26,780
+but a standing choice renewed each day it is left in place.
+
+38
+00:02:26,780 --> 00:02:29,160
+Hidden Assumptions
+
+39
+00:02:29,160 --> 00:02:32,360
+Correcting an error requires recognizing it first,
+
+40
+00:02:32,360 --> 00:02:37,960
+and faults do not always announce themselves clearly enough to be seen and named.
+
+41
+00:02:37,960 --> 00:02:42,280
+Acting on that recognition takes freedom: resources, standing,
+
+42
+00:02:42,280 --> 00:02:48,080
+and room to maneuver that the constrained, coerced, or powerless may not have.
+
+43
+00:02:48,080 --> 00:02:51,680
+Correction also needs a fault that can still be corrected.
+
+44
+00:02:51,680 --> 00:02:58,000
+Some faults can; others harden into consequences no amount of will can reverse.
+
+45
+00:02:58,000 --> 00:03:00,560
+Beneath these assumptions sits a confidence
+
+46
+00:03:00,560 --> 00:03:05,120
+that honest self-examination reliably surfaces the truth.
+
+47
+00:03:05,120 --> 00:03:11,660
+Self-deception, pride, and pressure routinely undercut that confidence.
+
+48
+00:03:11,660 --> 00:03:14,220
+Tensions & Counterpoints
+
+49
+00:03:14,220 --> 00:03:16,860
+Some errors are simply irreversible.
+
+50
+00:03:16,860 --> 00:03:21,740
+Where the act cannot be undone, ‘correction’ has to mean something subtler:
+
+51
+00:03:21,740 --> 00:03:28,280
+repair of character, restitution to others, or a changed pattern going forward.
+
+52
+00:03:28,280 --> 00:03:32,520
+Some teachers warn that fixation on one’s faults breeds paralysis
+
+53
+00:03:32,520 --> 00:03:36,120
+and shame rather than growth, and that acceptance,
+
+54
+00:03:36,120 --> 00:03:40,840
+not correction, is the wiser response to certain mistakes.
+
+55
+00:03:40,840 --> 00:03:44,360
+The saying also does not address the opposite problem:
+
+56
+00:03:44,360 --> 00:03:49,580
+the person who ‘corrects’ endlessly, treating every imperfection as an emergency,
+
+57
+00:03:49,580 --> 00:03:53,580
+can do as much harm as the one who never corrects at all.
+
+58
+00:03:53,580 --> 00:03:56,380
+Correction itself can also go wrong,
+
+59
+00:03:56,380 --> 00:04:01,660
+fixing a small fault in a way that creates a larger one.
+
+60
+00:04:01,660 --> 00:04:03,500
+Application
+
+61
+00:04:03,500 --> 00:04:08,840
+As a practical test, the question after an error becomes not ‘was I wrong?’
+
+62
+00:04:08,840 --> 00:04:11,080
+but ‘what am I now doing about it?’
+
+63
+00:04:11,080 --> 00:04:16,600
+That turns accountability into a forward action rather than a backward verdict.
+
+64
+00:04:16,600 --> 00:04:23,080
+A workable norm for leadership and craft follows: mistakes are expected and tolerated,
+
+65
+00:04:23,080 --> 00:04:26,360
+but the failure to acknowledge and repair them is not.
+
+66
+00:04:26,360 --> 00:04:31,880
+Since the first error carries no lasting stain, there is no reason to hide it.
+
+67
+00:04:31,880 --> 00:04:37,240
+Hiding is what can let a small fault harden into a lasting one.
+
+68
+00:04:37,240 --> 00:04:39,480
+Why This Saying Endures
+
+69
+00:04:39,480 --> 00:04:43,140
+Its force comes from a small reversal of blame.
+
+70
+00:04:43,140 --> 00:04:46,340
+The reader expects the mistake itself to be condemned
+
+71
+00:04:46,340 --> 00:04:51,380
+and instead finds the condemnation falls on the inaction that follows.
+
+72
+00:04:51,380 --> 00:04:55,460
+The near-repetition of ‘mistake’ gives the wording the shape of a riddle
+
+73
+00:04:55,460 --> 00:04:58,180
+that resolves on second reading.
+
+74
+00:04:58,180 --> 00:05:03,440
+This saying also transfers to ethics, leadership, craft, science,
+
+75
+00:05:03,440 --> 00:05:05,840
+and ordinary life without adjustment,
+
+76
+00:05:05,840 --> 00:05:10,640
+which helps explain why it has been quoted for more than two thousand years.
+
+77
+00:05:10,640 --> 00:05:13,280
+And it is generous rather than scolding:
+
+78
+00:05:13,280 --> 00:05:18,480
+the way back stays open to anyone willing to correct course.
+
+79
+00:05:18,480 --> 00:05:20,960
+Limits & Objections
+
+80
+00:05:20,960 --> 00:05:23,520
+The English wording varies by translator.
+
+81
+00:05:23,520 --> 00:05:28,720
+Legge renders the same passage, which he numbers 15.29,
+
+82
+00:05:28,720 --> 00:05:31,680
+as ‘To have faults and not to reform them, —
+
+83
+00:05:31,680 --> 00:05:35,360
+this, indeed, should be pronounced having faults.’
+
+84
+00:05:35,360 --> 00:05:40,320
+The Chinese 過 (guò) covers both ‘fault’ and ‘to err,’
+
+85
+00:05:40,320 --> 00:05:43,760
+so some translators speak of faults rather than mistakes,
+
+86
+00:05:43,760 --> 00:05:46,720
+widening it toward moral failing.
+
+87
+00:05:46,720 --> 00:05:51,520
+Attribution to Confucius is traditional, not documentary:
+
+88
+00:05:51,520 --> 00:05:56,960
+the Analects was compiled by his disciples and their followers after his death,
+
+89
+00:05:56,960 --> 00:06:01,520
+so what it preserves is a well-anchored saying of the Confucian tradition,
+
+90
+00:06:01,520 --> 00:06:05,062
+not a verified personal quotation.
+
