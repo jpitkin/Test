@@ -11,7 +11,11 @@ show's podcast feed.
 
 - Add an episode: upload a file to the show's folder (web upload or `git push`).
   The feeds rebuild automatically in a minute or two.
-- Move an episode to another show: move the file to that show's folder.
+- Add the text of an episode (optional): put files with the same name next to
+  the audio file. `Name.html` becomes the episode's description, and `Name.srt`
+  its timed transcript.
+- Move an episode to another show: move the file, and any text files with its
+  name, to that show's folder.
 - Remove an episode: delete the file.
 
 A file placed directly in `episodes/`, or with the same name as one in another

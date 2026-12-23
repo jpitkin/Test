@@ -11,6 +11,8 @@ Usage: build_feed.py <base_url> <output_dir>
   so dates stay stable too, even after a move. (Needs a full clone:
   fetch-depth 0.)
 - Title comes from the ID3 title tag if present, else the filename.
+- Optional files next to an audio file, with the same name: <name>.html is
+  the episode's description, and <name>.srt is its timed transcript.
 """
 import hashlib
 import shutil
@@ -84,6 +86,7 @@ def fmt_duration(seconds: int) -> str:
 
 def load_episode(path: Path, base_url: str) -> dict:
     title, duration = read_tags(path)
+    notes, transcript = path.with_suffix(".html"), path.with_suffix(".srt")
     return {
         "path": path,
         "title": title or path.stem.replace("_", " ").replace("-", " ").strip(),
@@ -93,6 +96,9 @@ def load_episode(path: Path, base_url: str) -> dict:
         "url": f"{base_url}/episodes/{quote(path.name)}",
         "size": path.stat().st_size,
         "type": AUDIO_TYPES[path.suffix.lower()],
+        "description": notes.read_text(encoding="utf-8").strip() if notes.is_file() else None,
+        "transcript": transcript if transcript.is_file() else None,
+        "transcript_url": f"{base_url}/episodes/{quote(transcript.name)}",
     }
 
 
@@ -101,7 +107,8 @@ def render_feed(title: str, description: str, base_url: str, episodes: list) -> 
         episodes, key=lambda e: (e["date"], e["path"].name), reverse=True)
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">',
+        '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" '
+        'xmlns:podcast="https://podcastindex.org/namespace/1.0">',
         "<channel>",
         f"<title>{escape(title)}</title>",
         f"<link>{escape(base_url)}/</link>",
@@ -120,6 +127,12 @@ def render_feed(title: str, description: str, base_url: str, episodes: list) -> 
             f"<enclosure url=\"{escape(e['url'], {chr(34): '&quot;'})}\" "
             f"length=\"{e['size']}\" type=\"{e['type']}\"/>",
         ]
+        if e["description"]:
+            lines.append(f"<description>{escape(e['description'])}</description>")
+        if e["transcript"]:
+            lines.append(
+                f"<podcast:transcript url=\"{escape(e['transcript_url'], {chr(34): '&quot;'})}\" "
+                "type=\"application/x-subrip\" language=\"en\"/>")
         if e["duration"]:
             lines.append(f"<itunes:duration>{fmt_duration(e['duration'])}</itunes:duration>")
         lines.append("</item>")
@@ -150,8 +163,11 @@ def main() -> int:
             print(f"Error: {p} has the same filename as {seen[p.name]}. Rename the new one.")
             return 1
         seen[p.name] = p
-        shows[show].append(load_episode(p, base_url))
+        episode = load_episode(p, base_url)
+        shows[show].append(episode)
         shutil.copy2(p, out_eps / p.name)
+        if episode["transcript"]:
+            shutil.copy2(episode["transcript"], out_eps / episode["transcript"].name)
 
     feeds = [(f"{name}.xml", *SHOWS[name], shows[name]) for name in SHOWS]
 
