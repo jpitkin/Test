@@ -1,5 +1,5 @@
 1
-00:00:00,620 --> 00:00:04,380
+00:00:00,540 --> 00:00:04,380
 Every Decision You Make Is About Who You Are
 
 2
@@ -163,11 +163,11 @@ decision comes, because agreeing with the quote is not the same as acting on it.
 You read the idea and you believe it.
 
 42
-00:02:35,440 --> 00:02:40,200
+00:02:35,440 --> 00:02:40,120
 You determine that tomorrow you will decide as the person you mean to be.
 
 43
-00:02:40,200 --> 00:02:43,880
+00:02:40,120 --> 00:02:43,880
 Then tomorrow the choice is in front of you, small and quick,
 
 44
@@ -183,6 +183,6 @@ You have not lost the insight.
 You still believe it.
 
 47
-00:02:51,400 --> 00:02:54,812
+00:02:51,400 --> 00:02:54,609
 You simply didn’t reach for it when it counted.
 
