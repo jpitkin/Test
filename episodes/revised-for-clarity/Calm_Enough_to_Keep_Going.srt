@@ -1,0 +1,256 @@
+1
+00:00:00,380 --> 00:00:03,100
+Calm Enough to Keep Going
+
+2
+00:00:03,100 --> 00:00:07,100
+How a steady mind helps you persist
+
+3
+00:00:07,100 --> 00:00:10,300
+“...success in life is based on hard slogging.
+
+4
+00:00:10,300 --> 00:00:13,980
+There will be periods when discouragement is great and upsetting,
+
+5
+00:00:13,980 --> 00:00:17,780
+and the antidote for this is calmness and fortitude
+
+6
+00:00:17,780 --> 00:00:20,980
+and a modest yet firm belief in your competence.
+
+7
+00:00:20,980 --> 00:00:26,180
+Be sure that your priorities are in order so that you can proceed in a logical manner,
+
+8
+00:00:26,180 --> 00:00:30,740
+and be ever mindful that nothing will take the place of persistence.”
+
+9
+00:00:30,740 --> 00:00:32,820
+Walter Annenberg
+
+10
+00:00:32,820 --> 00:00:35,540
+The quote is an exhortation,
+
+11
+00:00:35,540 --> 00:00:40,340
+advice for the times when hard work leaves you doubting that you will succeed.
+
+12
+00:00:40,340 --> 00:00:44,740
+Most hard goals take longer than your first enthusiasm lasts.
+
+13
+00:00:44,740 --> 00:00:48,740
+Staying calm and trusting your own ability can help you keep working
+
+14
+00:00:48,740 --> 00:00:50,580
+when you feel discouraged.
+
+15
+00:00:50,580 --> 00:00:55,240
+Annenberg calls for a belief that is “modest yet firm.”
+
+16
+00:00:55,240 --> 00:00:59,720
+If your belief is modest, you admit that you still have a lot to learn.
+
+17
+00:00:59,720 --> 00:01:03,880
+If it is firm, one bad month doesn’t convince you to quit.
+
+18
+00:01:03,880 --> 00:01:09,880
+Persistence can’t promise success, because luck and other people’s decisions count too.
+
+19
+00:01:09,880 --> 00:01:13,860
+But few hard goals are reached without persistence.
+
+20
+00:01:13,860 --> 00:01:19,380
+In 1995 the biochemist Katalin Karikó was told to give up her
+
+21
+00:01:19,380 --> 00:01:24,420
+research at the University of Pennsylvania or accept a demotion.
+
+22
+00:01:24,420 --> 00:01:26,740
+She wondered whether she was good enough.
+
+23
+00:01:26,740 --> 00:01:29,320
+She took the demotion and kept working.
+
+24
+00:01:29,320 --> 00:01:32,680
+Ten years later, she and a colleague published a discovery
+
+25
+00:01:32,680 --> 00:01:36,280
+that was later used in COVID-19 vaccines.
+
+26
+00:01:36,280 --> 00:01:40,600
+Discouragement can fix your attention on what has already gone wrong.
+
+27
+00:01:40,600 --> 00:01:46,660
+When you are calm, you can turn back to the work that is still yours to do.
+
+28
+00:01:46,660 --> 00:01:48,560
+Definition
+
+29
+00:01:48,560 --> 00:01:51,360
+Hard goals take steady work over a long time,
+
+30
+00:01:51,360 --> 00:01:54,560
+and at some point you are likely to feel discouraged.
+
+31
+00:01:54,560 --> 00:01:57,600
+You can feel that way and still continue.
+
+32
+00:01:57,600 --> 00:02:03,880
+Stay calm, remember what you do well, decide what matters most, and do that next.
+
+33
+00:02:03,880 --> 00:02:10,200
+Persistence means continuing to work this way for as long as the goal requires.
+
+34
+00:02:10,200 --> 00:02:11,107
+Example
+
+35
+00:02:11,107 --> 00:02:16,440
+Katalin Karikó left Hungary for the United States in 1985
+
+36
+00:02:16,440 --> 00:02:19,880
+and later joined the University of Pennsylvania.
+
+37
+00:02:19,880 --> 00:02:22,860
+She believed that messenger RNA,
+
+38
+00:02:22,860 --> 00:02:28,220
+which carries the instructions cells use to make proteins, could treat disease.
+
+39
+00:02:28,220 --> 00:02:31,100
+Many scientists thought it was too unstable,
+
+40
+00:02:31,100 --> 00:02:35,180
+and her requests for funding were rejected again and again.
+
+41
+00:02:35,180 --> 00:02:42,840
+In 1995 the university demoted her, and her pay fell below that of her own lab technician.
+
+42
+00:02:42,840 --> 00:02:47,640
+“I also thought maybe I’m not good enough, not smart enough,” she said later.
+
+43
+00:02:47,640 --> 00:02:49,960
+But she went on with her experiments.
+
+44
+00:02:49,960 --> 00:02:55,800
+Her advice for a setback is to “focus on what’s next because that’s what you can change.”
+
+45
+00:02:55,800 --> 00:03:01,000
+In the late 1990s she met Drew Weissman, an immunologist,
+
+46
+00:03:01,000 --> 00:03:04,580
+at a photocopier, and they began to work together.
+
+47
+00:03:04,580 --> 00:03:09,140
+The RNA they made in the lab caused harmful inflammation.
+
+48
+00:03:09,140 --> 00:03:11,060
+After years of experiments,
+
+49
+00:03:11,060 --> 00:03:14,900
+they found that a small chemical change could prevent most of it.
+
+50
+00:03:14,900 --> 00:03:19,980
+When they published the discovery in 2005, few people noticed.
+
+51
+00:03:19,980 --> 00:03:24,780
+In 2020 it was used in vaccines against COVID-19,
+
+52
+00:03:24,780 --> 00:03:30,460
+and in 2023 the two shared a Nobel Prize.
+
+53
+00:03:30,460 --> 00:03:32,060
+Mechanism
+
+54
+00:03:32,060 --> 00:03:34,700
+Discouragement takes up your attention.
+
+55
+00:03:34,700 --> 00:03:40,800
+You go over the rejection, how unfair it was, and the chance that you will fail again.
+
+56
+00:03:40,800 --> 00:03:45,120
+The time and energy you spend that way are not available for the work.
+
+57
+00:03:45,120 --> 00:03:47,840
+When you calm down, you can think clearly enough
+
+58
+00:03:47,840 --> 00:03:51,600
+to choose the most important task and do it well.
+
+59
+00:03:51,600 --> 00:03:54,240
+Trusting your ability helps in another way.
+
+60
+00:03:54,240 --> 00:03:58,240
+People often quit when they decide that more effort won’t help.
+
+61
+00:03:58,240 --> 00:03:59,760
+If you believe you are capable,
+
+62
+00:03:59,760 --> 00:04:04,160
+a setback looks more like a problem you can solve, so you try again.
+
+63
+00:04:04,160 --> 00:04:09,120
+Modesty makes the next try better, because you can admit a mistake and correct it.
+
+64
+00:04:09,120 --> 00:04:15,412
+Each correction improves your skill a little, and over the years those small gains add up.
+
