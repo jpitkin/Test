@@ -155,94 +155,98 @@ In a real paradox, each side keeps the other from going too far.
 An Example
 
 40
-00:02:14,920 --> 00:02:20,360
-Take Jesus’ words in Matthew 10:39: “He that findeth his life shall lose it:
+00:02:14,920 --> 00:02:19,160
+Take Jesus’ words in a Bible verse, Matthew 10:39:
 
 41
-00:02:20,360 --> 00:02:23,720
-and he that loseth his life for my sake shall find it.”
+00:02:19,160 --> 00:02:21,320
+“He that findeth his life shall lose it:
 
 42
-00:02:23,720 --> 00:02:28,760
-The clash is plain: losing your life and finding it seem to be opposites.
+00:02:21,320 --> 00:02:24,760
+and he that loseth his life for my sake shall find it.”
 
 43
-00:02:28,760 --> 00:02:32,520
-The key is the word “life,” which carries two meanings.
+00:02:24,760 --> 00:02:29,920
+The clash is plain: losing your life and finding it seem to be opposites.
 
 44
-00:02:32,520 --> 00:02:37,960
-One is the life you hold on to for yourself: your comfort, safety and plans.
+00:02:29,920 --> 00:02:33,280
+The key is the word “life,” which carries two meanings.
 
 45
-00:02:37,960 --> 00:02:42,520
-The other is the fuller life you receive by giving yourself to something larger.
+00:02:33,280 --> 00:02:38,640
+One is the life you hold on to for yourself: your comfort, safety and plans.
 
 46
-00:02:42,520 --> 00:02:46,760
-A person who guards only the first can end up with a small life.
+00:02:38,640 --> 00:02:43,280
+The other is the fuller life you receive by giving yourself to something larger.
 
 47
-00:02:46,760 --> 00:02:50,420
-A person who spends it for others can find a larger one.
+00:02:43,280 --> 00:02:47,680
+A person who guards only the first can end up with a small life.
 
 48
-00:02:50,420 --> 00:02:53,060
-Drop either half and the verse goes wrong:
+00:02:47,680 --> 00:02:50,880
+A person who spends it for others can find a larger one.
 
 49
-00:02:53,060 --> 00:02:56,820
-“lose your life” alone sounds like erasing yourself,
+00:02:50,880 --> 00:02:53,760
+Drop either half and the verse goes wrong:
 
 50
-00:02:56,820 --> 00:03:01,620
-and “find your life” alone sounds like self-help.
+00:02:53,760 --> 00:02:57,520
+“lose your life” alone sounds like erasing yourself,
 
 51
-00:03:01,620 --> 00:03:04,180
-What a paradox isn’t
+00:02:57,520 --> 00:03:02,320
+and “find your life” alone sounds like self-help.
 
 52
-00:03:04,180 --> 00:03:05,460
-A contradiction.
+00:03:02,320 --> 00:03:04,880
+What a paradox isn’t
 
 53
-00:03:05,460 --> 00:03:09,060
-If two claims about the same thing, in the same sense,
+00:03:04,880 --> 00:03:06,400
+A contradiction.
 
 54
-00:03:09,060 --> 00:03:14,580
-can’t both be true, one of them is wrong, and the fix is to find out which.
+00:03:06,400 --> 00:03:09,520
+If two claims about the same thing, in the same sense,
 
 55
-00:03:14,580 --> 00:03:15,860
-A compromise.
+00:03:09,520 --> 00:03:15,280
+can’t both be true, one of them is wrong, and the fix is to find out which.
 
 56
-00:03:15,860 --> 00:03:18,740
-Holding both sides doesn’t mean meeting halfway.
+00:03:15,280 --> 00:03:16,640
+A compromise.
 
 57
-00:03:18,740 --> 00:03:21,700
-Each side stays at full strength.
+00:03:16,640 --> 00:03:19,520
+Holding both sides doesn’t mean meeting halfway.
 
 58
-00:03:21,700 --> 00:03:22,980
-A word game.
+00:03:19,520 --> 00:03:22,400
+Each side stays at full strength.
 
 59
-00:03:22,980 --> 00:03:25,700
-A good paradox points at something real.
+00:03:22,400 --> 00:03:23,840
+A word game.
 
 60
-00:03:25,700 --> 00:03:28,120
-Bohr knew this from physics:
+00:03:23,840 --> 00:03:26,440
+A good paradox points at something real.
 
 61
-00:03:28,120 --> 00:03:32,600
-light behaves like a wave in some experiments and like a particle in others,
+00:03:26,440 --> 00:03:28,640
+Bohr knew this from physics:
 
 62
-00:03:32,600 --> 00:03:36,687
+00:03:28,640 --> 00:03:33,280
+light behaves like a wave in some experiments and like a particle in others,
+
+63
+00:03:33,280 --> 00:03:37,247
 and physicists need both descriptions to explain it.
 

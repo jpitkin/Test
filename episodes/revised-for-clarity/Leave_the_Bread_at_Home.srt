@@ -32,7 +32,7 @@ Thoreau’s line is an aphorism, a short statement of a general truth.
 
 9
 00:00:36,360 --> 00:00:38,880
-The bible verse is a command.
+The Bible verse is a command.
 
 10
 00:00:38,880 --> 00:00:44,240
