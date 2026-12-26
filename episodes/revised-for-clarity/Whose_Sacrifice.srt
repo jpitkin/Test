@@ -1,252 +1,244 @@
 1
-00:00:00,780 --> 00:00:02,700
+00:00:00,860 --> 00:00:02,700
 Whose Sacrifice?
 
 2
-00:00:02,700 --> 00:00:03,340
-In C.
+00:00:02,700 --> 00:00:07,900
+When you want to learn something great, pay the cost yourself
 
 3
-00:00:03,340 --> 00:00:03,660
-S.
-
-4
-00:00:03,660 --> 00:00:09,340
-Lewis’s story, the man who says this makes other people pay
-
-5
-00:00:09,340 --> 00:00:12,433
+00:00:07,900 --> 00:00:10,993
 “No great wisdom can be reached without sacrifice.”
 
-6
-00:00:12,433 --> 00:00:13,207
+4
+00:00:10,993 --> 00:00:11,767
 C.
 
-7
-00:00:13,207 --> 00:00:13,980
+5
+00:00:11,767 --> 00:00:12,540
 S.
 
-8
-00:00:13,980 --> 00:00:15,260
+6
+00:00:12,540 --> 00:00:13,900
 Lewis
 
-9
-00:00:15,260 --> 00:00:20,000
+7
+00:00:13,900 --> 00:00:18,050
 The quote is a maxim, a general rule in one sentence.
 
-10
-00:00:20,000 --> 00:00:22,400
+8
+00:00:18,050 --> 00:00:21,000
 Today it is often shared as C.
 
-11
-00:00:22,400 --> 00:00:23,120
+9
+00:00:21,000 --> 00:00:21,720
 S.
 
-12
-00:00:23,120 --> 00:00:25,680
+10
+00:00:21,720 --> 00:00:24,280
 Lewis’s own advice about learning.
 
-13
-00:00:25,680 --> 00:00:30,240
+11
+00:00:24,280 --> 00:00:28,840
 Wisdom has a price, so be ready to give up time and comfort to gain it.
 
-14
-00:00:30,240 --> 00:00:31,760
+12
+00:00:28,840 --> 00:00:30,360
 That is good advice.
 
-15
-00:00:31,760 --> 00:00:35,440
+13
+00:00:30,360 --> 00:00:34,040
 But the sentence doesn’t say who makes the sacrifice.
 
-16
-00:00:35,440 --> 00:00:40,120
+14
+00:00:34,040 --> 00:00:38,700
 In Lewis’s story The Magician’s Nephew, the speaker is Uncle Andrew,
 
-17
-00:00:40,120 --> 00:00:44,360
+15
+00:00:38,700 --> 00:00:42,940
 a vain magician who has made rings that send people to another world.
 
-18
-00:00:44,360 --> 00:00:46,840
+16
+00:00:42,940 --> 00:00:45,420
 He is afraid to try the rings himself.
 
-19
-00:00:46,840 --> 00:00:50,680
+17
+00:00:45,420 --> 00:00:49,260
 He tests them on guinea pigs, and some of the animals die.
 
-20
-00:00:50,680 --> 00:00:55,620
+18
+00:00:49,260 --> 00:00:54,220
 Then he tricks a girl named Polly into touching a ring, and she vanishes.
 
-21
-00:00:55,620 --> 00:00:58,100
+19
+00:00:54,220 --> 00:00:56,700
 When his nephew Digory calls him a coward,
 
-22
-00:00:58,100 --> 00:01:01,780
+20
+00:00:56,700 --> 00:01:00,380
 Andrew answers that great wisdom requires sacrifice,
 
-23
-00:01:01,780 --> 00:01:05,460
+21
+00:01:00,380 --> 00:01:04,060
 and that the idea of going himself is ridiculous.
 
-24
-00:01:05,460 --> 00:01:08,660
+22
+00:01:04,060 --> 00:01:07,260
 The setting changes whose sacrifice is meant.
 
-25
-00:01:08,660 --> 00:01:14,220
+23
+00:01:07,260 --> 00:01:12,880
 Andrew wants the wisdom for himself, and he expects someone else to pay for it.
 
-26
-00:01:14,220 --> 00:01:18,220
+24
+00:01:12,880 --> 00:01:16,800
 When you set out to learn something great, pay the cost yourself.
 
-27
-00:01:18,220 --> 00:01:22,460
+25
+00:01:16,800 --> 00:01:21,040
 If other people will have to share the cost, ask them first.
 
-28
-00:01:22,460 --> 00:01:28,940
+26
+00:01:21,040 --> 00:01:27,520
 What are you working to learn or achieve now, and who besides you is paying for it?
 
-29
-00:01:28,940 --> 00:01:30,700
+27
+00:01:27,520 --> 00:01:29,280
 In Its Setting
 
-30
-00:01:30,700 --> 00:01:34,000
+28
+00:01:29,280 --> 00:01:32,600
 Uncle Andrew wants to know what is in the other world,
 
-31
-00:01:34,000 --> 00:01:36,320
+29
+00:01:32,600 --> 00:01:34,920
 but he is afraid to find out for himself.
 
-32
-00:01:36,320 --> 00:01:41,200
+30
+00:01:34,920 --> 00:01:39,800
 He compares himself to a general, who shouldn’t be asked to fight as a common soldier.
 
-33
-00:01:41,200 --> 00:01:45,440
+31
+00:01:39,800 --> 00:01:44,040
 Calling the danger a sacrifice makes his fear sound noble.
 
-34
-00:01:45,440 --> 00:01:49,520
+32
+00:01:44,040 --> 00:01:48,120
 He even scoffs at the thought of asking the guinea pigs for permission.
 
-35
-00:01:49,520 --> 00:01:53,940
+33
+00:01:48,120 --> 00:01:52,540
 In the end it is Digory who picks up a ring and goes after Polly,
 
-36
-00:01:53,940 --> 00:01:58,260
+34
+00:01:52,540 --> 00:01:56,860
 because she can’t get home unless someone brings her a ring for the return trip.
 
-37
-00:01:58,260 --> 00:02:05,460
+35
+00:01:56,860 --> 00:02:04,060
 In 1984 an Australian doctor named Barry Marshall also needed someone to take a risk.
 
-38
-00:02:05,460 --> 00:02:08,980
+36
+00:02:04,060 --> 00:02:07,580
 He believed that bacteria caused stomach ulcers,
 
-39
-00:02:08,980 --> 00:02:12,360
+37
+00:02:07,580 --> 00:02:11,020
 at a time when most doctors blamed stress.
 
-40
-00:02:12,360 --> 00:02:14,680
+38
+00:02:11,020 --> 00:02:13,260
 His tests on animals had failed,
 
-41
-00:02:14,680 --> 00:02:18,120
+39
+00:02:13,260 --> 00:02:16,780
 and he didn’t want to expose another person to the bacteria.
 
-42
-00:02:18,120 --> 00:02:20,040
+40
+00:02:16,780 --> 00:02:18,620
 So he drank them himself.
 
-43
-00:02:20,040 --> 00:02:25,400
+41
+00:02:18,620 --> 00:02:23,980
 Within days he was vomiting, and an exam showed that his stomach was inflamed.
 
-44
-00:02:25,400 --> 00:02:32,920
+42
+00:02:23,980 --> 00:02:31,500
 Antibiotics became a standard treatment for ulcers, and in 2005 he shared a Nobel Prize.
 
-45
-00:02:32,920 --> 00:02:35,960
+43
+00:02:31,500 --> 00:02:34,540
 Even so, he hadn’t told his wife beforehand,
 
-46
-00:02:35,960 --> 00:02:41,160
+44
+00:02:34,540 --> 00:02:39,740
 and she worried that she and the children would catch the infection.
 
-47
-00:02:41,160 --> 00:02:43,000
+45
+00:02:39,740 --> 00:02:41,660
 In Our Use
 
-48
-00:02:43,000 --> 00:02:45,160
+46
+00:02:41,660 --> 00:02:43,740
 The common use has a point.
 
-49
-00:02:45,160 --> 00:02:47,360
+47
+00:02:43,740 --> 00:02:45,960
 Learning does have a cost.
 
-50
-00:02:47,360 --> 00:02:52,080
+48
+00:02:45,960 --> 00:02:50,680
 A person who wants to play the violin well gives up many evenings to practice.
 
-51
-00:02:52,080 --> 00:02:55,280
+49
+00:02:50,680 --> 00:02:53,880
 But it’s easy to forget to ask who is paying.
 
-52
-00:02:55,280 --> 00:02:58,720
+50
+00:02:53,880 --> 00:02:57,320
 The word “sacrifice” can make you feel generous even
 
-53
-00:02:58,720 --> 00:03:02,000
+51
+00:02:57,320 --> 00:03:00,600
 when much of the cost falls on someone else.
 
-54
-00:03:02,000 --> 00:03:06,000
+52
+00:03:00,600 --> 00:03:04,600
 Say you plan to earn a degree at night while you work full time.
 
-55
-00:03:06,000 --> 00:03:10,000
+53
+00:03:04,600 --> 00:03:08,600
 You think of the lost evenings as your sacrifice, and many of them are.
 
-56
-00:03:10,000 --> 00:03:11,840
+54
+00:03:08,600 --> 00:03:10,440
 But for four nights a week,
 
-57
-00:03:11,840 --> 00:03:16,080
+55
+00:03:10,440 --> 00:03:14,680
 your spouse would be making dinner and putting the children to bed alone.
 
-58
-00:03:16,080 --> 00:03:19,840
+56
+00:03:14,680 --> 00:03:18,440
 You could simply enroll, because wisdom has a price.
 
-59
-00:03:19,840 --> 00:03:22,960
+57
+00:03:18,440 --> 00:03:21,560
 But your spouse would be paying part of that price.
 
-60
-00:03:22,960 --> 00:03:25,840
+58
+00:03:21,560 --> 00:03:24,420
 So the two of you talk before you sign up.
 
-61
-00:03:25,840 --> 00:03:28,560
+59
+00:03:24,420 --> 00:03:27,140
 You settle on two nights a week instead of four,
 
-62
-00:03:28,560 --> 00:03:33,280
+60
+00:03:27,140 --> 00:03:31,860
 and you take the children every Saturday morning so your spouse has time off.
 
-63
-00:03:33,280 --> 00:03:37,825
+61
+00:03:31,860 --> 00:03:36,417
 The degree will take longer, but you both agreed to the cost.
 
