@@ -1,244 +1,244 @@
 1
-00:00:00,460 --> 00:00:01,847
+00:00:00,460 --> 00:00:02,780
 Slow on Purpose
 
 2
-00:00:01,847 --> 00:00:08,860
-May Sarton was writing about a crowded life, not a long delay
+00:00:02,780 --> 00:00:08,620
+When life is crowded, make time for something that can’t be rushed
 
 3
-00:00:08,860 --> 00:00:12,460
+00:00:08,620 --> 00:00:12,220
 “Everything that slows us down and forces patience,
 
 4
-00:00:12,460 --> 00:00:17,660
+00:00:12,220 --> 00:00:17,420
 everything that sets us back into the slow circles of nature, is a help.”
 
 5
-00:00:17,660 --> 00:00:19,680
+00:00:17,420 --> 00:00:19,460
 May Sarton
 
 6
-00:00:19,680 --> 00:00:25,240
+00:00:19,460 --> 00:00:25,060
 The quote is an aphorism with a small surprise in it: being slowed down can help you.
 
 7
-00:00:25,240 --> 00:00:29,600
+00:00:25,060 --> 00:00:29,300
 Today these words are often read as comfort during a delay.
 
 8
-00:00:29,600 --> 00:00:36,520
+00:00:29,300 --> 00:00:36,280
 The job offer is late, or a knee is slow to heal, and the wait may be doing you some good.
 
 9
-00:00:36,520 --> 00:00:40,760
+00:00:36,280 --> 00:00:40,520
 Read that way, they ask you to be patient with something you didn’t choose.
 
 10
-00:00:40,760 --> 00:00:44,920
+00:00:40,520 --> 00:00:44,680
 Sarton wrote them in her journal while she was thinking about a letter.
 
 11
-00:00:44,920 --> 00:00:51,320
+00:00:44,680 --> 00:00:51,080
 A painter, married with children, had told her, “I envy your solitude with all my heart.”
 
 12
-00:00:51,320 --> 00:00:55,720
+00:00:51,080 --> 00:00:55,480
 The painter wondered whether a woman could do her own work inside a marriage.
 
 13
-00:00:55,720 --> 00:01:01,720
+00:00:55,480 --> 00:01:01,480
 Sarton decided that the real question was how a married person could find space and time.
 
 14
-00:01:01,720 --> 00:01:05,000
+00:01:01,480 --> 00:01:04,840
 Finding them was harder than it used to be, she wrote,
 
 15
-00:01:05,000 --> 00:01:08,920
+00:01:04,840 --> 00:01:08,680
 because “everything has become speeded up and overcrowded.”
 
 16
-00:01:08,920 --> 00:01:13,800
+00:01:08,680 --> 00:01:13,640
 Then come the quoted words, followed by one example: gardening.
 
 17
-00:01:13,800 --> 00:01:16,100
+00:01:13,640 --> 00:01:15,860
 The setting changes the point.
 
 18
-00:01:16,100 --> 00:01:20,500
+00:01:15,860 --> 00:01:20,260
 The painter’s trouble was a life with too little room in it, not a delay.
 
 19
-00:01:20,500 --> 00:01:25,540
+00:01:20,260 --> 00:01:25,300
 The help Sarton had in mind includes slow work that you take up yourself.
 
 20
-00:01:25,540 --> 00:01:27,540
+00:01:25,300 --> 00:01:27,380
 When your days are too crowded,
 
 21
-00:01:27,540 --> 00:01:31,860
+00:01:27,380 --> 00:01:31,620
 choose something that can’t be rushed, and let it slow you down.
 
 22
-00:01:31,860 --> 00:01:35,920
+00:01:31,620 --> 00:01:35,680
 What could you do this week that can’t be hurried?
 
 23
-00:01:35,920 --> 00:01:37,160
+00:01:35,680 --> 00:01:36,960
 In Its Setting
 
 24
-00:01:37,160 --> 00:01:42,480
+00:01:36,960 --> 00:01:42,240
 Sarton lived alone in a New Hampshire village, where she wrote and kept a garden.
 
 25
-00:01:42,480 --> 00:01:45,120
+00:01:42,240 --> 00:01:44,960
 She didn’t think everyone should live that way.
 
 26
-00:01:45,120 --> 00:01:48,480
+00:01:44,960 --> 00:01:48,240
 Living alone had perhaps helped her write some of her books,
 
 27
-00:01:48,480 --> 00:01:52,160
+00:01:48,240 --> 00:01:51,940
 she said, but at a high price in happiness.
 
 28
-00:01:52,160 --> 00:01:56,720
+00:01:51,940 --> 00:01:56,500
 A person with a family needed another way to find space and time.
 
 29
-00:01:56,720 --> 00:01:59,920
+00:01:56,500 --> 00:01:59,700
 A garden can help because it sets its own pace.
 
 30
-00:01:59,920 --> 00:02:04,320
+00:01:59,700 --> 00:02:04,100
 Seeds come up when they are ready, however busy the gardener is.
 
 31
-00:02:04,320 --> 00:02:07,680
+00:02:04,100 --> 00:02:07,460
 Earlier in the same journal, Sarton listed cooking,
 
 32
-00:02:07,680 --> 00:02:11,740
+00:02:07,460 --> 00:02:11,500
 knitting and gardening among the things that “cannot be hurried”
 
 33
-00:02:11,740 --> 00:02:15,500
+00:02:11,500 --> 00:02:15,260
 and said that they have “a very particular value.”
 
 34
-00:02:15,500 --> 00:02:20,300
+00:02:15,260 --> 00:02:20,060
 Anne Morrow Lindbergh had faced the painter’s problem about twenty years earlier.
 
 35
-00:02:20,300 --> 00:02:23,500
+00:02:20,060 --> 00:02:23,260
 She was a writer with a husband and five children.
 
 36
-00:02:23,500 --> 00:02:26,860
+00:02:23,260 --> 00:02:26,620
 In the early 1950s she left them at home
 
 37
-00:02:26,860 --> 00:02:31,160
+00:02:26,620 --> 00:02:30,920
 and spent two weeks in a small cottage on an island beach.
 
 38
-00:02:31,160 --> 00:02:34,120
+00:02:30,920 --> 00:02:33,880
 She expected the calm to fade after she went home,
 
 39
-00:02:34,120 --> 00:02:37,720
+00:02:33,880 --> 00:02:37,480
 so she took a few shells to keep on her desk as a reminder.
 
 40
-00:02:37,720 --> 00:02:41,480
+00:02:37,480 --> 00:02:41,240
 She also wrote about something small enough for an ordinary morning.
 
 41
-00:02:41,480 --> 00:02:47,480
+00:02:41,240 --> 00:02:47,240
 Arranging a bowl of flowers, she said, can give “a sense of quiet in a crowded day.”
 
 42
-00:02:47,480 --> 00:02:55,600
+00:02:47,240 --> 00:02:55,360
 The book that came out of her stay, Gift from the Sea, was a best seller in 1955.
 
 43
-00:02:55,600 --> 00:02:57,440
+00:02:55,360 --> 00:02:57,200
 In Our Use
 
 44
-00:02:57,440 --> 00:02:59,880
+00:02:57,200 --> 00:02:59,640
 The common reading keeps something true.
 
 45
-00:02:59,880 --> 00:03:05,860
+00:02:59,640 --> 00:03:05,620
 Sarton wrote “everything,” and a delay you didn’t choose can give you an hour you needed.
 
 46
-00:03:05,860 --> 00:03:10,260
+00:03:05,620 --> 00:03:10,020
 Being patient with a delay is also easier on you than fighting it.
 
 47
-00:03:10,260 --> 00:03:12,580
+00:03:10,020 --> 00:03:12,340
 What gets lost is the choice.
 
 48
-00:03:12,580 --> 00:03:14,900
+00:03:12,340 --> 00:03:14,660
 If only delays slow you down,
 
 49
-00:03:14,900 --> 00:03:18,740
+00:03:14,660 --> 00:03:18,500
 you have to wait for something to go wrong before you can rest.
 
 50
-00:03:18,740 --> 00:03:22,180
+00:03:18,500 --> 00:03:21,940
 Suppose your flight is canceled on a Friday evening.
 
 51
-00:03:22,180 --> 00:03:25,640
+00:03:21,940 --> 00:03:25,480
 You remember the quote, stop checking the departures board,
 
 52
-00:03:25,640 --> 00:03:28,120
+00:03:25,480 --> 00:03:27,880
 and read a novel for two hours.
 
 53
-00:03:28,120 --> 00:03:30,600
+00:03:27,880 --> 00:03:30,360
 You enjoy it more than you expected.
 
 54
-00:03:30,600 --> 00:03:33,800
+00:03:30,360 --> 00:03:33,560
 On Monday your calendar is as full as before.
 
 55
-00:03:33,800 --> 00:03:36,120
+00:03:33,560 --> 00:03:35,880
 If the quote is only about delays,
 
 56
-00:03:36,120 --> 00:03:40,600
+00:03:35,880 --> 00:03:40,360
 the novel stays in your bag until the next canceled flight.
 
 57
-00:03:40,600 --> 00:03:44,040
+00:03:40,360 --> 00:03:43,800
 If you read the quote as Sarton’s answer to a crowded life,
 
 58
-00:03:44,040 --> 00:03:47,000
+00:03:43,800 --> 00:03:46,760
 you look at Monday’s calendar and pick an evening.
 
 59
-00:03:47,000 --> 00:03:49,800
+00:03:46,760 --> 00:03:49,560
 You turn off your phone and read the next chapter,
 
 60
-00:03:49,800 --> 00:03:54,120
+00:03:49,560 --> 00:03:53,880
 or you knead bread, or you plant a row of beans.
 
 61
-00:03:54,120 --> 00:03:58,422
+00:03:53,880 --> 00:03:58,187
 This time you have a slow hour because you made room for one.
 
