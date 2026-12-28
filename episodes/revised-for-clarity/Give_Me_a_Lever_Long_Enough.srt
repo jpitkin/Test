@@ -23,130 +23,122 @@ The line is an epigram, a witty boast that carries a single idea.
 When something will not move, the reflex is to push harder,
 
 7
-00:00:22,560 --> 00:00:25,280
+00:00:22,560 --> 00:00:25,360
 more hours, more will, more strength.
 
 8
-00:00:25,280 --> 00:00:27,120
+00:00:25,360 --> 00:00:27,200
 Archimedes knew better.
 
 9
-00:00:27,120 --> 00:00:32,560
+00:00:27,200 --> 00:00:32,800
 His boast was not about muscle; it was about leverage, about where force is applied.
 
 10
-00:00:32,560 --> 00:00:38,860
-It is true of far more than heavy objects: what stops us is not just a shortage of force,
+00:00:32,800 --> 00:00:35,940
+The same is true of problems in our lives.
 
 11
-00:00:38,860 --> 00:00:42,780
-but effort applied through a lever pivoting on the wrong point.
+00:00:35,940 --> 00:00:38,180
+We may have enough strength and still get nowhere
 
 12
-00:00:42,780 --> 00:00:46,700
-Given a lever long enough, a solid place to stand,
+00:00:38,180 --> 00:00:40,900
+because we are pushing in the wrong place.
 
 13
-00:00:46,700 --> 00:00:51,500
-the wisdom to choose the right leverage point, and you can move the world.
+00:00:40,900 --> 00:00:44,500
+Strength alone may not move what stands in your way.
 
 14
-00:00:51,500 --> 00:00:57,100
-Have you found the leverage point that can best multiply your strength?
+00:00:44,500 --> 00:00:48,900
+Find the right leverage point, and the strength you have can be enough.
 
 15
-00:00:57,100 --> 00:00:58,920
-The Force
+00:00:48,900 --> 00:00:54,420
+Have you found the leverage point that can best multiply your strength?
 
 16
-00:00:58,920 --> 00:01:01,400
-A lever allows you to extend your reach,
+00:00:54,420 --> 00:00:56,160
+The Force
 
 17
-00:01:01,400 --> 00:01:07,320
-and the load that defies one pair of hands yields to the same hands on a long enough arm.
+00:00:56,160 --> 00:00:58,720
+A lever allows you to extend your reach,
 
 18
-00:01:07,320 --> 00:01:13,800
-So it is with effort in a life: patience, work, and will genuinely move things,
+00:00:58,720 --> 00:01:04,720
+and the load that defies one pair of hands yields to the same hands on a long enough arm.
 
 19
-00:01:13,800 --> 00:01:17,000
-and much of what looks immovable is only waiting for enough reach
+00:01:04,720 --> 00:01:11,080
+So it is with effort in a life: patience, work, and will genuinely move things,
 
 20
-00:01:17,000 --> 00:01:19,640
-and leverage brought to bear on it.
+00:01:11,080 --> 00:01:14,360
+and much of what looks immovable is only waiting for enough reach
 
 21
-00:01:19,640 --> 00:01:24,040
-A team of modern builders set out to raise a standing stone the old way,
+00:01:14,360 --> 00:01:17,000
+and leverage brought to bear on it.
 
 22
-00:01:24,040 --> 00:01:26,200
-with nothing the ancients lacked.
+00:01:17,000 --> 00:01:21,400
+A team of modern builders set out to raise a standing stone the old way,
 
 23
-00:01:26,200 --> 00:01:31,320
-They levered one end up a finger’s width, packed timber beneath to hold the gain,
+00:01:21,400 --> 00:01:23,560
+with nothing the ancients lacked.
 
 24
-00:01:31,320 --> 00:01:35,240
-then shifted the post that served as a fulcrum and levered again.
+00:01:23,560 --> 00:01:28,680
+They levered one end up a finger’s width, packed timber beneath to hold the gain,
 
 25
-00:01:35,240 --> 00:01:39,160
-Rocking a twelve-ton block from side to side on those pivots,
+00:01:28,680 --> 00:01:32,600
+then shifted the post that served as a fulcrum and levered again.
 
 26
-00:01:39,160 --> 00:01:45,960
-a dozen people walked it upright, a feat no crowd could manage by muscle alone.
+00:01:32,600 --> 00:01:36,520
+Rocking a twelve-ton block from side to side on those pivots,
 
 27
-00:01:45,960 --> 00:01:47,480
-The Point
+00:01:36,520 --> 00:01:43,320
+a dozen people walked it upright, a feat no crowd could manage by muscle alone.
 
 28
-00:01:47,480 --> 00:01:51,260
-The outcome depends on where the effort is applied.
+00:01:43,320 --> 00:01:44,840
+The Point
 
 29
-00:01:51,260 --> 00:01:55,500
-The right leverage point is not something you can invent and place at will;
+00:01:44,840 --> 00:01:48,620
+The outcome depends on where the effort is applied.
 
 30
-00:01:55,500 --> 00:01:58,620
-you have to find it among the ones that exist.
+00:01:48,620 --> 00:01:52,860
+The right leverage point is not something you can invent and place at will;
 
 31
-00:01:58,620 --> 00:02:03,100
-This is one reason people wear themselves out: not too little strength,
+00:01:52,860 --> 00:01:55,980
+you have to find it among the ones that exist.
 
 32
-00:02:03,100 --> 00:02:08,080
-but strength laid against a point that doesn’t provide effective leverage.
+00:01:55,980 --> 00:02:00,460
+This is one reason people wear themselves out: not too little strength,
 
 33
-00:02:08,080 --> 00:02:11,840
-You throw your whole self at the problem that has weighed on you for years,
+00:02:00,460 --> 00:02:05,420
+but strength laid against a point that doesn’t provide effective leverage.
 
 34
-00:02:11,840 --> 00:02:13,600
-and it does not budge.
+00:02:05,420 --> 00:02:09,820
+You remind your son every night to do his homework, and nothing changes.
 
 35
-00:02:13,600 --> 00:02:16,480
-The failure feels like proof you are not enough.
+00:02:09,820 --> 00:02:14,220
+Then you ask what makes it hard and learn that he is lost in math.
 
 36
-00:02:16,480 --> 00:02:21,520
-But watch where your effort is applied: on the nearest, most obvious point,
-
-37
-00:02:21,520 --> 00:02:27,340
-the one closest to you and easiest to reach, and all your strength barely stirs it.
-
-38
-00:02:27,340 --> 00:02:31,982
-The point that would have provided the needed leverage waited somewhere else.
+00:02:14,220 --> 00:02:18,254
+An hour of help does more than another month of reminders.
 
