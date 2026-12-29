@@ -25,5 +25,12 @@ Do not rename a file after it has been published: the episode ID is based on
 the filename, so a rename makes it look like a new episode and loses its
 playback position.
 
-The repository and the published files are public. GitHub Pages allows 1 GB in
-total.
+The audio is served from a Cloudflare R2 bucket, `podcast-audio`, at
+`https://audio.revisedforclarity.com/episodes/`. Each build copies new and
+changed audio there and checks every address before the feeds are published. It
+needs three repository secrets: `R2_ENDPOINT`, `R2_ACCESS_KEY_ID` and
+`R2_SECRET_ACCESS_KEY`. Deleting an episode here does not delete its audio from
+the bucket.
+
+The repository and the published files are public. GitHub Pages, which serves
+the feeds and transcripts, allows 1 GB in total.

@@ -40,7 +40,7 @@ EPISODES_DIR = Path("episodes")
 # Audio is served from a Cloudflare R2 bucket (scripts/upload_audio.py fills it).
 # IN_BUCKET lists the filenames that the feeds take from there; None means all.
 AUDIO_BASE_URL = "https://audio.revisedforclarity.com"
-IN_BUCKET = {"Still_Fighting.mp3"}
+IN_BUCKET = None
 AUDIO_TYPES = {
     ".mp3": "audio/mpeg",
     ".m4a": "audio/mp4",
