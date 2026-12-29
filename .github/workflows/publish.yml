@@ -24,7 +24,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - run: pip install mutagen
+      - run: pip install mutagen boto3
+      - name: Copy the audio to Cloudflare
+        run: python scripts/upload_audio.py
+        env:
+          R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       - id: pages
         uses: actions/configure-pages@v5
       - run: python scripts/build_feed.py "${{ steps.pages.outputs.base_url }}" _site

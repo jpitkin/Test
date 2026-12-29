@@ -37,6 +37,10 @@ SHOWS = {  # folder in episodes/ -> (title, description)
 }
 FEED_AUTHOR = "John"
 EPISODES_DIR = Path("episodes")
+# Audio is served from a Cloudflare R2 bucket (scripts/upload_audio.py fills it).
+# IN_BUCKET lists the filenames that the feeds take from there; None means all.
+AUDIO_BASE_URL = "https://audio.revisedforclarity.com"
+IN_BUCKET = {"Still_Fighting.mp3"}
 AUDIO_TYPES = {
     ".mp3": "audio/mpeg",
     ".m4a": "audio/mp4",
@@ -45,6 +49,10 @@ AUDIO_TYPES = {
     ".opus": "audio/ogg",
     ".wav": "audio/wav",
 }
+
+
+def in_bucket(filename: str) -> bool:
+    return IN_BUCKET is None or filename in IN_BUCKET
 
 
 def first_commit_date(path: Path) -> datetime:
@@ -93,7 +101,7 @@ def load_episode(path: Path, base_url: str) -> dict:
         "duration": duration,
         "date": first_commit_date(path),
         "guid": "claude-audio-" + hashlib.sha1(path.name.encode()).hexdigest(),
-        "url": f"{base_url}/episodes/{quote(path.name)}",
+        "url": f"{AUDIO_BASE_URL if in_bucket(path.name) else base_url}/episodes/{quote(path.name)}",
         "size": path.stat().st_size,
         "type": AUDIO_TYPES[path.suffix.lower()],
         "description": notes.read_text(encoding="utf-8").strip() if notes.is_file() else None,
