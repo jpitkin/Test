@@ -1,152 +1,164 @@
 1
-00:00:00,540 --> 00:00:03,020
+00:00:00,540 --> 00:00:03,100
 Learning Is Not Wisdom
 
 2
-00:00:03,020 --> 00:00:07,820
-Knowledge becomes wisdom only when you live by it
+00:00:03,100 --> 00:00:08,700
+Doing what God asks can help you understand what you have learned
 
 3
-00:00:07,820 --> 00:00:11,100
+00:00:08,700 --> 00:00:11,980
 “No man can receive a fulness of truth unless he
 
 4
-00:00:11,100 --> 00:00:13,980
+00:00:11,980 --> 00:00:14,860
 keeps the commandments of our Father in heaven.
 
 5
-00:00:13,980 --> 00:00:16,080
+00:00:14,860 --> 00:00:16,960
 Learning is not wisdom.
 
 6
-00:00:16,080 --> 00:00:20,720
+00:00:16,960 --> 00:00:21,600
 We have been misled into thinking that learning is the ultimate in education.
 
 7
-00:00:20,720 --> 00:00:24,160
+00:00:21,600 --> 00:00:25,040
 True education must result in wisdom.”
 
 8
-00:00:24,160 --> 00:00:26,320
+00:00:25,040 --> 00:00:27,200
 Joseph Fielding Smith
 
 9
-00:00:26,320 --> 00:00:31,120
+00:00:27,200 --> 00:00:32,000
 The quote is a declaration about what education is for.
 
 10
-00:00:31,120 --> 00:00:35,460
-There is a difference between gathering information and building character.
+00:00:32,000 --> 00:00:36,480
+It begins with the commandments, before it mentions learning at all.
 
 11
-00:00:35,460 --> 00:00:38,740
-A person can keep learning but never change how they live,
+00:00:36,480 --> 00:00:39,520
+That may seem out of place in a talk about education,
 
 12
-00:00:38,740 --> 00:00:43,380
-and then their knowledge stays theory and never becomes good judgment.
+00:00:39,520 --> 00:00:44,000
+but some truths are hard to understand until you live by them.
 
 13
-00:00:43,380 --> 00:00:45,620
-Groups can fall into this too.
+00:00:44,000 --> 00:00:47,120
+You can read a shelf of books about forgiveness.
 
 14
-00:00:45,620 --> 00:00:48,660
-When credentials are rewarded more than judgment,
+00:00:47,120 --> 00:00:50,640
+You will know more about it after you forgive your brother.
 
 15
-00:00:48,660 --> 00:00:51,380
-people can be put in charge who know a great deal
+00:00:50,640 --> 00:00:53,380
+This isn’t a reason to stop learning.
 
 16
-00:00:51,380 --> 00:00:55,440
-but are not wise enough to lead when things get hard.
-
-17
-00:00:55,440 --> 00:00:58,560
-But wisdom without learning has its own limits.
-
-18
-00:00:58,560 --> 00:01:02,400
+00:00:53,380 --> 00:00:57,140
 A good person who knows little can still make poor decisions.
 
+17
+00:00:57,140 --> 00:01:02,900
+Learning can tell you what is right, and obeying God can teach you why it matters.
+
+18
+00:01:02,900 --> 00:01:06,260
+You can learn what is true and still not be wise.
+
 19
-00:01:02,400 --> 00:01:07,600
-Wisdom grows from learning that is lived, not from either one alone.
+00:01:06,260 --> 00:01:10,780
+Wisdom grows as you keep the commandments you already know.
 
 20
-00:01:07,600 --> 00:01:12,360
-Learning is not wisdom until you live by what you learn.
+00:01:10,780 --> 00:01:15,980
+Which commandment do you understand well but find hard to keep?
 
 21
-00:01:12,360 --> 00:01:17,640
-Is there something you have learned that you could start living by this week?
-
-22
-00:01:17,640 --> 00:01:19,240
+00:01:15,980 --> 00:01:17,660
 What’s There
 
+22
+00:01:17,660 --> 00:01:21,340
+Some things become clear only after you act on them.
+
 23
-00:01:19,240 --> 00:01:23,000
-Knowing what is right and doing it are different skills.
+00:01:21,340 --> 00:01:26,060
+Jesus said this about His own teaching, in a Bible verse from John:
 
 24
-00:01:23,000 --> 00:01:28,680
-A person can master the facts of a field and still lack the judgment to use them well.
+00:01:26,060 --> 00:01:30,050
+“If any man will do his will, he shall know of the doctrine.”
 
 25
-00:01:28,680 --> 00:01:34,440
-Long-Term Capital Management, a hedge fund founded in 1994,
+00:01:30,050 --> 00:01:35,000
+Naaman, the captain of the Syrian army, went to Israel to be healed of leprosy.
 
 26
-00:01:34,440 --> 00:01:40,680
-counted two winners of the 1997 Nobel Prize in economics among its partners.
+00:01:35,000 --> 00:01:40,440
+The prophet Elisha sent a messenger to tell him to wash in the Jordan River seven times.
 
 27
-00:01:40,680 --> 00:01:44,680
-Its models were among the most sophisticated on Wall Street.
+00:01:40,440 --> 00:01:42,200
+Naaman was angry.
 
 28
-00:01:44,680 --> 00:01:49,500
-In 1998 it lost billions of dollars in a few months,
+00:01:42,200 --> 00:01:44,600
+He had expected the prophet to come out to him,
 
 29
-00:01:49,500 --> 00:01:55,420
-and the Federal Reserve Bank of New York organized a rescue by its creditors.
+00:01:44,600 --> 00:01:47,360
+and he thought the rivers at home were better.
 
 30
-00:01:55,420 --> 00:01:57,100
-What’s More
+00:01:47,360 --> 00:01:50,800
+His servants persuaded him to try it, and he was healed.
 
 31
-00:01:57,100 --> 00:02:00,860
-Good intentions without knowledge can also go wrong.
+00:01:50,800 --> 00:01:53,280
+Then he told Elisha, “Behold,
 
 32
-00:02:00,860 --> 00:02:04,300
-If you trust your character to make up for what you never learned,
+00:01:53,280 --> 00:01:58,560
+now I know that there is no God in all the earth, but in Israel.”
 
 33
-00:02:04,300 --> 00:02:07,280
-you can do harm while meaning well.
+00:01:58,560 --> 00:02:00,240
+What’s More
 
 34
-00:02:07,280 --> 00:02:11,040
-Say a friend asks your advice on a large investment.
+00:02:00,240 --> 00:02:03,920
+Good intentions without knowledge can also go wrong.
 
 35
-00:02:11,040 --> 00:02:14,080
-You are honest and careful, and you want to help.
+00:02:03,920 --> 00:02:07,580
+If you trust your character to make up for what you never learned,
 
 36
-00:02:14,080 --> 00:02:15,840
-You don’t understand the investment,
+00:02:07,580 --> 00:02:10,220
+you can do harm while meaning well.
 
 37
-00:02:15,840 --> 00:02:19,760
-but you give your opinion anyway, and your friend follows it.
+00:02:10,220 --> 00:02:14,140
+Say a friend asks your advice on a large investment.
 
 38
-00:02:19,760 --> 00:02:23,701
+00:02:14,140 --> 00:02:17,180
+You are honest and careful, and you want to help.
+
+39
+00:02:17,180 --> 00:02:18,940
+You don’t understand the investment,
+
+40
+00:02:18,940 --> 00:02:22,940
+but you give your opinion anyway, and your friend follows it.
+
+41
+00:02:22,940 --> 00:02:26,709
 Your character was sound, but your advice wasn’t.
 

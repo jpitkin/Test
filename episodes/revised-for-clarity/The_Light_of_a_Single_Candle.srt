@@ -1,156 +1,160 @@
 1
-00:00:00,540 --> 00:00:03,340
+00:00:00,460 --> 00:00:03,340
 The Light of a Single Candle
 
 2
-00:00:03,340 --> 00:00:08,060
-One flame endures, but the dark needs many
+00:00:03,340 --> 00:00:07,420
+You don’t have to help everyone to help someone
 
 3
-00:00:08,060 --> 00:00:13,100
+00:00:07,420 --> 00:00:12,460
 “All the darkness of the world cannot extinguish the light of a single candle,
 
 4
-00:00:13,100 --> 00:00:16,833
+00:00:12,460 --> 00:00:16,193
 yet one candle can illuminate all the darkness.”
 
 5
-00:00:16,833 --> 00:00:19,500
+00:00:16,193 --> 00:00:18,860
 Hasidic proverb
 
 6
-00:00:19,500 --> 00:00:22,620
+00:00:18,860 --> 00:00:21,980
 This line surfaces most often around Hanukkah,
 
 7
-00:00:22,620 --> 00:00:27,900
+00:00:21,980 --> 00:00:27,260
 the Jewish festival of lights, when a lamp is kindled on each of eight nights.
 
 8
-00:00:27,900 --> 00:00:29,980
+00:00:27,260 --> 00:00:29,340
 The proverb is an aphorism,
 
 9
-00:00:29,980 --> 00:00:35,100
+00:00:29,340 --> 00:00:34,540
 built on the paradox that one small flame outlasts all the dark.
 
 10
-00:00:35,100 --> 00:00:39,040
-The proverb makes two claims about one flame.
+00:00:34,540 --> 00:00:37,540
+When you hear about all the trouble in the world,
 
 11
-00:00:39,040 --> 00:00:42,960
-All the darkness in the world cannot put a candle out.
+00:00:37,540 --> 00:00:40,660
+your own help can seem too small to matter.
 
 12
-00:00:42,960 --> 00:00:48,320
-And that same candle, all on its own, can light up the whole of the dark.
+00:00:40,660 --> 00:00:43,940
+A meal for one family won’t end hunger.
 
 13
-00:00:48,320 --> 00:00:51,040
-One small flame, the saying holds,
+00:00:43,940 --> 00:00:47,940
+An hour with one lonely man won’t end loneliness.
 
 14
-00:00:51,040 --> 00:00:55,920
-is both impossible to extinguish and enough to answer any darkness.
+00:00:47,940 --> 00:00:51,060
+One candle can’t light the whole world either.
 
 15
-00:00:55,920 --> 00:00:58,840
-The second half quietly overreaches.
+00:00:51,060 --> 00:00:55,460
+But someone who is sitting in the dark doesn’t need the whole world lit.
 
 16
-00:00:58,840 --> 00:01:04,920
-One candle does not illuminate all the darkness; it lights a corner, not a world.
+00:00:55,460 --> 00:01:01,780
+That person needs a light nearby, and one candle is enough to see a face or find the door.
 
 17
-00:01:04,920 --> 00:01:07,320
-No darkness can put out a candle.
+00:01:01,780 --> 00:01:04,660
+You don’t have to wait until you can help everyone.
 
 18
-00:01:07,320 --> 00:01:10,440
-It takes many candles to light the dark.
+00:01:04,660 --> 00:01:07,300
+Start with someone you can reach.
 
 19
-00:01:10,440 --> 00:01:16,200
-What is the one dark corner close enough for your own small light to reach?
+00:01:07,300 --> 00:01:10,420
+You can’t light the whole world with one candle.
 
 20
-00:01:16,200 --> 00:01:18,680
-What One Flame Lights
+00:01:10,420 --> 00:01:15,520
+You can light the corner where you are standing, and the dark can’t put it out.
 
 21
-00:01:18,680 --> 00:01:23,000
-The first half is exactly true, and truer the darker it gets.
+00:01:15,520 --> 00:01:21,200
+Who near you is having a dark time, and what small thing could you do?
 
 22
-00:01:23,000 --> 00:01:27,800
-Darkness is the absence of light, not a force that pushes against it,
+00:01:21,200 --> 00:01:23,520
+What One Flame Lights
 
 23
-00:01:27,800 --> 00:01:33,320
-so no amount of surrounding dark can dim the flame or shrink the circle it lights.
+00:01:23,520 --> 00:01:26,720
+A small light matters most where there is no other.
 
 24
-00:01:33,320 --> 00:01:39,380
-What the candle reaches, it reaches fully, and the dark around it changes none of that.
+00:01:26,720 --> 00:01:29,680
+In a bright room, few people notice a candle.
 
 25
-00:01:39,380 --> 00:01:44,420
-As the story is told, in Bergen-Belsen on Hanukkah in 1943,
+00:01:29,680 --> 00:01:33,360
+In a dark one, everyone turns toward it.
 
 26
-00:01:44,420 --> 00:01:49,620
-prisoners had no lamp, no candles, and no oil for the holiday's kindling.
+00:01:33,360 --> 00:01:38,160
+As the story is told, in Bergen-Belsen on Hanukkah in 1943,
 
 27
-00:01:49,620 --> 00:01:53,940
-A rabbi they called the Bluzhever Rebbe made a lamp from a wooden clog,
+00:01:38,160 --> 00:01:43,360
+prisoners had no lamp, no candles, and no oil for the holiday's kindling.
 
 28
-00:01:53,940 --> 00:01:59,220
-wicks from threads pulled out of a camp uniform, and oil from black shoe polish.
+00:01:43,360 --> 00:01:47,440
+A rabbi they called the Bluzhever Rebbe made a lamp from a wooden clog,
 
 29
-00:01:59,220 --> 00:02:06,260
-Not far from heaps of the dead, the living gathered, and he set that small flame burning.
+00:01:47,440 --> 00:01:53,080
+wicks from threads pulled out of a camp uniform, and oil from black shoe polish.
 
 30
-00:02:06,260 --> 00:02:08,900
-How Far One Flame Reaches
+00:01:53,080 --> 00:02:00,040
+Not far from heaps of the dead, the living gathered, and he set that small flame burning.
 
 31
-00:02:08,900 --> 00:02:14,160
-The light thins fast with distance, and a few feet past the flame it gives out.
+00:02:00,040 --> 00:02:02,600
+How Far One Flame Reaches
 
 32
-00:02:14,160 --> 00:02:17,760
-The saying says nothing of this, and nothing of the cost:
+00:02:02,600 --> 00:02:05,240
+The light of a candle doesn’t reach far,
 
 33
-00:02:17,760 --> 00:02:22,080
-someone has to carry the flame, shield it, and keep it lit.
+00:02:05,240 --> 00:02:08,920
+so someone has to carry it to the place where it is needed.
 
 34
-00:02:22,080 --> 00:02:24,160
-You are holding the candle now.
+00:02:08,920 --> 00:02:14,120
+One person can’t be everywhere, and other corners will need other people.
 
 35
-00:02:24,160 --> 00:02:29,680
-You stand in the middle of a large dark room and lift it as high as your arm will go.
+00:02:14,120 --> 00:02:16,120
+You are holding the candle now.
 
 36
-00:02:29,680 --> 00:02:35,600
-A small circle of light falls at your feet, and past it the walls disappear into the dark.
+00:02:16,120 --> 00:02:21,720
+You stand in the middle of a large dark room and lift it as high as your arm will go.
 
 37
-00:02:35,600 --> 00:02:40,400
-You cross toward the far corner, and the corner you left goes dark behind you.
+00:02:21,720 --> 00:02:27,740
+A small circle of light falls at your feet, and past it the walls disappear into the dark.
 
 38
-00:02:40,400 --> 00:02:42,560
-The light never filled the room.
+00:02:27,740 --> 00:02:32,460
+You cross toward the far corner, and the corner you left goes dark behind you.
 
 39
-00:02:42,560 --> 00:02:45,108
+00:02:32,460 --> 00:02:34,620
+The light never filled the room.
+
+40
+00:02:34,620 --> 00:02:37,129
 It lit only where you carried it.
 

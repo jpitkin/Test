@@ -11,94 +11,114 @@ Success is kept by the effort that earned it
 Do you expect to stay good at something you no longer practice?
 
 4
-00:00:11,420 --> 00:00:16,620
-“Success is not owned, it is rented - and that rent is due every day.”
+00:00:11,420 --> 00:00:13,500
+“Success is never owned.
 
 5
-00:00:16,620 --> 00:00:18,720
-Rory Vaden
+00:00:13,500 --> 00:00:17,660
+Success is only rented, and the rent is due every day.”
 
 6
-00:00:18,720 --> 00:00:24,560
-The line is an aphorism, and its twist is that success is rented, not owned.
+00:00:17,660 --> 00:00:19,760
+Rory Vaden
 
 7
-00:00:24,560 --> 00:00:26,800
-Ownership means the thing is settled.
+00:00:19,760 --> 00:00:25,680
+The line is an aphorism, and its twist is that success is rented, not owned.
 
 8
-00:00:26,800 --> 00:00:30,960
-You paid once, the deed is yours, and the matter is closed.
+00:00:25,680 --> 00:00:28,000
+Ownership means the thing is settled.
 
 9
-00:00:30,960 --> 00:00:33,200
-Rent means nothing is settled.
+00:00:28,000 --> 00:00:32,160
+You paid once, the deed is yours, and the matter is closed.
 
 10
-00:00:33,200 --> 00:00:37,300
-The habits that got you somewhere are the same habits that keep you there,
+00:00:32,160 --> 00:00:34,720
+Rent has to be paid again and again.
 
 11
-00:00:37,300 --> 00:00:42,260
-and stopping them doesn’t preserve what you built — it starts the clock on losing it.
+00:00:34,720 --> 00:00:38,860
+The habits that earned your success are the same habits that keep it,
 
 12
-00:00:42,260 --> 00:00:44,980
-You are not being punished for a new failure.
+00:00:38,860 --> 00:00:41,900
+and when you drop them, you can start to lose what you built.
 
 13
-00:00:44,980 --> 00:00:50,100
-You are being charged for an old arrangement you thought you had bought your way out of.
+00:00:41,900 --> 00:00:44,060
+You may not have done anything wrong.
 
 14
-00:00:50,100 --> 00:00:53,540
-Success is often kept by the same effort that earned it,
+00:00:44,060 --> 00:00:46,620
+You only stopped paying the rent.
 
 15
-00:00:53,540 --> 00:00:57,440
-and stopping that effort usually starts the loss.
+00:00:46,620 --> 00:00:50,060
+The work that earned your success is the work that keeps it.
 
 16
-00:00:57,440 --> 00:01:01,600
-What did you build that you would keep paying for?
+00:00:50,060 --> 00:00:53,660
+Stop doing it, and you can lose what you built.
 
 17
-00:01:01,600 --> 00:01:08,320
-Wilt Chamberlain shot free throws underhand in 1962 and made 61% of them,
+00:00:53,660 --> 00:00:57,393
+What have you built that needs more of your effort now?
 
 18
-00:01:08,320 --> 00:01:13,780
-his career best, the same season he scored 100 points in a game.
+00:00:57,393 --> 00:01:01,980
+Ignacy Paderewski was one of the most famous pianists in the world
 
 19
-00:01:13,780 --> 00:01:18,580
-He thought the underhand style looked foolish and went back to shooting overhand.
+00:01:01,980 --> 00:01:05,580
+when he gave up his concerts to work for Poland’s independence.
 
 20
-00:01:18,580 --> 00:01:22,180
-He stopped, and the percentage never came back.
+00:01:05,580 --> 00:01:09,020
+In 1919 he became prime minister.
 
 21
-00:01:22,180 --> 00:01:26,180
-Picture a language you got fluent in over three years abroad.
+00:01:09,020 --> 00:01:13,900
+By the time he left politics, he had gone about four years without playing,
 
 22
-00:01:26,180 --> 00:01:28,580
-You come home and stop speaking it.
+00:01:13,900 --> 00:01:16,700
+and people said that he had forgotten how.
 
 23
-00:01:28,580 --> 00:01:31,500
-Nothing dramatic happens the first month.
+00:01:16,700 --> 00:01:18,520
+He was past sixty.
 
 24
-00:01:31,500 --> 00:01:36,380
-Then a word goes missing mid-sentence, and you reach for it and find nothing there.
+00:01:18,520 --> 00:01:20,760
+He practiced hard for about half a year,
 
 25
-00:01:36,380 --> 00:01:39,660
-A year on, someone speaks to you in that language
+00:01:20,760 --> 00:01:25,560
+and in November 1922 he played at Carnegie Hall again.
 
 26
-00:01:39,660 --> 00:01:43,472
+00:01:25,560 --> 00:01:29,640
+Picture a language you got fluent in over three years abroad.
+
+27
+00:01:29,640 --> 00:01:32,040
+You come home and stop speaking it.
+
+28
+00:01:32,040 --> 00:01:34,940
+Nothing dramatic happens the first month.
+
+29
+00:01:34,940 --> 00:01:39,820
+Then a word goes missing mid-sentence, and you reach for it and find nothing there.
+
+30
+00:01:39,820 --> 00:01:43,100
+A year on, someone speaks to you in that language
+
+31
+00:01:43,100 --> 00:01:46,736
 and you understand every word but can’t answer.
 
