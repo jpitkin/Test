@@ -7,19 +7,19 @@ Learning How to Sail My Ship
 Skill takes the fear out of storms, though not the danger
 
 3
-00:00:08,380 --> 00:00:12,940
+00:00:08,380 --> 00:00:12,407
 “I'm not afraid of storms for I'm learning how to sail my ship.”
 
 4
-00:00:12,940 --> 00:00:15,340
+00:00:12,407 --> 00:00:15,340
 Louisa May Alcott
 
 5
-00:00:15,340 --> 00:00:19,400
+00:00:15,340 --> 00:00:19,480
 The line is a motto, a principle to live by.
 
 6
-00:00:19,400 --> 00:00:22,840
+00:00:19,480 --> 00:00:22,840
 Hoping for an easy life is a frustrating strategy,
 
 7
@@ -39,11 +39,11 @@ and we can start treating challenges as practice rather than disasters.
 If we spend years hiding from every hardship,
 
 11
-00:00:39,680 --> 00:00:44,080
+00:00:39,680 --> 00:00:44,000
 we might never build the strength to handle real trouble when it comes.
 
 12
-00:00:44,080 --> 00:00:46,720
+00:00:44,000 --> 00:00:46,720
 But skill doesn’t make a person safe.
 
 13
@@ -51,86 +51,90 @@ But skill doesn’t make a person safe.
 Some storms are bigger than any sailor,
 
 14
-00:00:49,360 --> 00:00:53,840
+00:00:49,360 --> 00:00:54,040
 and a little fear is part of what keeps a skilled person careful.
 
 15
-00:00:53,840 --> 00:00:59,840
-As I learn to sail my ship, I fear storms less, and I still respect them.
+00:00:54,040 --> 00:00:57,000
+You can’t keep storms from coming into your life.
 
 16
-00:00:59,840 --> 00:01:06,480
-Is there a hard situation you could start learning to handle instead of avoiding?
+00:00:57,000 --> 00:01:01,960
+You can learn to handle them, and the more you learn, the less you have to fear.
 
 17
-00:01:06,480 --> 00:01:08,080
-What’s There
+00:01:01,960 --> 00:01:08,680
+Is there a hard situation you could start learning to handle instead of avoiding?
 
 18
-00:01:08,080 --> 00:01:11,040
-Fear often comes from feeling helpless.
+00:01:08,680 --> 00:01:10,280
+What’s There
 
 19
-00:01:11,040 --> 00:01:15,680
-As skill grows, the same situation feels less like a threat
+00:01:10,280 --> 00:01:13,380
+Fear often comes from feeling helpless.
 
 20
-00:01:15,680 --> 00:01:18,800
-and more like a problem you know how to work on.
+00:01:13,380 --> 00:01:17,540
+As skill grows, the same situation feels less like a threat
 
 21
-00:01:18,800 --> 00:01:24,320
-In 1895 Joshua Slocum, a retired sea captain,
+00:01:17,540 --> 00:01:20,980
+and more like a problem you know how to work on.
 
 22
-00:01:24,320 --> 00:01:29,760
-set out from Boston alone in the Spray, an old sloop he had rebuilt himself.
+00:01:20,980 --> 00:01:26,420
+In 1895 Joshua Slocum, a retired sea captain,
 
 23
-00:01:29,760 --> 00:01:34,660
-Over three years he sailed through gales and heavy seas around the world,
+00:01:26,420 --> 00:01:32,140
+set out from Boston alone in the Spray, an old sloop he had rebuilt himself.
 
 24
-00:01:34,660 --> 00:01:39,460
-returning to Newport, Rhode Island, in 1898.
+00:01:32,140 --> 00:01:36,540
+Over three years he sailed through gales and heavy seas around the world,
 
 25
-00:01:39,460 --> 00:01:44,180
-He was the first person to sail around the world alone.
+00:01:36,540 --> 00:01:41,580
+returning to Newport, Rhode Island, in 1898.
 
 26
-00:01:44,180 --> 00:01:45,860
-What’s More
+00:01:41,580 --> 00:01:46,300
+He was the first person to sail around the world alone.
 
 27
-00:01:45,860 --> 00:01:49,140
-Skill can also make a person too confident.
+00:01:46,300 --> 00:01:47,980
+What’s More
 
 28
-00:01:49,140 --> 00:01:53,740
-If you think learning to sail means you no longer need to fear storms,
+00:01:47,980 --> 00:01:51,520
+Skill can also make a person too confident.
 
 29
-00:01:53,740 --> 00:01:55,820
-you may head out when you shouldn’t.
+00:01:51,520 --> 00:01:55,600
+If you think learning to sail means you no longer need to fear storms,
 
 30
-00:01:55,820 --> 00:02:00,060
-Say you have hiked mountain trails for years and know what you are doing.
+00:01:55,600 --> 00:01:57,920
+you may head out when you shouldn’t.
 
 31
-00:02:00,060 --> 00:02:02,540
-A storm is forecast for the afternoon,
+00:01:57,920 --> 00:02:02,240
+Say you have hiked mountain trails for years and know what you are doing.
 
 32
-00:02:02,540 --> 00:02:06,780
-but you are experienced, so you go for the summit anyway.
+00:02:02,240 --> 00:02:04,640
+A storm is forecast for the afternoon,
 
 33
-00:02:06,780 --> 00:02:10,180
-Lightning starts while you are above the tree line.
+00:02:04,640 --> 00:02:09,000
+but you are experienced, so you go for the summit anyway.
 
 34
-00:02:10,180 --> 00:02:15,132
+00:02:09,000 --> 00:02:12,040
+Lightning starts while you are above the tree line.
+
+35
+00:02:12,040 --> 00:02:17,087
 Your skill got you up the mountain, and it also talked you out of turning back.
 

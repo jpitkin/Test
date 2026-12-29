@@ -1,112 +1,148 @@
 1
-00:00:00,460 --> 00:00:03,020
+00:00:00,460 --> 00:00:03,100
 Our Deeds Determine Us
 
 2
-00:00:03,020 --> 00:00:07,980
-Habits shape who you are, and you can still change them
+00:00:03,100 --> 00:00:07,180
+How one wrong choice can lead to another
 
 3
-00:00:07,980 --> 00:00:12,700
+00:00:07,180 --> 00:00:11,900
 “Our deeds determine us, as much as we determine our deeds.”
 
 4
-00:00:12,700 --> 00:00:14,700
+00:00:11,900 --> 00:00:13,900
 George Eliot
 
 5
-00:00:14,700 --> 00:00:20,600
+00:00:13,900 --> 00:00:19,960
 The line is an aphorism, and its twist is that the shaping runs both ways.
 
 6
-00:00:20,600 --> 00:00:23,880
-Who you are is shaped by what you do each day.
+00:00:19,960 --> 00:00:23,920
+We usually think of a deed as something we do and then leave behind.
 
 7
-00:00:23,880 --> 00:00:26,840
-Each action makes the next one like it easier,
+00:00:23,920 --> 00:00:28,280
+Eliot saw that a deed can also push us toward the next one.
 
 8
-00:00:26,840 --> 00:00:31,640
-so character is built through habit, not only through good intentions.
+00:00:28,280 --> 00:00:32,760
+After you tell a lie, you may need a second lie to protect the first,
 
 9
-00:00:31,640 --> 00:00:34,280
-But the past doesn’t settle the future.
+00:00:32,760 --> 00:00:36,960
+and the second can feel reasonable because of the first.
 
 10
-00:00:34,280 --> 00:00:37,280
-Habits can lock a person into a pattern,
+00:00:36,960 --> 00:00:42,400
+It can start with an honest person who only wants to avoid one awkward conversation.
 
 11
-00:00:37,280 --> 00:00:42,080
-and it is easy to forget that you can still step back and choose differently.
+00:00:42,400 --> 00:00:45,040
+But the past doesn’t settle the future.
 
 12
-00:00:42,080 --> 00:00:46,400
-Our deeds shape us, and we can still choose the next deed.
+00:00:45,040 --> 00:00:51,280
+You can still tell the truth, and it is usually easier after one lie than after ten.
 
 13
-00:00:46,400 --> 00:00:49,600
-Which daily habit is shaping you most right now,
+00:00:51,280 --> 00:00:55,520
+One wrong choice can make the next one easier to excuse.
 
 14
-00:00:49,600 --> 00:00:53,840
-and is it making you the person you want to be?
+00:00:55,520 --> 00:00:59,360
+You can stop the pattern by admitting the first misdeed.
 
 15
-00:00:53,840 --> 00:00:55,760
-What’s There
+00:00:59,360 --> 00:01:04,960
+Is there something small you have been excusing that you could admit today?
 
 16
-00:00:55,760 --> 00:00:58,880
-Small repeated actions add up to a person.
+00:01:04,960 --> 00:01:06,560
+What’s There
 
 17
-00:00:58,880 --> 00:01:03,120
-Each time you act a certain way, that way becomes more natural,
+00:01:06,560 --> 00:01:08,400
+When we have done something wrong,
 
 18
-00:01:03,120 --> 00:01:06,240
-and over years it becomes who you are.
+00:01:08,400 --> 00:01:13,020
+it is tempting to change our idea of right and wrong to fit it.
 
 19
-00:01:06,240 --> 00:01:09,280
-In prison in the late 1940s,
+00:01:13,020 --> 00:01:15,980
+That can be easier than admitting what we did.
 
 20
-00:01:09,280 --> 00:01:15,660
-Malcolm X copied out a dictionary page by page to improve his reading and writing.
+00:01:15,980 --> 00:01:19,820
+The line comes from a novel about a carpenter named Adam Bede.
 
 21
-00:01:15,660 --> 00:01:21,980
-The habit of study he built there carried him into a life as a speaker and leader.
+00:01:19,820 --> 00:01:22,780
+Arthur Donnithorne, the young heir to an estate,
 
 22
-00:01:21,980 --> 00:01:23,740
-What’s More
+00:01:22,780 --> 00:01:27,340
+has been secretly meeting Hetty, a farm girl he doesn’t plan to marry.
 
 23
-00:01:23,740 --> 00:01:27,260
-Habits can also make change feel impossible.
+00:01:27,340 --> 00:01:31,120
+His friend Adam, who loves her, catches them kissing.
 
 24
-00:01:27,260 --> 00:01:33,220
-If you believe your past deeds have fixed who you are, you may never try a different one.
+00:01:31,120 --> 00:01:34,800
+Arthur tells Adam that it was only flirting, which isn’t true.
 
 25
-00:01:33,220 --> 00:01:37,900
-Say you have been the one who loses their temper at family dinners for twenty years.
+00:01:34,800 --> 00:01:36,000
+By the next morning,
 
 26
-00:01:37,900 --> 00:01:40,820
-Everyone expects it, and so do you.
+00:01:36,000 --> 00:01:41,120
+he has almost persuaded himself that deceiving Adam was the honorable thing to do,
 
 27
-00:01:40,820 --> 00:01:45,940
-One night your sister says something sharp, and you feel the old anger rise.
+00:01:41,120 --> 00:01:44,560
+because the truth would hurt Hetty.
 
 28
-00:01:45,940 --> 00:01:50,447
-You tell yourself that’s just who you are, and you snap again.
+00:01:44,560 --> 00:01:46,240
+What’s More
+
+29
+00:01:46,240 --> 00:01:49,160
+The same thing can work in the other direction.
+
+30
+00:01:49,160 --> 00:01:54,200
+One honest act can make the next one easier, even when it comes late.
+
+31
+00:01:54,200 --> 00:01:58,680
+Say you told your manager that a report was finished when you hadn’t started it.
+
+32
+00:01:58,680 --> 00:02:02,280
+Now she wants to see it, and you are about to blame your computer.
+
+33
+00:02:02,280 --> 00:02:05,880
+Instead you say, “I told you it was done, and it wasn’t.
+
+34
+00:02:05,880 --> 00:02:07,800
+I can have it by Thursday.”
+
+35
+00:02:07,800 --> 00:02:09,220
+She is annoyed.
+
+36
+00:02:09,220 --> 00:02:11,780
+But you don’t have to remember which story you told,
+
+37
+00:02:11,780 --> 00:02:14,976
+and on Thursday you hand in the report.
 

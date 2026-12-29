@@ -23,114 +23,134 @@ Socrates
 The line is an aphorism,
 
 7
-00:00:21,680 --> 00:00:26,400
+00:00:21,680 --> 00:00:26,240
 and its twist is that wisdom begins with knowing how little you know.
 
 8
-00:00:26,400 --> 00:00:30,800
-Wisdom starts with seeing the limits of what you understand about life,
+00:00:26,240 --> 00:00:32,320
+It is often credited to Socrates, but these words don’t appear in any ancient source.
 
 9
-00:00:30,800 --> 00:00:32,720
-yourself and the world.
+00:00:32,320 --> 00:00:36,720
+Wisdom starts with seeing the limits of what you understand about life,
 
 10
-00:00:32,720 --> 00:00:36,720
-Until you see those limits, you have no reason to keep learning,
+00:00:36,720 --> 00:00:38,940
+yourself and the world.
 
 11
-00:00:36,720 --> 00:00:40,060
-and you trust assumptions you have never checked.
+00:00:38,940 --> 00:00:42,700
+Until you see those limits, you have no reason to keep learning,
 
 12
-00:00:40,060 --> 00:00:45,660
-But realizing how little you understand is a starting line, not a resting place.
+00:00:42,700 --> 00:00:45,900
+and you trust assumptions you have never checked.
 
 13
-00:00:45,660 --> 00:00:48,460
-If you admit how little you know and stop there,
+00:00:45,900 --> 00:00:51,180
+But realizing how little you understand only helps if you do something about it.
 
 14
-00:00:48,460 --> 00:00:52,300
-the admission becomes an excuse to stay where you are.
+00:00:51,180 --> 00:00:53,660
+You don’t have to understand everything.
 
 15
-00:00:52,300 --> 00:00:56,220
-Wisdom begins when you realize how little you understand,
+00:00:53,660 --> 00:00:58,560
+You can choose one thing that matters to you and find out how it works.
 
 16
-00:00:56,220 --> 00:01:00,120
-and grows only when you set out to understand more.
+00:00:58,560 --> 00:01:00,800
+Once you see how little you understand,
 
 17
-00:01:00,120 --> 00:01:06,040
-What is one thing you know you don’t understand that you could start learning about?
+00:01:00,800 --> 00:01:05,040
+you have a reason to ask questions, listen and keep learning.
 
 18
-00:01:06,040 --> 00:01:07,640
-What’s There
+00:01:05,040 --> 00:01:07,680
+That is where wisdom begins.
 
 19
-00:01:07,640 --> 00:01:11,960
-People who think they already understand stop asking questions.
+00:01:07,680 --> 00:01:12,800
+What is one thing you don’t understand that you could start to learn?
 
 20
-00:01:11,960 --> 00:01:16,260
-Seeing how much you don’t know keeps you curious and careful.
+00:01:12,800 --> 00:01:14,560
+What’s There
 
 21
-00:01:16,260 --> 00:01:20,420
-Isaac Newton worked out the laws of motion and universal gravitation.
+00:01:14,560 --> 00:01:18,080
+It helps to notice exactly what you don’t understand.
 
 22
-00:01:20,420 --> 00:01:22,500
-Near the end of his life,
+00:01:18,080 --> 00:01:21,120
+“I’m bad at math” gives you nowhere to start.
 
 23
-00:01:22,500 --> 00:01:27,860
-he is reported to have said that he seemed to himself only a boy playing on the seashore,
+00:01:21,120 --> 00:01:24,000
+“I don’t know what this word means” does.
 
 24
-00:01:27,860 --> 00:01:31,780
-finding now and then a smoother pebble or a prettier shell,
+00:01:24,000 --> 00:01:29,120
+When Abraham Lincoln was studying law, he kept meeting the word “demonstrate.”
 
 25
-00:01:31,780 --> 00:01:37,120
-while the great ocean of truth lay undiscovered before him.
+00:01:29,120 --> 00:01:33,040
+He thought he understood it, and then he realized that he didn’t.
 
 26
-00:01:37,120 --> 00:01:38,800
-What’s More
+00:01:33,040 --> 00:01:34,980
+As he later told a minister,
 
 27
-00:01:38,800 --> 00:01:42,240
-Humility can also become a reason to do nothing.
+00:01:34,980 --> 00:01:36,420
+he went to his father’s house
 
 28
-00:01:42,240 --> 00:01:45,360
-If you use how much you don’t know as an excuse,
+00:01:36,420 --> 00:01:40,420
+and stayed until he could prove anything in the six books of Euclid,
 
 29
-00:01:45,360 --> 00:01:48,480
-you never master even the parts you could.
+00:01:40,420 --> 00:01:42,580
+the ancient geometry text.
 
 30
-00:01:48,480 --> 00:01:52,720
-Say you have been meaning to understand your own retirement savings.
+00:01:42,580 --> 00:01:46,180
+Then he went back to his law books.
 
 31
-00:01:52,720 --> 00:01:58,360
-Every time you start, you think about how complicated finance is and how little you know,
+00:01:46,180 --> 00:01:47,860
+What’s More
 
 32
-00:01:58,360 --> 00:02:00,360
-and you close the statement.
+00:01:47,860 --> 00:01:51,300
+Humility can also become a reason to do nothing.
 
 33
-00:02:00,360 --> 00:02:01,640
-Years pass.
+00:01:51,300 --> 00:01:54,600
+If you use how much you don’t know as an excuse,
 
 34
-00:02:01,640 --> 00:02:06,068
+00:01:54,600 --> 00:01:57,480
+you never master even the parts you could.
+
+35
+00:01:57,480 --> 00:02:01,800
+Say you have been meaning to understand your own retirement savings.
+
+36
+00:02:01,800 --> 00:02:07,320
+Every time you start, you think about how complicated finance is and how little you know,
+
+37
+00:02:07,320 --> 00:02:09,320
+and you close the statement.
+
+38
+00:02:09,320 --> 00:02:10,680
+Years pass.
+
+39
+00:02:10,680 --> 00:02:14,976
 You are humble about money, and you still don’t know what you own.
 

@@ -1,5 +1,5 @@
 1
-00:00:00,540 --> 00:00:03,260
+00:00:00,460 --> 00:00:03,260
 Live With Your Own Choices
 
 2
@@ -15,134 +15,122 @@ Owning a decision without forgetting who else bears it
 Alan Cohen
 
 5
-00:00:15,900 --> 00:00:20,300
+00:00:15,900 --> 00:00:20,240
 The line is a maxim, a short rule of conduct.
 
 6
-00:00:20,300 --> 00:00:23,100
-This line ties choices to consequence:
+00:00:20,240 --> 00:00:23,360
+You live with the results of a decision long after the people
 
 7
-00:00:23,100 --> 00:00:27,020
-because you are the person who absorbs the results of a decision,
+00:00:23,360 --> 00:00:25,840
+who advised you have gone home.
 
 8
-00:00:27,020 --> 00:00:29,100
-you should be the person who makes it.
+00:00:25,840 --> 00:00:30,800
+So the decision should be yours, and not your parents’ or your friends’.
 
 9
-00:00:29,100 --> 00:00:32,780
-At its center is a question: who should decide?
+00:00:30,800 --> 00:00:33,360
+But few choices affect only you.
 
 10
-00:00:32,780 --> 00:00:37,100
-Not the loudest counsel, not inherited expectation,
-
-11
-00:00:37,100 --> 00:00:42,860
-but the person who will be most impacted by the outcome after everyone else has moved on.
-
-12
-00:00:42,860 --> 00:00:46,940
-What the line leaves out is that few choices affect only you.
-
-13
-00:00:46,940 --> 00:00:51,020
+00:00:33,360 --> 00:00:37,660
 The people around you often live with what you decide.
 
-14
-00:00:51,020 --> 00:00:56,280
-A choice should belong to whoever must bear it, so make the decision yourself,
+11
+00:00:37,660 --> 00:00:41,580
+Other people can advise you, but you have to live with your choices.
 
-15
-00:00:56,280 --> 00:00:59,880
-and consider everyone else who will live with the result.
+12
+00:00:41,580 --> 00:00:46,220
+Listen to the people you love, and then decide for yourself.
 
-16
-00:00:59,880 --> 00:01:06,440
+13
+00:00:46,220 --> 00:00:52,780
 What choice have you made for yourself while letting someone else carry the consequences?
 
-17
-00:01:06,440 --> 00:01:08,360
+14
+00:00:52,780 --> 00:00:55,100
 The One Who Pays
 
+15
+00:00:55,100 --> 00:00:57,820
+Advice costs the adviser very little.
+
+16
+00:00:57,820 --> 00:01:02,300
+If it turns out to be wrong, you are the one who lives with the result.
+
+17
+00:01:02,300 --> 00:01:07,500
+That is a good reason to listen to advice and then decide for yourself.
+
 18
-00:01:08,360 --> 00:01:11,480
-When the cost of a decision lands on one person,
+00:01:07,500 --> 00:01:10,780
+Say your brother is sure that you should buy the house.
 
 19
-00:01:11,480 --> 00:01:15,000
-that person has the strongest claim to make the call.
+00:01:10,780 --> 00:01:13,780
+He is good with money, and he won’t let it go.
 
 20
-00:01:15,000 --> 00:01:20,120
-Advice is cheap for the adviser and expensive for the one who lives with the result,
+00:01:13,780 --> 00:01:18,020
+You like your small apartment, and you like having no repairs to pay for.
 
 21
-00:01:20,120 --> 00:01:25,480
-and the gap between those two positions is what the line asks you to weigh.
+00:01:18,020 --> 00:01:20,260
+He won’t be there when the roof leaks.
 
 22
-00:01:25,480 --> 00:01:29,080
-For years, Myanmar’s military junta offered Aung San
+00:01:20,260 --> 00:01:24,340
+You thank him for caring, and you renew the lease.
 
 23
-00:01:29,080 --> 00:01:33,440
-Suu Kyi her freedom on one condition: leave the country.
-
-24
-00:01:33,440 --> 00:01:37,680
-She refused each time, knowing she would likely never be allowed back,
-
-25
-00:01:37,680 --> 00:01:41,360
-and that the years of confinement were hers alone to serve.
-
-26
-00:01:41,360 --> 00:01:48,000
-She was detained for roughly fifteen of the twenty-one years between 1989 and 2010,
-
-27
-00:01:48,000 --> 00:01:53,280
-a cost she chose to carry because the choice was hers to make.
-
-28
-00:01:53,280 --> 00:01:55,200
+00:01:24,340 --> 00:01:26,340
 The Others Who Pay
 
+24
+00:01:26,340 --> 00:01:31,380
+When you make a big decision, the people who love you can pay for it too.
+
+25
+00:01:31,380 --> 00:01:34,020
+That doesn’t give them the right to decide for you.
+
+26
+00:01:34,020 --> 00:01:39,540
+But you can listen to them, and you can be honest about what your choice may cost them.
+
+27
+00:01:39,540 --> 00:01:44,740
+In 1988 Aung San Suu Kyi left her husband, Michael Aris,
+
+28
+00:01:44,740 --> 00:01:49,960
+and their two sons in England and went to Burma to care for her dying mother.
+
 29
-00:01:55,200 --> 00:01:59,280
-A partner absorbs the move, a child inherits the risk,
+00:01:49,960 --> 00:01:52,600
+She stayed to lead a movement for democracy.
 
 30
-00:01:59,280 --> 00:02:02,080
-a team runs on the promise you made.
+00:01:52,600 --> 00:01:54,760
+The generals would have let her leave,
 
 31
-00:02:02,080 --> 00:02:05,600
-Read as a license to answer only to yourself,
+00:01:54,760 --> 00:01:57,720
+but she feared that they would never let her back in.
 
 32
-00:02:05,600 --> 00:02:10,600
-“your own” can excuse treating a shared cost as a private one.
+00:01:57,720 --> 00:02:01,800
+When Michael was dying of cancer, they refused him a visa.
 
 33
-00:02:10,600 --> 00:02:15,720
-You accept the job across the country because it is your career and your call to make.
+00:02:01,800 --> 00:02:09,580
+The couple had last seen each other at Christmas in 1995, and he died in 1999.
 
 34
-00:02:15,720 --> 00:02:18,440
-But your partner leaves a job they loved,
-
-35
-00:02:18,440 --> 00:02:21,560
-your daughter starts over at a new school mid-year,
-
-36
-00:02:21,560 --> 00:02:26,360
-and the choice you owned turns out to land on three people, not one.
-
-37
-00:02:26,360 --> 00:02:31,119
-Owning the decision is not the same as bearing its full cost.
+00:02:09,580 --> 00:02:13,007
+She made the choice, and he paid for it too.
 
