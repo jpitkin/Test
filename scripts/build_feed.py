@@ -13,6 +13,8 @@ Usage: build_feed.py <base_url> <output_dir>
 - Title comes from the ID3 title tag if present, else the filename.
 - Optional files next to an audio file, with the same name: <name>.html is
   the episode's description, and <name>.srt is its timed transcript.
+- Each published copy opens with a bell (opening_sound.py); its length and
+  transcript times include it.
 """
 import hashlib
 import shutil
@@ -23,6 +25,8 @@ from email.utils import format_datetime
 from pathlib import Path
 from urllib.parse import quote
 from xml.sax.saxutils import escape
+
+from opening_sound import publish_copy, shift_srt
 
 try:
     from mutagen import File as MutagenFile
@@ -93,16 +97,19 @@ def fmt_duration(seconds: int) -> str:
 
 
 def load_episode(path: Path, base_url: str) -> dict:
-    title, duration = read_tags(path)
+    audio, added = publish_copy(path)  # with the opening bell in front
+    title, duration = read_tags(audio)
     notes, transcript = path.with_suffix(".html"), path.with_suffix(".srt")
     return {
         "path": path,
+        "audio": audio,
+        "added": added,
         "title": title or path.stem.replace("_", " ").replace("-", " ").strip(),
         "duration": duration,
         "date": first_commit_date(path),
         "guid": "claude-audio-" + hashlib.sha1(path.name.encode()).hexdigest(),
         "url": f"{AUDIO_BASE_URL if in_bucket(path.name) else base_url}/episodes/{quote(path.name)}",
-        "size": path.stat().st_size,
+        "size": audio.stat().st_size,
         "type": AUDIO_TYPES[path.suffix.lower()],
         "description": notes.read_text(encoding="utf-8").strip() if notes.is_file() else None,
         "transcript": transcript if transcript.is_file() else None,
@@ -174,9 +181,11 @@ def main() -> int:
         episode = load_episode(p, base_url)
         shows[show].append(episode)
         if not in_bucket(p.name):
-            shutil.copy2(p, out_eps / p.name)
+            shutil.copy2(episode["audio"], out_eps / p.name)
         if episode["transcript"]:
-            shutil.copy2(episode["transcript"], out_eps / episode["transcript"].name)
+            text = episode["transcript"].read_text(encoding="utf-8")
+            (out_eps / episode["transcript"].name).write_text(
+                shift_srt(text, episode["added"]), encoding="utf-8")
 
     feeds = [(f"{name}.xml", *SHOWS[name], shows[name]) for name in SHOWS]
 

@@ -22,6 +22,7 @@ import boto3
 from botocore.config import Config
 
 from build_feed import AUDIO_BASE_URL, AUDIO_TYPES, EPISODES_DIR, in_bucket
+from opening_sound import publish_copy
 
 BUCKET = os.environ.get("R2_BUCKET", "podcast-audio")
 
@@ -64,6 +65,7 @@ def check(path) -> str | None:
 def main() -> int:
     files = [p for p in sorted(EPISODES_DIR.glob("*/*"))
              if p.is_file() and p.suffix.lower() in AUDIO_TYPES and in_bucket(p.name)]
+    files = [publish_copy(p)[0] for p in files]  # with the opening bell in front
     s3 = client()
     have = {}
     for page in s3.get_paginator("list_objects_v2").paginate(Bucket=BUCKET, Prefix="episodes/"):

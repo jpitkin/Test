@@ -25,6 +25,12 @@ Do not rename a file after it has been published: the episode ID is based on
 the filename, so a rename makes it look like a new episode and loses its
 playback position.
 
+Every published episode opens with a soft bell, so a listener hears where a new
+one starts. The build adds it, along with the matching shift in the transcript
+times. Upload recordings and transcripts without it. The bell is in `sounds/`,
+one file for each MP3 format in use; an episode in another format is published
+without it, and the build log says so.
+
 The audio is served from a Cloudflare R2 bucket, `podcast-audio`, at
 `https://audio.revisedforclarity.com/episodes/`. Each build copies new and
 changed audio there and checks every address before the feeds are published. It
