@@ -14,6 +14,7 @@ Usage: upload_audio.py            (reads the settings below from the environment
 import hashlib
 import os
 import sys
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import quote, urlsplit
@@ -88,6 +89,13 @@ def main() -> int:
 
     with ThreadPoolExecutor(8) as pool:
         problems = [m for m in pool.map(check, files) if m]
+    if problems:
+        # Cloudflare may still serve a just-replaced file from its cache, which
+        # keeps each one for 5 minutes (CacheControl above). Look again after that.
+        print(f"{len(problems)} not up to date yet; checking again in 5.5 minutes.", flush=True)
+        time.sleep(330)
+        with ThreadPoolExecutor(8) as pool:
+            problems = [m for m in pool.map(check, files) if m]
     for m in problems:
         print(f"Error: {m}")
     print(f"Checked {len(files)} public addresses, {len(problems)} with problems.")
