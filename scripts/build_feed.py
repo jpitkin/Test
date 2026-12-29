@@ -173,7 +173,8 @@ def main() -> int:
         seen[p.name] = p
         episode = load_episode(p, base_url)
         shows[show].append(episode)
-        shutil.copy2(p, out_eps / p.name)
+        if not in_bucket(p.name):
+            shutil.copy2(p, out_eps / p.name)
         if episode["transcript"]:
             shutil.copy2(episode["transcript"], out_eps / episode["transcript"].name)
 
