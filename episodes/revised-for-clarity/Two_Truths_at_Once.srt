@@ -84,11 +84,11 @@ The two instructions only clash if you think they apply at the same moment.
 
 22
 00:01:26,180 --> 00:01:29,220
-Two opposite statements can both be true.
+Two opposing statements can both be true.
 
 23
 00:01:29,220 --> 00:01:34,380
-Before you throw one out, find out where each one is true.
+Before you reject one, determine where each applies.
 
 24
 00:01:34,380 --> 00:01:35,820
@@ -127,11 +127,11 @@ Ask what difference lets both stand: a difference in time,
 in scale, or in what a key word means.
 
 33
-00:01:55,540 --> 00:02:00,020
+00:01:55,540 --> 00:02:00,100
 For the bike, the difference is time: holding on is for the first days,
 
 34
-00:02:00,020 --> 00:02:03,940
+00:02:00,100 --> 00:02:03,940
 and letting go is for the day the child can balance alone.
 
 35

@@ -59,94 +59,94 @@ No one can check every belief, and a person who doubts everything can’t decide
 The goal is to hold a belief firmly enough to act on it
 
 16
-00:00:55,360 --> 00:00:59,360
+00:00:55,360 --> 00:00:59,200
 and loosely enough to change it when the facts push back.
 
 17
-00:00:59,360 --> 00:01:03,200
-Not knowing something is rarely your biggest problem.
+00:00:59,200 --> 00:01:02,080
+Ignorance is rarely your biggest problem.
 
 18
-00:01:03,200 --> 00:01:07,280
-The bigger danger is being sure of something that isn’t true.
+00:01:02,080 --> 00:01:05,360
+The greater danger is misplaced certainty.
 
 19
-00:01:07,280 --> 00:01:12,780
+00:01:05,360 --> 00:01:10,800
 Is there something you are sure of that you haven’t checked in a long time?
 
 20
-00:01:12,780 --> 00:01:14,380
+00:01:10,800 --> 00:01:12,460
 What’s There
 
 21
-00:01:14,380 --> 00:01:16,940
+00:01:12,460 --> 00:01:15,020
 Certainty stops a person from looking.
 
 22
-00:01:16,940 --> 00:01:23,500
+00:01:15,020 --> 00:01:21,580
 When you are sure, warning signs look like noise, and people who disagree look like fools.
 
 23
-00:01:23,500 --> 00:01:30,440
+00:01:21,580 --> 00:01:28,300
 In July 1983 the fuel gauges on a new Canadian airliner weren’t working,
 
 24
-00:01:30,440 --> 00:01:33,080
+00:01:28,300 --> 00:01:31,380
 so the crew measured the fuel by hand.
 
 25
-00:01:33,080 --> 00:01:37,400
+00:01:31,380 --> 00:01:35,460
 To work out its weight, they used the number they had always used.
 
 26
-00:01:37,400 --> 00:01:42,600
+00:01:35,460 --> 00:01:40,660
 That number gave the weight in pounds, but the new plane needed it in kilograms.
 
 27
-00:01:42,600 --> 00:01:45,160
+00:01:40,660 --> 00:01:43,220
 At the next stop the captain checked again,
 
 28
-00:01:45,160 --> 00:01:49,140
+00:01:43,220 --> 00:01:46,980
 made the same mistake and got the answer he expected.
 
 29
-00:01:49,140 --> 00:01:52,340
+00:01:46,980 --> 00:01:50,740
 The plane took off with less than half the fuel it needed,
 
 30
-00:01:52,340 --> 00:01:54,900
+00:01:50,740 --> 00:01:52,980
 and both engines quit in the air.
 
 31
-00:01:54,900 --> 00:02:00,500
+00:01:52,980 --> 00:01:58,580
 The pilots glided to an old air base, and everyone lived.
 
 32
-00:02:00,500 --> 00:02:02,100
+00:01:58,580 --> 00:02:00,180
 What’s More
 
 33
-00:02:02,100 --> 00:02:04,820
+00:02:00,180 --> 00:02:02,900
 Doubt can also become its own trap.
 
 34
-00:02:04,820 --> 00:02:10,300
+00:02:02,900 --> 00:02:08,680
 If you treat every belief as possibly wrong, you may never act on any of them.
 
 35
-00:02:10,300 --> 00:02:12,780
+00:02:08,680 --> 00:02:10,840
 Say you are buying a used car.
 
 36
-00:02:12,780 --> 00:02:16,700
+00:02:10,840 --> 00:02:14,840
 You read reviews, get it inspected and compare prices.
 
 37
-00:02:16,700 --> 00:02:20,780
+00:02:14,840 --> 00:02:18,840
 But any of those sources might be wrong, so you keep checking.
 
 38
-00:02:20,780 --> 00:02:25,465
+00:02:18,840 --> 00:02:23,545
 By the time you are sure, the car has been sold to someone else.
 
