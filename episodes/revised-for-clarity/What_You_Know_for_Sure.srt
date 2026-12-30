@@ -59,74 +59,94 @@ No one can check every belief, and a person who doubts everything can’t decide
 The goal is to hold a belief firmly enough to act on it
 
 16
-00:00:55,360 --> 00:00:59,280
+00:00:55,360 --> 00:00:59,360
 and loosely enough to change it when the facts push back.
 
 17
-00:00:59,280 --> 00:01:04,080
-What gets you into trouble is what you know for sure and never check.
+00:00:59,360 --> 00:01:03,200
+Not knowing something is rarely your biggest problem.
 
 18
-00:01:04,080 --> 00:01:09,520
-Is there something you are sure of that you haven’t checked in a long time?
+00:01:03,200 --> 00:01:07,280
+The bigger danger is being sure of something that isn’t true.
 
 19
-00:01:09,520 --> 00:01:11,260
-What’s There
+00:01:07,280 --> 00:01:12,780
+Is there something you are sure of that you haven’t checked in a long time?
 
 20
-00:01:11,260 --> 00:01:13,660
-Certainty stops a person from looking.
+00:01:12,780 --> 00:01:14,380
+What’s There
 
 21
-00:01:13,660 --> 00:01:20,220
-When you are sure, warning signs look like noise, and people who disagree look like fools.
+00:01:14,380 --> 00:01:16,940
+Certainty stops a person from looking.
 
 22
-00:01:20,220 --> 00:01:25,660
-For decades, doctors were taught that stomach ulcers were caused by stress and acid.
+00:01:16,940 --> 00:01:23,500
+When you are sure, warning signs look like noise, and people who disagree look like fools.
 
 23
-00:01:25,660 --> 00:01:31,360
-In the early 1980s, Australian doctors Barry Marshall and Robin Warren argued
+00:01:23,500 --> 00:01:30,440
+In July 1983 the fuel gauges on a new Canadian airliner weren’t working,
 
 24
-00:01:31,360 --> 00:01:35,760
-that a bacterium was the cause, and most of the field dismissed them.
+00:01:30,440 --> 00:01:33,080
+so the crew measured the fuel by hand.
 
 25
-00:01:35,760 --> 00:01:42,400
-In 1984 Marshall drank a culture of the bacteria and gave himself gastritis.
+00:01:33,080 --> 00:01:37,400
+To work out its weight, they used the number they had always used.
 
 26
-00:01:42,400 --> 00:01:49,500
-In 2005 the two shared the Nobel Prize in Physiology or Medicine.
+00:01:37,400 --> 00:01:42,600
+That number gave the weight in pounds, but the new plane needed it in kilograms.
 
 27
-00:01:49,500 --> 00:01:51,100
-What’s More
+00:01:42,600 --> 00:01:45,160
+At the next stop the captain checked again,
 
 28
-00:01:51,100 --> 00:01:53,820
-Doubt can also become its own trap.
+00:01:45,160 --> 00:01:49,140
+made the same mistake and got the answer he expected.
 
 29
-00:01:53,820 --> 00:01:59,340
-If you treat every belief as possibly wrong, you may never act on any of them.
+00:01:49,140 --> 00:01:52,340
+The plane took off with less than half the fuel it needed,
 
 30
-00:01:59,340 --> 00:02:02,000
-Say you are buying a used car.
+00:01:52,340 --> 00:01:54,900
+and both engines quit in the air.
 
 31
-00:02:02,000 --> 00:02:05,680
-You read reviews, get it inspected and compare prices.
+00:01:54,900 --> 00:02:00,500
+The pilots glided to an old air base, and everyone lived.
 
 32
-00:02:05,680 --> 00:02:09,760
-But any of those sources might be wrong, so you keep checking.
+00:02:00,500 --> 00:02:02,100
+What’s More
 
 33
-00:02:09,760 --> 00:02:14,610
+00:02:02,100 --> 00:02:04,820
+Doubt can also become its own trap.
+
+34
+00:02:04,820 --> 00:02:10,300
+If you treat every belief as possibly wrong, you may never act on any of them.
+
+35
+00:02:10,300 --> 00:02:12,780
+Say you are buying a used car.
+
+36
+00:02:12,780 --> 00:02:16,700
+You read reviews, get it inspected and compare prices.
+
+37
+00:02:16,700 --> 00:02:20,780
+But any of those sources might be wrong, so you keep checking.
+
+38
+00:02:20,780 --> 00:02:25,465
 By the time you are sure, the car has been sold to someone else.
 

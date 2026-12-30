@@ -1,156 +1,148 @@
 1
-00:00:00,460 --> 00:00:03,500
+00:00:00,380 --> 00:00:03,580
 The Superstition of Security
 
 2
-00:00:03,500 --> 00:00:08,460
-Chasing security can cost the life you’re protecting
+00:00:03,580 --> 00:00:09,180
+No one is completely safe, so live with faith and courage
 
 3
-00:00:08,460 --> 00:00:13,340
+00:00:09,180 --> 00:00:13,980
 Do you need to feel sure about the future before you let yourself act?
 
 4
-00:00:13,340 --> 00:00:16,060
+00:00:13,980 --> 00:00:16,700
 “Security is mostly a superstition.
 
 5
-00:00:16,060 --> 00:00:21,660
-It does not exist in nature, nor do the children of men as a whole experience it.
+00:00:16,700 --> 00:00:22,160
+It does not exist in nature, nor do the children of men as a whole experience it. ...
 
 6
-00:00:21,660 --> 00:00:26,940
+00:00:22,160 --> 00:00:27,200
 Avoiding danger is no safer in the long run than outright exposure.
 
 7
-00:00:26,940 --> 00:00:30,860
-Life is either a daring adventure, or nothing.”
+00:00:27,200 --> 00:00:30,240
+The fearful are caught as often as the bold.
 
 8
-00:00:30,860 --> 00:00:32,860
-Helen Keller
+00:00:30,240 --> 00:00:32,240
+Faith alone defends.
 
 9
-00:00:32,860 --> 00:00:37,700
-This passage reflects a conviction she returned to often: that the settled,
+00:00:32,240 --> 00:00:35,920
+Life is either a daring adventure or nothing.”
 
 10
-00:00:37,700 --> 00:00:44,180
-worry-free certainty most people call security is not a state anyone gets to occupy.
+00:00:35,920 --> 00:00:37,940
+Helen Keller
 
 11
-00:00:44,180 --> 00:00:50,660
-The passage is an aphorism, opening with the twist that security is a superstition.
+00:00:37,940 --> 00:00:44,660
+The passage is an aphorism, and it opens with a twist by calling security a superstition.
 
 12
-00:00:50,660 --> 00:00:55,820
-Security is the broader, quieter belief that the future has been made dependable —
+00:00:44,660 --> 00:00:49,700
+A superstition is a belief in something that has no real power to protect you.
 
 13
-00:00:55,820 --> 00:01:01,500
-that enough planning, caution, or savings can settle the matter of what happens next.
+00:00:49,700 --> 00:00:53,460
+You can save, plan and be careful, and all of that helps,
 
 14
-00:01:01,500 --> 00:01:04,860
-Calling that belief a superstition is accurate,
+00:00:53,460 --> 00:00:56,680
+but none of it can promise you a safe tomorrow.
 
 15
-00:01:04,860 --> 00:01:08,140
-because nothing about how the world works supports it.
+00:00:56,680 --> 00:01:00,040
+If a real danger is in front of you, get away from it.
 
 16
-00:01:08,140 --> 00:01:13,460
-A person can be perfectly safe today and still have no security about tomorrow,
+00:01:00,040 --> 00:01:03,160
+But don’t wait for a promise that no one can keep.
 
 17
-00:01:13,460 --> 00:01:17,620
-because tomorrow is never under anyone's control to secure.
+00:01:03,160 --> 00:01:06,360
+Keller put her trust in faith instead.
 
 18
-00:01:17,620 --> 00:01:22,260
-Chasing security can cost you the life you're trying to protect.
+00:01:06,360 --> 00:01:10,440
+No life is ever completely safe, not even a careful one.
 
 19
-00:01:22,260 --> 00:01:29,060
-What decision are you postponing because you don't feel secure enough to make it?
+00:01:10,440 --> 00:01:14,480
+So have faith, and treat your life as an adventure.
 
 20
-00:01:29,060 --> 00:01:31,840
-This does not mean caution is pointless.
+00:01:14,480 --> 00:01:20,960
+What decision are you postponing because you don't feel secure enough to make it?
 
 21
-00:01:31,840 --> 00:01:35,200
-Avoiding a genuine danger can be exactly the right call.
+00:01:20,960 --> 00:01:23,520
+Keller isn’t telling you to be careless.
 
 22
-00:01:35,200 --> 00:01:39,280
-The target here is narrower: the feeling of security itself,
+00:01:23,520 --> 00:01:28,160
+She is telling you not to wait to feel completely safe before you live your life.
 
 23
-00:01:39,280 --> 00:01:44,320
-the sense that risk has been handled and settled, rather than merely reduced.
+00:01:28,160 --> 00:01:30,960
+You could wait for that feeling forever.
 
 24
-00:01:44,320 --> 00:01:47,360
-That feeling is where the superstition lives.
+00:01:30,960 --> 00:01:36,220
+In July 1861 the first major battle of the Civil
 
 25
-00:01:47,360 --> 00:01:50,880
-Chasing it can quietly reroute a person's decisions toward whatever
+00:01:36,220 --> 00:01:40,140
+War was fought near Wilmer McLean’s farm in Virginia.
 
 26
-00:01:50,880 --> 00:01:55,040
-produces the feeling of settledness, rather than whatever serves them,
+00:01:40,140 --> 00:01:44,140
+A shell fell into the kitchen fireplace of a house he owned.
 
 27
-00:01:55,040 --> 00:01:58,800
-since the feeling and the reality are never the same thing.
+00:01:44,140 --> 00:01:46,860
+The armies fought nearby again the next year,
 
 28
-00:01:58,800 --> 00:02:05,360
-Ernest Shackleton prepared his 1914 Antarctic expedition as carefully as any of his era,
+00:01:46,860 --> 00:01:51,240
+and McLean moved his family more than 100 miles south,
 
 29
-00:02:05,360 --> 00:02:09,320
-and his ship, Endurance, was still crushed by pack ice.
+00:01:51,240 --> 00:01:54,440
+to a small village called Appomattox Court House.
 
 30
-00:02:09,320 --> 00:02:15,320
-His crew drifted on ice floes for months, then rowed open lifeboats to a remote island.
+00:01:54,440 --> 00:01:59,560
+In April 1865 the war found him again.
 
 31
-00:02:15,320 --> 00:02:16,920
-From there, Shackleton
+00:01:59,560 --> 00:02:03,800
+General Lee surrendered to General Grant in McLean’s parlor.
 
 32
-00:02:16,920 --> 00:02:21,000
-and five men sailed eight hundred miles in a small boat to find help,
+00:02:03,800 --> 00:02:07,720
+The move had kept his family away from the fighting for a while,
 
 33
-00:02:21,000 --> 00:02:24,280
-while the rest waited nearly four months for rescue.
+00:02:07,720 --> 00:02:11,460
+but it couldn’t promise him that the war would never reach him.
 
 34
-00:02:24,280 --> 00:02:27,060
-All twenty-eight men survived.
+00:02:11,460 --> 00:02:15,220
+Say you are offered a job you would love in another city.
 
 35
-00:02:27,060 --> 00:02:32,260
-Imagine if you postponed any major decision until you felt completely secure about it —
+00:02:15,220 --> 00:02:17,780
+You decide to wait until you feel sure.
 
 36
-00:02:32,260 --> 00:02:37,940
-secure in the relationship, secure in the career move, secure in the risk.
+00:02:17,780 --> 00:02:21,940
+A month goes by, and then another, and you still don’t feel sure.
 
 37
-00:02:37,940 --> 00:02:43,460
-You wait, and the feeling does not arrive; it doesn't always come with more waiting.
-
-38
-00:02:43,460 --> 00:02:46,420
-Years pass with the decision still pending,
-
-39
-00:02:46,420 --> 00:02:50,241
-and the wait itself quietly becomes the choice you make.
+00:02:21,940 --> 00:02:24,856
+By then someone else has the job.
 

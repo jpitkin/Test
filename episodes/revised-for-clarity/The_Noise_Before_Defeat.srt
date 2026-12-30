@@ -47,102 +47,106 @@ A team that works hard on tasks no one has tied to a shared goal can use up its 
 and money before it gains anything.
 
 13
-00:00:43,940 --> 00:00:47,620
+00:00:43,940 --> 00:00:47,700
 But a plan made far from the work is often wrong.
 
 14
-00:00:47,620 --> 00:00:51,620
+00:00:47,700 --> 00:00:51,700
 The people doing the daily work see problems the planners can’t,
 
 15
-00:00:51,620 --> 00:00:56,380
-and a good strategy changes when what they learn comes back up.
+00:00:51,700 --> 00:00:56,600
+and good planners change the plan when they hear about those problems.
 
 16
-00:00:56,380 --> 00:00:58,860
-Strategy without tactics is slow,
+00:00:56,600 --> 00:01:00,680
+A plan with no daily work behind it is slow to succeed.
 
 17
-00:00:58,860 --> 00:01:04,460
-and tactics without strategy is noise, so let each one correct the other.
+00:01:00,680 --> 00:01:05,400
+Daily work with no plan can keep you busy until you fail.
 
 18
-00:01:04,460 --> 00:01:10,460
-Is there work you are busy with that you haven’t tied to a larger goal?
+00:01:05,400 --> 00:01:11,320
+What work is keeping you busy without moving you toward a larger goal?
 
 19
-00:01:10,460 --> 00:01:12,060
+00:01:11,320 --> 00:01:12,920
 What’s There
 
 20
-00:01:12,060 --> 00:01:15,240
+00:01:12,920 --> 00:01:16,140
 A clear goal tells people which tasks matter,
 
 21
-00:01:15,240 --> 00:01:18,600
+00:01:16,140 --> 00:01:19,500
 and good tactics turn that goal into daily progress.
 
 22
-00:01:18,600 --> 00:01:22,200
+00:01:19,500 --> 00:01:23,100
 When either is missing, effort goes to waste.
 
 23
-00:01:22,200 --> 00:01:26,360
-The Allies planned the invasion of Normandy for more than a year.
+00:01:23,100 --> 00:01:26,620
+The Allies planned the invasion of Normandy for more than a year,
 
 24
-00:01:26,360 --> 00:01:29,500
-The landings depended on detailed tactics,
+00:01:26,620 --> 00:01:29,580
+and the plan depended on careful daily work.
 
 25
-00:01:29,500 --> 00:01:32,620
-from the floating Mulberry harbors to a deception campaign
+00:01:29,580 --> 00:01:34,960
+They kept German forces waiting at Calais with a false story about where they would land.
 
 26
-00:01:32,620 --> 00:01:35,820
-that kept German forces waiting at Calais.
+00:01:34,960 --> 00:01:36,640
+They built the parts of two harbors,
 
 27
-00:01:35,820 --> 00:01:45,020
-On June 6, 1944, about 156,000 troops came ashore in a single day.
+00:01:36,640 --> 00:01:40,160
+which were put together after the landings to bring in supplies.
 
 28
-00:01:45,020 --> 00:01:46,960
-What’s More
+00:01:40,160 --> 00:01:47,440
+On June 6, 1944, about 156,000 troops landed by sea and air.
 
 29
-00:01:46,960 --> 00:01:50,000
-Strategy also needs to listen to tactics.
+00:01:47,440 --> 00:01:50,740
+By the end of August, Paris was free.
 
 30
-00:01:50,000 --> 00:01:52,160
-If you treat the plan as fixed,
+00:01:50,740 --> 00:01:53,340
+What’s More
 
 31
-00:01:52,160 --> 00:01:56,960
-what you learn in the daily work never reaches the people who make the plan.
+00:01:53,340 --> 00:01:56,780
+Planners also need to listen to the people doing the work.
 
 32
-00:01:56,960 --> 00:02:03,200
-Say you run a small shop and decide this year’s plan is to grow through online sales.
+00:01:56,780 --> 00:02:01,420
+If you treat the plan as fixed, you may miss what they have learned.
 
 33
-00:02:03,200 --> 00:02:05,760
-Your staff notice that most new customers come from
+00:02:01,420 --> 00:02:03,500
+Say you manage a small clinic,
 
 34
-00:02:05,760 --> 00:02:09,680
-your booth at a local farmers market, not the website.
+00:02:03,500 --> 00:02:08,360
+and this year’s plan is to shorten the wait by adding evening hours.
 
 35
-00:02:09,680 --> 00:02:12,880
-You stick to the plan and keep spending on ads.
+00:02:08,360 --> 00:02:10,200
+The staff at the front desk tell you
 
 36
-00:02:12,880 --> 00:02:15,520
-A year later online sales are flat,
+00:02:10,200 --> 00:02:14,680
+that the real delay is the forms patients fill out when they arrive.
 
 37
-00:02:15,520 --> 00:02:20,096
-and the booth you never expanded is still bringing in customers.
+00:02:14,680 --> 00:02:17,320
+You add the evening hours anyway.
+
+38
+00:02:17,320 --> 00:02:22,271
+A year later you are paying more people, and the patients are still waiting.
 

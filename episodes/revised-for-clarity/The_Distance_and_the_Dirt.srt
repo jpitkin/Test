@@ -3,134 +3,142 @@
 The Distance and the Dirt
 
 2
-00:00:03,020 --> 00:00:06,700
+00:00:03,020 --> 00:00:06,620
 Happiness is grown, not found
 
 3
-00:00:06,700 --> 00:00:11,420
-What would it take to find out whether the ground under you is worth working?
-
-4
-00:00:11,420 --> 00:00:16,860
+00:00:06,620 --> 00:00:12,460
 “The foolish man seeks happiness in the distance; the wise grows it under his feet.”
 
-5
-00:00:16,860 --> 00:00:19,660
+4
+00:00:12,460 --> 00:00:14,620
 James Oppenheim
 
-6
-00:00:19,660 --> 00:00:25,100
+5
+00:00:14,620 --> 00:00:20,440
 The line is an aphorism, and its twist is where the wise look for happiness.
 
+6
+00:00:20,440 --> 00:00:24,200
+It is easy to believe that you would be happy in another town,
+
 7
-00:00:25,100 --> 00:00:29,660
-This line assumes the ground under your feet is worth working.
+00:00:24,200 --> 00:00:26,520
+another house or another job.
 
 8
-00:00:29,660 --> 00:00:31,100
-Often it is.
+00:00:26,520 --> 00:00:30,840
+But wherever you go, happiness still has to be grown.
 
 9
-00:00:31,100 --> 00:00:34,940
-The man who leaves to look elsewhere walks away from a happiness he might have
+00:00:30,840 --> 00:00:33,400
+A man who keeps leaving to look for happiness
 
 10
-00:00:34,940 --> 00:00:40,040
-grown at home, and spends on the road what he could have spent on the soil.
+00:00:33,400 --> 00:00:36,460
+walks away from what he might have grown at home.
 
 11
-00:00:40,040 --> 00:00:42,760
-Happiness is grown, not found,
+00:00:36,460 --> 00:00:40,860
+The time he spends on the road is time he could have spent on the soil.
 
 12
-00:00:42,760 --> 00:00:45,000
-and the only way to learn whether your ground
+00:00:40,860 --> 00:00:43,740
+Happiness isn’t waiting for you somewhere else.
 
 13
-00:00:45,000 --> 00:00:49,080
-can bear a crop is to spend a season to find out.
+00:00:43,740 --> 00:00:48,140
+It has to be grown, and the place to start is where you are.
 
 14
-00:00:49,080 --> 00:00:54,280
-How long would you have to stay to know whether your ground is barren?
+00:00:48,140 --> 00:00:53,420
+What could you grow where you are if you stopped looking somewhere else?
 
 15
-00:00:54,280 --> 00:00:57,160
-Sometimes the ground cannot bear a crop,
+00:00:53,420 --> 00:00:56,020
+That doesn’t mean you should never leave.
 
 16
-00:00:57,160 --> 00:01:00,680
-but the quote states that staying is the wise choice.
+00:00:56,020 --> 00:00:58,260
+Some places can’t give you what you need,
 
 17
-00:01:00,680 --> 00:01:05,400
-The man standing on the soil cannot always tell which ground he is on.
+00:00:58,260 --> 00:01:02,340
+and if someone is harming you, you don’t have to stay another season.
 
 18
-00:01:05,400 --> 00:01:06,840
-The restlessness of a man
+00:01:02,340 --> 00:01:03,860
+It can be hard to tell,
 
 19
-00:01:06,840 --> 00:01:11,160
-who won't tend what he has feels the same as the restlessness of a man in a place
+00:01:03,860 --> 00:01:09,700
+because a person who never tried and a person who tried for years can both feel restless.
 
 20
-00:01:11,160 --> 00:01:12,920
-that cannot feed him.
+00:01:09,700 --> 00:01:14,700
+Look at how much you have planted, not only at how restless you feel.
 
 21
-00:01:12,920 --> 00:01:18,100
-What tells them apart is the ground itself, not the feeling it produces.
+00:01:14,700 --> 00:01:22,700
+Between about 1916 and 1970, more than six million Black Americans left the rural South.
 
 22
-00:01:18,100 --> 00:01:24,340
-Between 1915 and 1970, millions of Black Americans left the South,
+00:01:22,700 --> 00:01:25,740
+A sharecropper there could bring in a crop every year
 
 23
-00:01:24,340 --> 00:01:28,180
-where a sharecropper could work the same soil for forty years,
+00:01:25,740 --> 00:01:29,020
+and still end the year in debt to the landowner.
 
 24
-00:01:28,180 --> 00:01:33,040
-end each year owing the landowner money, and be moved off it at will.
+00:01:29,020 --> 00:01:32,460
+Many also faced violence and unfair laws.
 
 25
-00:01:33,040 --> 00:01:38,000
-A factory wage in Chicago was about three times what that soil paid.
+00:01:32,460 --> 00:01:37,720
+Around 1916, a factory job in a Northern city typically paid
 
 26
-00:01:38,000 --> 00:01:40,240
-The distance was not an illusion.
+00:01:37,720 --> 00:01:41,960
+about three times what a farm worker could earn in the South.
 
 27
-00:01:40,240 --> 00:01:43,120
-What they needed was not in the South.
+00:01:41,960 --> 00:01:44,360
+Life in the North was hard too.
 
 28
-00:01:43,120 --> 00:01:49,200
-Now suppose the soil under you is ordinary — not poisoned, not rich, just unturned.
+00:01:44,360 --> 00:01:49,320
+But many of them had worked the land for years and had little to show for it.
 
 29
-00:01:49,200 --> 00:01:52,400
-You hear the good ground is three valleys over.
+00:01:49,320 --> 00:01:52,200
+Now suppose the ground under you is ordinary.
 
 30
-00:01:52,400 --> 00:01:54,400
-Working yours takes a season.
+00:01:52,200 --> 00:01:54,600
+It isn’t poisoned or rich.
 
 31
-00:01:54,400 --> 00:01:56,400
-Walking takes an afternoon.
+00:01:54,600 --> 00:01:55,960
+It just hasn’t been worked.
 
 32
-00:01:56,400 --> 00:02:00,320
-So you walk, and every time you find ground and start to plant,
+00:01:55,960 --> 00:01:59,160
+You hear that the good ground is three valleys over.
 
 33
-00:02:00,320 --> 00:02:04,240
-a better rumor reaches you before the season’s out, and you leave.
+00:01:59,160 --> 00:02:03,960
+Working yours takes a season, and walking takes an afternoon, so you walk.
 
 34
-00:02:04,240 --> 00:02:07,844
+00:02:03,960 --> 00:02:05,720
+Every time you start to plant,
+
+35
+00:02:05,720 --> 00:02:10,120
+you hear about better ground before the season is over, and you leave.
+
+36
+00:02:10,120 --> 00:02:13,507
 Nothing you plant ever gets old enough to feed you.
 
