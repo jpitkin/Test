@@ -31,122 +31,122 @@ Ignorance can be self-correcting.
 When you know you are lost, you might stop and ask for directions.
 
 9
-00:00:27,700 --> 00:00:31,220
-The danger comes from bad information you treat as fact,
+00:00:27,700 --> 00:00:31,620
+The danger comes from false information you accept as fact,
 
 10
-00:00:31,220 --> 00:00:36,440
+00:00:31,620 --> 00:00:36,780
 which could blind you to warning signs and send you off a cliff at full speed.
 
 11
-00:00:36,440 --> 00:00:38,760
-If we hate the feeling of being unsure,
+00:00:36,780 --> 00:00:39,260
+If we find uncertainty uncomfortable,
 
 12
-00:00:38,760 --> 00:00:43,720
-we might cling to old beliefs and bad advice because they feel familiar.
+00:00:39,260 --> 00:00:44,620
+we might cling to outdated beliefs and bad advice because they are familiar.
 
 13
-00:00:43,720 --> 00:00:45,960
-But you have to act on something.
+00:00:44,620 --> 00:00:46,460
+But you still have to act.
 
 14
-00:00:45,960 --> 00:00:52,160
-No one can check every belief, and a person who doubts everything can’t decide anything.
+00:00:46,460 --> 00:00:52,860
+No one can verify every belief, and a person who doubts everything can’t decide anything.
 
 15
-00:00:52,160 --> 00:00:55,360
+00:00:52,860 --> 00:00:56,520
 The goal is to hold a belief firmly enough to act on it
 
 16
-00:00:55,360 --> 00:00:59,200
-and loosely enough to change it when the facts push back.
+00:00:56,520 --> 00:01:00,280
+and loosely enough to revise it when the facts contradict it.
 
 17
-00:00:59,200 --> 00:01:02,080
+00:01:00,280 --> 00:01:03,160
 Ignorance is rarely your biggest problem.
 
 18
-00:01:02,080 --> 00:01:05,360
+00:01:03,160 --> 00:01:06,360
 The greater danger is misplaced certainty.
 
 19
-00:01:05,360 --> 00:01:10,800
-Is there something you are sure of that you haven’t checked in a long time?
+00:01:06,360 --> 00:01:11,480
+Is there a conviction you haven’t examined in a long time?
 
 20
-00:01:10,800 --> 00:01:12,460
+00:01:11,480 --> 00:01:13,420
 What’s There
 
 21
-00:01:12,460 --> 00:01:15,020
-Certainty stops a person from looking.
+00:01:13,420 --> 00:01:16,620
+A person who is certain may stop looking for errors,
 
 22
-00:01:15,020 --> 00:01:21,580
-When you are sure, warning signs look like noise, and people who disagree look like fools.
+00:01:16,620 --> 00:01:21,500
+dismiss warning signs and treat anyone who disagrees as a fool.
 
 23
-00:01:21,580 --> 00:01:28,300
+00:01:21,500 --> 00:01:28,140
 In July 1983 the fuel gauges on a new Canadian airliner weren’t working,
 
 24
-00:01:28,300 --> 00:01:31,380
+00:01:28,140 --> 00:01:30,940
 so the crew measured the fuel by hand.
 
 25
-00:01:31,380 --> 00:01:35,460
-To work out its weight, they used the number they had always used.
+00:01:30,940 --> 00:01:35,840
+To calculate its weight, they used their usual conversion factor.
 
 26
-00:01:35,460 --> 00:01:40,660
-That number gave the weight in pounds, but the new plane needed it in kilograms.
+00:01:35,840 --> 00:01:41,040
+That factor gave the weight in pounds, but the new plane required kilograms.
 
 27
-00:01:40,660 --> 00:01:43,220
+00:01:41,040 --> 00:01:43,600
 At the next stop the captain checked again,
 
 28
-00:01:43,220 --> 00:01:46,980
-made the same mistake and got the answer he expected.
+00:01:43,600 --> 00:01:47,040
+repeated the mistake and got the answer he expected.
 
 29
-00:01:46,980 --> 00:01:50,740
+00:01:47,040 --> 00:01:50,480
 The plane took off with less than half the fuel it needed,
 
 30
-00:01:50,740 --> 00:01:52,980
-and both engines quit in the air.
+00:01:50,480 --> 00:01:53,180
+and both engines stopped in flight.
 
 31
-00:01:52,980 --> 00:01:58,580
-The pilots glided to an old air base, and everyone lived.
+00:01:53,180 --> 00:01:59,180
+The pilots glided to a former air base, and everyone survived.
 
 32
-00:01:58,580 --> 00:02:00,180
+00:01:59,180 --> 00:02:00,780
 What’s More
 
 33
-00:02:00,180 --> 00:02:02,900
-Doubt can also become its own trap.
+00:02:00,780 --> 00:02:03,260
+Doubt can also become a trap.
 
 34
-00:02:02,900 --> 00:02:08,680
-If you treat every belief as possibly wrong, you may never act on any of them.
+00:02:03,260 --> 00:02:08,460
+If you regard every belief as suspect, you may never act on any of them.
 
 35
-00:02:08,680 --> 00:02:10,840
+00:02:08,460 --> 00:02:11,160
 Say you are buying a used car.
 
 36
-00:02:10,840 --> 00:02:14,840
+00:02:11,160 --> 00:02:14,840
 You read reviews, get it inspected and compare prices.
 
 37
-00:02:14,840 --> 00:02:18,840
+00:02:14,840 --> 00:02:18,920
 But any of those sources might be wrong, so you keep checking.
 
 38
-00:02:18,840 --> 00:02:23,545
-By the time you are sure, the car has been sold to someone else.
+00:02:18,920 --> 00:02:23,588
+By the time you are certain, the car has been sold to someone else.
 
