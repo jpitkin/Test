@@ -1,140 +1,120 @@
 1
-00:00:00,460 --> 00:00:03,740
+00:00:00,460 --> 00:00:03,660
 Our Strength Grows Out of Our Weakness
 
 2
-00:00:03,740 --> 00:00:08,220
-Weakness builds strength only when you work on it
+00:00:03,660 --> 00:00:09,340
+Strength comes from confronting a weakness, not merely having one
 
 3
-00:00:08,220 --> 00:00:11,420
+00:00:09,340 --> 00:00:12,540
 “Our strength grows out of our weakness.”
 
 4
-00:00:11,420 --> 00:00:13,820
+00:00:12,540 --> 00:00:14,940
 Ralph Waldo Emerson
 
 5
-00:00:13,820 --> 00:00:20,020
-The line is an aphorism, built on the paradox that strength grows out of weakness.
+00:00:14,940 --> 00:00:20,700
+The line is an aphorism, a concise observation built on a paradox.
 
 6
-00:00:20,020 --> 00:00:23,460
-In Emerson’s view, strength comes out of weakness.
+00:00:20,700 --> 00:00:24,540
+In Emerson’s view, weakness is the source of strength.
 
 7
-00:00:23,460 --> 00:00:26,420
-The things you lack are where you have to do the most work,
+00:00:24,540 --> 00:00:29,980
+You have to work hardest where you are deficient, and that effort can make you strong.
 
 8
-00:00:26,420 --> 00:00:28,980
-and that work can make you strong.
+00:00:29,980 --> 00:00:35,280
+But a weakness doesn’t become a strength unless you work to overcome it.
 
 9
-00:00:28,980 --> 00:00:32,260
-But a weakness doesn’t turn into strength while you wait.
-
-10
-00:00:32,260 --> 00:00:34,420
-You have to work on it.
-
-11
-00:00:34,420 --> 00:00:37,460
+00:00:35,280 --> 00:00:38,000
 Weakness can become strength if you persevere.
 
-12
-00:00:37,460 --> 00:00:41,140
+10
+00:00:38,000 --> 00:00:41,760
 The struggle can teach you what easy success can’t.
 
+11
+00:00:41,760 --> 00:00:46,000
+What weakness have you acknowledged but not addressed?
+
+12
+00:00:46,000 --> 00:00:48,640
+The Advantage of a Weakness
+
 13
-00:00:41,140 --> 00:00:45,700
-What weakness are you living with and not acting on?
+00:00:48,640 --> 00:00:54,440
+A person with natural ability has little reason to analyze how a skill works.
 
 14
-00:00:45,700 --> 00:00:48,340
-Where Lack Does the Building
+00:00:54,440 --> 00:00:58,360
+A person who struggles with the same skill may have to examine every
 
 15
-00:00:48,340 --> 00:00:53,360
-A person fluent in something probably has no reason to examine it.
+00:00:58,360 --> 00:01:03,400
+part to find the flaw, and can come away with a deeper understanding.
 
 16
-00:00:53,360 --> 00:00:58,560
-A person failing at it has to take the whole thing apart to find the broken piece.
+00:01:03,400 --> 00:01:06,360
+Demosthenes began as a poor speaker.
 
 17
-00:00:58,560 --> 00:01:03,280
-The examination is the strength, and weakness is what forces it.
+00:01:06,360 --> 00:01:09,640
+His voice was weak, his speech was indistinct,
 
 18
-00:01:03,280 --> 00:01:05,600
-Demosthenes could not be heard.
+00:01:09,640 --> 00:01:13,720
+and the Athenian assembly ridiculed his first address.
 
 19
-00:01:05,600 --> 00:01:08,560
-His voice was thin and his delivery so poor
+00:01:13,720 --> 00:01:19,080
+He adopted exercises to correct those defects: declaiming with pebbles in his mouth,
 
 20
-00:01:08,560 --> 00:01:13,020
-that his first speech to the Athenian assembly was laughed down.
-
-21
-00:01:13,020 --> 00:01:17,580
-He built a practice around the defect: declaiming with pebbles in his mouth,
-
-22
-00:01:17,580 --> 00:01:22,140
+00:01:19,080 --> 00:01:23,560
 reciting while running uphill, rehearsing in an underground study.
 
-23
-00:01:22,140 --> 00:01:26,460
+21
+00:01:23,560 --> 00:01:27,800
 He became Athens’ most formidable orator.
 
+22
+00:01:27,800 --> 00:01:30,260
+Why Time Isn’t Enough
+
+23
+00:01:30,260 --> 00:01:32,820
+The quote is easily mistaken for a promise
+
 24
-00:01:26,460 --> 00:01:29,080
-What Lack Won’t Do Alone
+00:01:32,820 --> 00:01:35,940
+that every weakness will become a strength in time.
 
 25
-00:01:29,080 --> 00:01:34,280
-It is easy to hear the quote as a promise that a weakness will become a strength in time.
+00:01:35,940 --> 00:01:38,500
+Without effort, most won’t.
 
 26
-00:01:34,280 --> 00:01:37,000
-It won’t unless you do something about it.
+00:01:38,500 --> 00:01:43,300
+Some weaknesses are injuries, and exertion can aggravate them.
 
 27
-00:01:37,000 --> 00:01:42,040
-Some weakness is also an injury, and pushing on it can make it worse.
+00:01:43,300 --> 00:01:47,400
+You have mismanaged money since you were twenty, and you know it.
 
 28
-00:01:42,040 --> 00:01:44,680
-You have been bad with money since you were twenty.
+00:01:47,400 --> 00:01:52,040
+For eleven years you have admitted it at dinner parties with a rueful shrug.
 
 29
-00:01:44,680 --> 00:01:45,820
-You know it.
+00:01:52,040 --> 00:01:55,000
+You could describe the weakness better than anyone,
 
 30
-00:01:45,820 --> 00:01:48,620
-You mention it at dinner parties, with a rueful shrug,
-
-31
-00:01:48,620 --> 00:01:51,180
-and you have mentioned it for eleven years.
-
-32
-00:01:51,180 --> 00:01:54,860
-The knowledge sits there, accurate and unused.
-
-33
-00:01:54,860 --> 00:01:58,060
-Nobody would say you are ignorant of the weakness.
-
-34
-00:01:58,060 --> 00:02:00,540
-You could describe it better than anyone.
-
-35
-00:02:00,540 --> 00:02:04,394
-You have simply never opened the account and looked at the number.
+00:01:55,000 --> 00:01:57,994
+but you have never reviewed your accounts.
 
