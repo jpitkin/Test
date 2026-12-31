@@ -1,164 +1,160 @@
 1
-00:00:00,460 --> 00:00:02,700
+00:00:00,460 --> 00:00:02,780
 Vision With Action
 
 2
-00:00:02,700 --> 00:00:06,700
-Put your vision and your work together
+00:00:02,780 --> 00:00:06,460
+Unite your vision with your work
 
 3
-00:00:06,700 --> 00:00:09,740
+00:00:06,460 --> 00:00:09,500
 “Vision without action is merely a dream.
 
 4
-00:00:09,740 --> 00:00:12,860
+00:00:09,500 --> 00:00:12,620
 Action without vision just passes the time.
 
 5
-00:00:12,860 --> 00:00:15,660
+00:00:12,620 --> 00:00:15,420
 Vision with action can change the world.”
 
 6
-00:00:15,660 --> 00:00:16,700
+00:00:15,420 --> 00:00:16,460
 Joel A.
 
 7
-00:00:16,700 --> 00:00:17,980
+00:00:16,460 --> 00:00:17,740
 Barker
 
 8
-00:00:17,980 --> 00:00:22,000
+00:00:17,740 --> 00:00:21,720
 The quote is a maxim, a rule for how to work.
 
 9
-00:00:22,000 --> 00:00:26,720
-A long-term goal has to be paired with steady daily work to get anywhere.
+00:00:21,720 --> 00:00:25,560
+A long-term goal requires consistent daily work.
 
 10
-00:00:26,720 --> 00:00:30,160
-Knowing where you want to go does nothing without a way to get there,
+00:00:25,560 --> 00:00:28,680
+A destination is useless without a way to reach it,
 
 11
-00:00:30,160 --> 00:00:34,160
-and constant effort does little if it is not aimed at anything.
+00:00:28,680 --> 00:00:32,920
+and constant effort accomplishes little if it has no clear aim.
 
 12
-00:00:34,160 --> 00:00:38,100
-The easy mistake is to treat them as separate stages:
+00:00:32,920 --> 00:00:37,760
+A common mistake is to treat vision and action as separate stages:
 
 13
-00:00:38,100 --> 00:00:40,100
+00:00:37,760 --> 00:00:39,760
 months of planning before you start,
 
 14
-00:00:40,100 --> 00:00:45,220
-or years of busy work without checking whether it still serves the goal.
+00:00:39,760 --> 00:00:45,040
+or years of activity without checking whether the work still serves the goal.
 
 15
-00:00:45,220 --> 00:00:48,420
-But your vision may need to change as you work.
+00:00:45,040 --> 00:00:48,240
+But your vision may need to evolve as you work.
 
 16
-00:00:48,420 --> 00:00:51,780
-What you learn by acting can show you a better goal.
+00:00:48,240 --> 00:00:51,680
+What you learn by acting can reveal a better goal.
 
 17
-00:00:51,780 --> 00:00:57,340
-If you ignore your results, you can work hard for years on the wrong thing.
+00:00:51,680 --> 00:00:57,040
+If you ignore your results, you can labor for years on the wrong thing.
 
 18
-00:00:57,340 --> 00:01:00,380
+00:00:57,040 --> 00:01:00,080
 If you never act on a vision, it stays a dream.
 
 19
-00:01:00,380 --> 00:01:03,820
+00:01:00,080 --> 00:01:03,520
 If you act without a vision, you only pass the time.
 
 20
-00:01:03,820 --> 00:01:08,380
+00:01:03,520 --> 00:01:08,080
 Put vision and action together, and you can change the world.
 
 21
-00:01:08,380 --> 00:01:12,940
+00:01:08,080 --> 00:01:12,640
 What vision of yours is still waiting for you to act?
 
 22
-00:01:12,940 --> 00:01:14,800
+00:01:12,640 --> 00:01:14,440
 What’s There
 
 23
-00:01:14,800 --> 00:01:17,280
-A clear goal tells you which work matters.
+00:01:14,440 --> 00:01:17,480
+With a clear goal, you can tell which work matters.
 
 24
-00:01:17,280 --> 00:01:20,640
-Daily work shows you whether you can reach the goal.
+00:01:17,480 --> 00:01:21,480
+Through daily work, you learn whether the goal is attainable.
 
 25
-00:01:20,640 --> 00:01:21,920
-With only one of them,
+00:01:21,480 --> 00:01:27,800
+With only one of them, you either plan indefinitely or stay busy without making progress.
 
 26
-00:01:21,920 --> 00:01:27,280
-you end up either planning forever or staying busy without getting anywhere.
-
-27
-00:01:27,280 --> 00:01:31,840
+00:01:27,800 --> 00:01:32,300
 Wilbur and Orville Wright set out to build a machine that could fly.
 
-28
-00:01:31,840 --> 00:01:36,240
+27
+00:01:32,300 --> 00:01:36,700
 They tested gliders at Kitty Hawk from 1900 to 1902,
 
+28
+00:01:36,700 --> 00:01:39,660
+and when their results contradicted the published data,
+
 29
-00:01:36,240 --> 00:01:39,440
-and when their results disagreed with the published data,
+00:01:39,660 --> 00:01:43,900
+they built their own wind tunnel to obtain more accurate measurements.
 
 30
-00:01:39,440 --> 00:01:42,800
-they built their own wind tunnel to get better numbers.
-
-31
-00:01:42,800 --> 00:01:50,940
+00:01:43,900 --> 00:01:52,140
 On December 17, 1903, they made the first powered, controlled airplane flight.
 
-32
-00:01:50,940 --> 00:01:52,460
+31
+00:01:52,140 --> 00:01:53,740
 What’s More
 
+32
+00:01:53,740 --> 00:01:57,980
+As you work, you may discover that part of your vision was flawed.
+
 33
-00:01:52,460 --> 00:01:56,380
-Sometimes the work shows you that part of your vision was wrong.
+00:01:57,980 --> 00:02:03,020
+That can be difficult to admit when you have cherished the idea for a long time.
 
 34
-00:01:56,380 --> 00:02:01,100
-That can be hard to admit when you have loved the idea for a long time.
-
-35
-00:02:01,100 --> 00:02:05,100
+00:02:03,020 --> 00:02:06,940
 Say you want to start a reading program for the children in your town.
 
-36
-00:02:05,100 --> 00:02:10,720
+35
+00:02:06,940 --> 00:02:12,340
 You hold it at the library on weekday afternoons, and almost no one comes.
 
-37
-00:02:10,720 --> 00:02:13,760
+36
+00:02:12,340 --> 00:02:15,540
 One mother tells you that most of the parents are at work
 
+37
+00:02:15,540 --> 00:02:18,420
+and the children have no transportation.
+
 38
-00:02:13,760 --> 00:02:16,480
-and the children have no way to get there.
+00:02:18,420 --> 00:02:20,820
+You had always envisioned the library.
 
 39
-00:02:16,480 --> 00:02:18,560
-You always pictured the library.
-
-40
-00:02:18,560 --> 00:02:20,240
+00:02:20,820 --> 00:02:22,580
 But you put the books in your car
 
-41
-00:02:20,240 --> 00:02:24,341
+40
+00:02:22,580 --> 00:02:26,623
 and take them to the apartment building where the children live.
 

@@ -3,146 +3,142 @@
 The Superstition of Security
 
 2
-00:00:03,580 --> 00:00:09,180
+00:00:03,580 --> 00:00:09,100
 No one is completely safe, so live with faith and courage
 
 3
-00:00:09,180 --> 00:00:13,980
-Do you need to feel sure about the future before you let yourself act?
+00:00:09,100 --> 00:00:13,980
+Do you need certainty about the future before you allow yourself to act?
 
 4
 00:00:13,980 --> 00:00:16,700
 “Security is mostly a superstition.
 
 5
-00:00:16,700 --> 00:00:22,160
+00:00:16,700 --> 00:00:22,120
 It does not exist in nature, nor do the children of men as a whole experience it. ...
 
 6
-00:00:22,160 --> 00:00:27,200
+00:00:22,120 --> 00:00:27,160
 Avoiding danger is no safer in the long run than outright exposure.
 
 7
-00:00:27,200 --> 00:00:30,240
+00:00:27,160 --> 00:00:30,200
 The fearful are caught as often as the bold.
 
 8
-00:00:30,240 --> 00:00:32,240
+00:00:30,200 --> 00:00:32,200
 Faith alone defends.
 
 9
-00:00:32,240 --> 00:00:35,920
+00:00:32,200 --> 00:00:35,880
 Life is either a daring adventure or nothing.”
 
 10
-00:00:35,920 --> 00:00:37,940
+00:00:35,880 --> 00:00:37,880
 Helen Keller
 
 11
-00:00:37,940 --> 00:00:44,660
+00:00:37,880 --> 00:00:44,600
 The passage is an aphorism, and it opens with a twist by calling security a superstition.
 
 12
-00:00:44,660 --> 00:00:49,700
+00:00:44,600 --> 00:00:49,640
 A superstition is a belief in something that has no real power to protect you.
 
 13
-00:00:49,700 --> 00:00:53,460
-You can save, plan and be careful, and all of that helps,
+00:00:49,640 --> 00:00:55,380
+Saving, planning and caution all help, but they can’t guarantee a safe tomorrow.
 
 14
-00:00:53,460 --> 00:00:56,680
-but none of it can promise you a safe tomorrow.
+00:00:55,380 --> 00:00:58,340
+If you face a real danger, get away from it.
 
 15
-00:00:56,680 --> 00:01:00,040
-If a real danger is in front of you, get away from it.
+00:00:58,340 --> 00:01:01,780
+But don’t wait for a guarantee that no one can give.
 
 16
-00:01:00,040 --> 00:01:03,160
-But don’t wait for a promise that no one can keep.
+00:01:01,780 --> 00:01:04,740
+Keller relied on faith instead.
 
 17
-00:01:03,160 --> 00:01:06,360
-Keller put her trust in faith instead.
+00:01:04,740 --> 00:01:08,740
+No life is completely secure, not even a cautious one.
 
 18
-00:01:06,360 --> 00:01:10,440
-No life is ever completely safe, not even a careful one.
+00:01:08,740 --> 00:01:12,900
+So have faith, and live yours as a daring adventure.
 
 19
-00:01:10,440 --> 00:01:14,480
-So have faith, and treat your life as an adventure.
-
-20
-00:01:14,480 --> 00:01:20,960
+00:01:12,900 --> 00:01:19,600
 What decision are you postponing because you don't feel secure enough to make it?
 
+20
+00:01:19,600 --> 00:01:22,320
+Keller isn’t advocating recklessness.
+
 21
-00:01:20,960 --> 00:01:23,520
-Keller isn’t telling you to be careless.
+00:01:22,320 --> 00:01:27,520
+She is urging you not to postpone your life until you feel completely safe.
 
 22
-00:01:23,520 --> 00:01:28,160
-She is telling you not to wait to feel completely safe before you live your life.
-
-23
-00:01:28,160 --> 00:01:30,960
+00:01:27,520 --> 00:01:30,320
 You could wait for that feeling forever.
 
-24
-00:01:30,960 --> 00:01:36,220
+23
+00:01:30,320 --> 00:01:35,580
 In July 1861 the first major battle of the Civil
 
-25
-00:01:36,220 --> 00:01:40,140
+24
+00:01:35,580 --> 00:01:39,500
 War was fought near Wilmer McLean’s farm in Virginia.
 
-26
-00:01:40,140 --> 00:01:44,140
+25
+00:01:39,500 --> 00:01:43,420
 A shell fell into the kitchen fireplace of a house he owned.
 
-27
-00:01:44,140 --> 00:01:46,860
+26
+00:01:43,420 --> 00:01:46,220
 The armies fought nearby again the next year,
 
-28
-00:01:46,860 --> 00:01:51,240
+27
+00:01:46,220 --> 00:01:50,560
 and McLean moved his family more than 100 miles south,
 
-29
-00:01:51,240 --> 00:01:54,440
+28
+00:01:50,560 --> 00:01:53,680
 to a small village called Appomattox Court House.
 
-30
-00:01:54,440 --> 00:01:59,560
+29
+00:01:53,680 --> 00:01:58,880
 In April 1865 the war found him again.
 
-31
-00:01:59,560 --> 00:02:03,800
+30
+00:01:58,880 --> 00:02:03,200
 General Lee surrendered to General Grant in McLean’s parlor.
 
-32
-00:02:03,800 --> 00:02:07,720
+31
+00:02:03,200 --> 00:02:07,360
 The move had kept his family away from the fighting for a while,
 
-33
-00:02:07,720 --> 00:02:11,460
-but it couldn’t promise him that the war would never reach him.
+32
+00:02:07,360 --> 00:02:11,040
+but it was no guarantee that the war would never reach him.
 
-34
-00:02:11,460 --> 00:02:15,220
+33
+00:02:11,040 --> 00:02:14,800
 Say you are offered a job you would love in another city.
 
+34
+00:02:14,800 --> 00:02:17,520
+You decide to wait until you feel certain.
+
 35
-00:02:15,220 --> 00:02:17,780
-You decide to wait until you feel sure.
+00:02:17,520 --> 00:02:20,480
+Two months pass, and your doubts persist.
 
 36
-00:02:17,780 --> 00:02:21,940
-A month goes by, and then another, and you still don’t feel sure.
-
-37
-00:02:21,940 --> 00:02:24,856
+00:02:20,480 --> 00:02:23,405
 By then someone else has the job.
 

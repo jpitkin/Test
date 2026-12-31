@@ -1,180 +1,188 @@
 1
-00:00:00,460 --> 00:00:02,780
+00:00:00,460 --> 00:00:02,700
 When the Ground Moves
 
 2
-00:00:02,780 --> 00:00:09,100
-Watch the people who could move it, and move with the change no one controls
+00:00:02,700 --> 00:00:09,420
+Beware of people who could undermine you, and adapt to change no one controls
 
 3
-00:00:09,100 --> 00:00:14,512
+00:00:09,420 --> 00:00:14,832
 “When you jump for joy, beware that no one moves the ground from beneath your feet.”
 
 4
-00:00:14,512 --> 00:00:17,600
+00:00:14,832 --> 00:00:17,920
 Stanisław Jerzy Lec
 
 5
-00:00:17,600 --> 00:00:21,360
+00:00:17,920 --> 00:00:21,680
 “The only way to make sense out of change is to plunge into it,
 
 6
-00:00:21,360 --> 00:00:24,400
+00:00:21,680 --> 00:00:24,720
 move with it, and join the dance.”
 
 7
-00:00:24,400 --> 00:00:25,800
+00:00:24,720 --> 00:00:26,120
 Alan Watts
 
 8
-00:00:25,800 --> 00:00:30,560
+00:00:26,120 --> 00:00:30,880
 Lec’s line is an epigram, a witty saying with a sharp point,
 
 9
-00:00:30,560 --> 00:00:35,040
+00:00:30,880 --> 00:00:35,440
 and Watts’s is a maxim, a rule for how to live.
 
 10
-00:00:35,040 --> 00:00:39,920
-The two lines look like they clash, but they are a paradox: both can be true.
+00:00:35,440 --> 00:00:40,240
+The two lines appear to conflict, but they form a paradox: both can be true.
 
 11
-00:00:39,920 --> 00:00:42,880
-Lec says to stay alert when things go well,
+00:00:40,240 --> 00:00:43,520
+Lec warns you to stay alert when things go well,
 
 12
-00:00:42,880 --> 00:00:45,840
+00:00:43,520 --> 00:00:46,480
 because someone may pull the ground out from under you.
 
 13
-00:00:45,840 --> 00:00:51,120
-Watts says change can’t be stopped, so the way to make sense of it is to move with it.
+00:00:46,480 --> 00:00:51,600
+For Watts, change is inevitable, so the way to make sense of it is to move with it.
 
 14
-00:00:51,120 --> 00:00:53,640
+00:00:51,600 --> 00:00:54,120
 The difference is who moves the ground.
 
 15
-00:00:53,640 --> 00:00:55,800
+00:00:54,120 --> 00:00:56,280
 In Lec’s line, a person does.
 
 16
-00:00:55,800 --> 00:00:58,360
+00:00:56,280 --> 00:00:58,920
 In Watts’s line, no one does.
 
 17
-00:00:58,360 --> 00:01:00,840
-Change is how life works.
+00:00:58,920 --> 00:01:01,640
+Change is simply part of life.
 
 18
-00:01:00,840 --> 00:01:05,880
+00:01:01,640 --> 00:01:06,680
 When life is good, watch for anyone who might pull the ground out from under you.
 
 19
-00:01:05,880 --> 00:01:10,680
+00:01:06,680 --> 00:01:11,420
 When the ground moves on its own, move with it.
 
 20
-00:01:10,680 --> 00:01:15,000
+00:01:11,420 --> 00:01:15,820
 Read alone, Lec’s line can sound like advice never to relax.
 
 21
-00:01:15,000 --> 00:01:18,680
-If the ground might move at any moment, joy becomes risky,
+00:01:15,820 --> 00:01:19,420
+If the ground might move at any moment, joy feels risky,
 
 22
-00:01:18,680 --> 00:01:22,440
-and a person can spend their good times braced for a fall.
+00:01:19,420 --> 00:01:23,100
+and a person can spend good times braced for a fall.
 
 23
-00:01:22,440 --> 00:01:27,640
+00:01:23,100 --> 00:01:28,300
 Read alone, Watts’s line can sound like advice never to plant your feet.
 
 24
-00:01:27,640 --> 00:01:32,220
-If everything is change, there seems to be nothing worth guarding.
+00:01:28,300 --> 00:01:32,180
+If nothing is permanent, nothing seems worth guarding.
 
 25
-00:01:32,220 --> 00:01:37,060
-The two lines stop pulling against each other once you ask who is moving the ground.
+00:01:32,180 --> 00:01:36,060
+The conflict disappears once you ask who is moving the ground.
 
 26
-00:01:37,060 --> 00:01:41,980
+00:01:36,060 --> 00:01:40,820
 Lec lived through the German occupation of Poland and the Communist government
 
 27
-00:01:41,980 --> 00:01:47,180
+00:01:40,820 --> 00:01:46,260
 that followed, and he knew people who had the ground taken out from under them by others.
 
 28
-00:01:47,180 --> 00:01:52,840
-His warning is about those others: a rival, a false friend, a government.
+00:01:46,260 --> 00:01:52,100
+His warning concerns those others: a rival, a false friend, a government.
 
 29
-00:01:52,840 --> 00:01:57,080
-Watts is writing about change no one controls, like aging,
+00:01:52,100 --> 00:01:56,660
+Watts is writing about change no one controls, such as aging,
 
 30
-00:01:57,080 --> 00:02:01,320
-loss, and the way every situation turns into a different one.
+00:01:56,660 --> 00:02:00,580
+loss and the way one situation gives way to another.
 
 31
-00:02:01,320 --> 00:02:06,780
-You can’t guard against that kind of change, and trying only leaves you clinging.
+00:02:00,580 --> 00:02:03,140
+You can’t guard against that kind of change,
 
 32
-00:02:06,780 --> 00:02:11,340
-Moving with a loss doesn’t mean being glad about it or getting over it quickly.
+00:02:03,140 --> 00:02:07,140
+and resisting it can leave you clinging to what is already gone.
 
 33
-00:02:11,340 --> 00:02:14,540
-Sometimes it means letting yourself grieve.
+00:02:07,140 --> 00:02:12,020
+Moving with a loss doesn’t require you to welcome it or to recover quickly.
 
 34
-00:02:14,540 --> 00:02:17,820
-The two don’t separate cleanly in real life.
+00:02:12,020 --> 00:02:15,620
+Sometimes it means allowing yourself to grieve.
 
 35
-00:02:17,820 --> 00:02:22,620
-While it is happening, the two kinds of moving ground often look alike.
+00:02:15,620 --> 00:02:18,660
+In real life the distinction is less clear.
 
 36
-00:02:22,620 --> 00:02:27,260
-A layoff can be the market shifting or a manager settling a score.
+00:02:18,660 --> 00:02:22,580
+At the time, the two kinds of change often look alike.
 
 37
-00:02:27,260 --> 00:02:30,540
-A friend may drift away because her life has changed,
+00:02:22,580 --> 00:02:27,280
+A layoff can be the market shifting or a manager settling a score.
 
 38
-00:02:30,540 --> 00:02:33,260
-or because she has turned against you.
+00:02:27,280 --> 00:02:30,480
+A friend may drift away because her life has changed,
 
 39
-00:02:33,260 --> 00:02:36,540
-Say your company announces a reorganization.
+00:02:30,480 --> 00:02:33,200
+or because she has turned against you.
 
 40
-00:02:36,540 --> 00:02:38,600
-If you treat it as an attack,
+00:02:33,200 --> 00:02:36,480
+Say your company announces a reorganization.
 
 41
-00:02:38,600 --> 00:02:43,080
-you can spend months guarding your old role and resenting everyone involved.
+00:02:36,480 --> 00:02:38,480
+If you regard it as an attack,
 
 42
-00:02:43,080 --> 00:02:44,600
-If you treat it as weather,
+00:02:38,480 --> 00:02:43,280
+you can spend months defending your old role and resenting everyone involved.
 
 43
-00:02:44,600 --> 00:02:49,400
-you may miss that a colleague is using the shuffle to take credit for your work.
+00:02:43,280 --> 00:02:45,180
+If you regard it as weather,
 
 44
-00:02:49,400 --> 00:02:52,120
-Most reorganizations are some of each.
+00:02:45,180 --> 00:02:47,580
+you may not notice that a colleague is exploiting
 
 45
-00:02:52,120 --> 00:02:56,180
-So learn the new job, and keep a record of your own work.
+00:02:47,580 --> 00:02:50,540
+the upheaval to take credit for your work.
+
+46
+00:02:50,540 --> 00:02:53,580
+Many reorganizations involve some of each.
+
+47
+00:02:53,580 --> 00:02:58,079
+So learn the new job, and document your own contributions.
 
