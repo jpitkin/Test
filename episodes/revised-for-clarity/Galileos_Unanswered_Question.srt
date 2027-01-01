@@ -23,194 +23,202 @@ Albert Einstein and Leopold Infeld
 This quote is a declaration about creative thinking.
 
 7
-00:00:25,700 --> 00:00:29,900
+00:00:25,700 --> 00:00:29,980
 Today it is often used to encourage someone who is stuck:
 
 8
-00:00:29,900 --> 00:00:34,060
+00:00:29,980 --> 00:00:34,140
 look at the problem from a new angle, and the solution will come.
 
 9
-00:00:34,060 --> 00:00:40,380
-Viewed that way, a new question can sound useful only if it leads you to an answer.
+00:00:34,140 --> 00:00:39,840
+In that view, a new question is valuable only if it leads to an answer.
 
 10
-00:00:40,380 --> 00:00:45,980
+00:00:39,840 --> 00:00:45,440
 These lines come from a history of physics that Einstein wrote with Leopold Infeld.
 
 11
-00:00:45,980 --> 00:00:50,300
+00:00:45,440 --> 00:00:49,760
 They have just described how Galileo tried to measure the speed of light.
 
 12
-00:00:50,300 --> 00:00:54,640
+00:00:49,760 --> 00:00:54,140
 Two people stood far apart at night with covered lanterns.
 
 13
-00:00:54,640 --> 00:00:59,200
+00:00:54,140 --> 00:00:58,700
 One uncovered his light, and the other uncovered his own as soon as he saw it.
 
 14
-00:00:59,200 --> 00:01:01,840
+00:00:58,700 --> 00:01:01,340
 Galileo tried this at less than a mile
 
 15
-00:01:01,840 --> 00:01:05,280
+00:01:01,340 --> 00:01:04,700
 and could not tell whether light took any time to travel.
 
 16
-00:01:05,280 --> 00:01:10,960
-Einstein and Infeld say plainly that he raised the problem but did not solve it.
+00:01:04,700 --> 00:01:09,900
+Einstein and Infeld acknowledge that he raised the problem but did not solve it.
 
 17
-00:01:10,960 --> 00:01:13,560
+00:01:09,900 --> 00:01:12,440
 Then they praise him for raising it.
 
 18
-00:01:13,560 --> 00:01:19,800
-Their full sentence says that new questions and new angles mark “real advance in science.”
+00:01:12,440 --> 00:01:15,400
+The usual quote omits the end of their sentence,
 
 19
-00:01:19,800 --> 00:01:22,920
-The setting changes what counts as progress.
+00:01:15,400 --> 00:01:21,400
+which says that new questions and new angles mark “real advance in science.”
 
 20
-00:01:22,920 --> 00:01:26,040
-Galileo gets credit for the question itself,
+00:01:21,400 --> 00:01:24,520
+The setting changes what counts as progress.
 
 21
-00:01:26,040 --> 00:01:29,880
-although other people found the answer after he died.
+00:01:24,520 --> 00:01:27,880
+Galileo receives credit for the question itself,
 
 22
-00:01:29,880 --> 00:01:35,240
-A good new question is progress, even if someone else has to find the answer.
+00:01:27,880 --> 00:01:31,440
+although others found the answer after his death.
 
 23
-00:01:35,240 --> 00:01:40,520
-Which question have you kept to yourself because you couldn’t answer it?
+00:01:31,440 --> 00:01:37,520
+It takes imagination to ask a new question or to see an old problem from a new angle.
 
 24
-00:01:40,520 --> 00:01:42,440
-In Its Setting
+00:01:37,520 --> 00:01:42,480
+Doing so is progress, even if someone else has to find the answer.
 
 25
-00:01:42,440 --> 00:01:46,680
-Einstein and Infeld were explaining how science moves forward,
+00:01:42,480 --> 00:01:47,760
+Which question have you kept to yourself because you couldn’t answer it?
 
 26
-00:01:46,680 --> 00:01:49,980
-and Galileo’s test looked like a failure.
+00:01:47,760 --> 00:01:49,760
+In Its Setting
 
 27
-00:01:49,980 --> 00:01:55,100
-But many thinkers before him had taken for granted that light arrives instantly.
+00:01:49,760 --> 00:01:53,600
+Einstein and Infeld were explaining how science advances,
 
 28
-00:01:55,100 --> 00:01:58,140
-Galileo asked how a person could find out,
+00:01:53,600 --> 00:01:56,720
+and Galileo’s test looked like a failure.
 
 29
-00:01:58,140 --> 00:02:02,060
-and that gave later scientists a problem to work on.
+00:01:56,720 --> 00:02:01,280
+But many earlier thinkers had assumed that light arrives instantly.
 
 30
-00:02:02,060 --> 00:02:03,900
-Others took up the question.
+00:02:01,280 --> 00:02:04,240
+Galileo asked how to test that assumption,
 
 31
-00:02:03,900 --> 00:02:09,140
-In 1676 the Danish astronomer Ole Rømer noticed
+00:02:04,240 --> 00:02:08,780
+and his question gave later scientists a problem to solve.
 
 32
-00:02:09,140 --> 00:02:14,820
-that the eclipses of one of Jupiter’s moons ran late when Earth was far from Jupiter.
+00:02:08,780 --> 00:02:10,540
+Others took up the question.
 
 33
-00:02:14,820 --> 00:02:18,580
-Astronomers had been timing those eclipses to work out longitude.
+00:02:10,540 --> 00:02:15,740
+In 1676 the Danish astronomer Ole Rømer noticed
 
 34
-00:02:18,580 --> 00:02:24,360
-Rømer saw in the delay a sign that light needs time to travel.
+00:02:15,740 --> 00:02:21,500
+that the eclipses of one of Jupiter’s moons ran late when Earth was far from Jupiter.
 
 35
-00:02:24,360 --> 00:02:29,640
-In 1849 the French physicist Hippolyte Fizeau sent light
+00:02:21,500 --> 00:02:25,573
+Astronomers had been timing those eclipses to calculate longitude.
 
 36
-00:02:29,640 --> 00:02:34,440
-to a mirror about five miles away and timed its return.
+00:02:25,573 --> 00:02:31,640
+Rømer concluded that the delay occurred because light takes time to travel.
 
 37
-00:02:34,440 --> 00:02:38,120
-His figure was only about 5 percent too high.
+00:02:31,640 --> 00:02:37,080
+In 1849 the French physicist Hippolyte Fizeau sent light
 
 38
-00:02:38,120 --> 00:02:44,040
-The mirror did the job of Galileo’s second person with a lantern.
+00:02:37,080 --> 00:02:41,880
+to a mirror about five miles away and timed its return.
 
 39
-00:02:44,040 --> 00:02:45,720
-In Our Use
+00:02:41,880 --> 00:02:45,780
+His figure was only about 5 percent too high.
 
 40
-00:02:45,720 --> 00:02:49,480
-The common use is right that a fresh look can solve a problem,
+00:02:45,780 --> 00:02:51,300
+The mirror did the job of Galileo’s second person with a lantern.
 
 41
-00:02:49,480 --> 00:02:52,840
-and that it takes imagination to find a new angle.
+00:02:51,300 --> 00:02:53,140
+In Our Use
 
 42
-00:02:52,840 --> 00:02:55,880
-But the common use drops the credit that Einstein
+00:02:53,140 --> 00:02:57,220
+The common use is right that a fresh perspective can solve a problem,
 
 43
-00:02:55,880 --> 00:02:59,480
-and Infeld gave to a question with no answer yet.
+00:02:57,220 --> 00:03:00,660
+and that finding one requires imagination.
 
 44
-00:02:59,480 --> 00:03:01,060
-Without that credit,
+00:03:00,660 --> 00:03:03,620
+But the common use omits the credit that Einstein
 
 45
-00:03:01,060 --> 00:03:05,940
-you may count an unanswered question as wasted effort and stop asking.
+00:03:03,620 --> 00:03:07,300
+and Infeld gave to a question with no answer yet.
 
 46
-00:03:05,940 --> 00:03:11,300
-Say you volunteer at a food pantry that keeps throwing out fresh vegetables.
+00:03:07,300 --> 00:03:08,660
+Without that credit,
 
 47
-00:03:11,300 --> 00:03:14,740
-Everyone asks how to get families to take more of them.
+00:03:08,660 --> 00:03:14,180
+you may dismiss an unanswered question as wasted effort and stop asking.
 
 48
-00:03:14,740 --> 00:03:18,500
-You wonder whether some of the families have no working stove.
+00:03:14,180 --> 00:03:19,760
+Say you volunteer at a food pantry that keeps throwing out fresh vegetables.
 
 49
-00:03:18,500 --> 00:03:22,820
-You don’t know, and you have no plan if the answer is yes.
+00:03:19,760 --> 00:03:22,960
+Everyone asks how to get families to take more of them.
 
 50
-00:03:22,820 --> 00:03:27,780
-If a new angle matters only when it brings a solution, you say nothing.
+00:03:22,960 --> 00:03:26,800
+You wonder whether some of the families have no working stove.
 
 51
-00:03:27,780 --> 00:03:32,020
-If you believe a good question helps even before anyone can answer it,
+00:03:26,800 --> 00:03:31,040
+You don’t know, and you have no plan if the answer is yes.
 
 52
-00:03:32,020 --> 00:03:34,340
-you raise it at the next meeting.
+00:03:31,040 --> 00:03:36,660
+If a new angle matters only when it produces a solution, you say nothing.
 
 53
-00:03:34,340 --> 00:03:38,500
-A volunteer who delivers to those homes may know the answer,
+00:03:36,660 --> 00:03:40,900
+If you believe that a good question has value before anyone can answer it,
 
 54
-00:03:38,500 --> 00:03:41,998
+00:03:40,900 --> 00:03:43,540
+you raise yours at the next meeting.
+
+55
+00:03:43,540 --> 00:03:47,460
+A volunteer who delivers to those homes may know the answer,
+
+56
+00:03:47,460 --> 00:03:51,150
 and the pantry can start working on a different problem.
 
