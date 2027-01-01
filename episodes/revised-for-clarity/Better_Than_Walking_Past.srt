@@ -1,176 +1,176 @@
 1
-00:00:00,460 --> 00:00:03,020
+00:00:00,460 --> 00:00:02,940
 Better Than Walking Past
 
 2
-00:00:03,020 --> 00:00:07,180
-A smile is for more than avoiding harm
+00:00:02,940 --> 00:00:07,260
+Kindness requires more than avoiding harm
 
 3
-00:00:07,180 --> 00:00:10,300
+00:00:07,260 --> 00:00:10,300
 “Smile, it’s better than a poke in the eye.”
 
 4
-00:00:10,300 --> 00:00:12,220
+00:00:10,300 --> 00:00:12,300
 Douglas Horton
 
 5
-00:00:12,220 --> 00:00:13,900
+00:00:12,300 --> 00:00:13,980
 The quote is a quip.
 
 6
-00:00:13,900 --> 00:00:15,900
+00:00:13,980 --> 00:00:15,980
 It borrows an old saying:
 
 7
-00:00:15,900 --> 00:00:19,920
-people call a thing “better than a poke in the eye” when it isn’t much,
+00:00:15,980 --> 00:00:19,320
+people call a thing “better than a poke in the eye”
 
 8
-00:00:19,920 --> 00:00:22,080
-but it beats something worse.
+00:00:19,320 --> 00:00:23,560
+when it is unimpressive but still preferable to something worse.
 
 9
-00:00:22,080 --> 00:00:24,400
-The joke is easy to agree with.
+00:00:23,560 --> 00:00:26,280
+Few people would disagree with the joke.
 
 10
-00:00:24,400 --> 00:00:26,160
-When a person has annoyed you,
+00:00:26,280 --> 00:00:28,040
+When someone has annoyed you,
 
 11
-00:00:26,160 --> 00:00:30,560
-a smile will usually serve you both better than a sharp word.
+00:00:28,040 --> 00:00:32,520
+a smile will usually serve you both better than a harsh word.
 
 12
-00:00:30,560 --> 00:00:33,680
+00:00:32,520 --> 00:00:35,840
 But on most days you aren’t tempted to hurt anyone.
 
 13
-00:00:33,680 --> 00:00:38,880
-You are busy, or you can’t think of anything to say, so you walk past.
+00:00:35,840 --> 00:00:41,200
+You are preoccupied, or you can’t think of anything to say, so you walk past.
 
 14
-00:00:38,880 --> 00:00:41,280
-If you ask only whether you hurt anyone,
+00:00:41,200 --> 00:00:44,160
+If your only standard is whether you hurt anyone,
 
 15
-00:00:41,280 --> 00:00:45,440
-you can ignore people from morning to night and still think you did well.
+00:00:44,160 --> 00:00:49,040
+you can ignore people from morning to night and still consider yourself kind.
 
 16
-00:00:45,440 --> 00:00:50,160
-But the person you passed may have gone all day without a friendly look.
+00:00:49,040 --> 00:00:53,940
+Yet the person you passed may have gone all day without a friendly look.
 
 17
-00:00:50,160 --> 00:00:54,480
-You can go all day without hurting anyone and still not be kind.
+00:00:53,940 --> 00:00:58,500
+You can go all day without harming anyone and still neglect to be kind.
 
 18
-00:00:54,480 --> 00:00:57,680
-Look up, and give someone a smile.
+00:00:58,500 --> 00:01:01,620
+Look up, and offer someone a smile.
 
 19
-00:00:57,680 --> 00:01:02,240
-Who will you see today who might be glad of a smile?
+00:01:01,620 --> 00:01:06,420
+Who will you see today who might appreciate a smile?
 
 20
-00:01:02,240 --> 00:01:03,920
+00:01:06,420 --> 00:01:08,100
 What’s There
 
 21
-00:01:03,920 --> 00:01:07,760
-A smile can show another person that you mean no harm.
+00:01:08,100 --> 00:01:12,220
+A smile can assure another person that you mean no harm.
 
 22
-00:01:07,760 --> 00:01:10,640
-That matters most when two people are wary,
+00:01:12,220 --> 00:01:15,500
+That assurance matters most when two people are wary,
 
 23
-00:01:10,640 --> 00:01:15,960
+00:01:15,500 --> 00:01:20,620
 because each one is watching the other’s face for a sign of what will happen next.
 
 24
-00:01:15,960 --> 00:01:17,720
-A smile gives that sign,
+00:01:20,620 --> 00:01:22,780
+A smile provides that sign,
 
 25
-00:01:17,720 --> 00:01:23,080
-and the other person can answer with one even when neither of you knows what to say.
+00:01:22,780 --> 00:01:27,700
+and the other person can return it even when neither of you knows what to say.
 
 26
-00:01:23,080 --> 00:01:26,040
+00:01:27,700 --> 00:01:30,500
 The French writer Antoine de Saint-Exupéry went
 
 27
-00:01:26,040 --> 00:01:28,920
+00:01:30,500 --> 00:01:33,460
 to Spain as a reporter during its civil war.
 
 28
-00:01:28,920 --> 00:01:33,320
+00:01:33,460 --> 00:01:37,780
 One night armed militiamen arrested him, and he expected to be shot.
 
 29
-00:01:33,320 --> 00:01:35,860
+00:01:37,780 --> 00:01:40,180
 They took him to a basement guard post.
 
 30
-00:01:35,860 --> 00:01:37,060
+00:01:40,180 --> 00:01:41,540
 He had no cigarettes,
 
 31
-00:01:37,060 --> 00:01:41,300
+00:01:41,540 --> 00:01:46,000
 so he gestured to a guard who was smoking and gave him a faint smile.
 
 32
-00:01:41,300 --> 00:01:44,340
+00:01:46,000 --> 00:01:48,800
 The guard looked up and tried to smile back.
 
 33
-00:01:44,340 --> 00:01:49,380
+00:01:48,800 --> 00:01:53,840
 “That smile saved me,” Saint-Exupéry later wrote.
 
 34
-00:01:49,380 --> 00:01:51,060
+00:01:53,840 --> 00:01:55,440
 What’s More
 
 35
-00:01:51,060 --> 00:01:54,480
-A poke in the eye is easy to improve on.
+00:01:55,440 --> 00:01:59,040
+“Better than a poke in the eye” is a low standard.
 
 36
-00:01:54,480 --> 00:01:58,560
-The people you walk past don’t know that you were busy or shy.
+00:01:59,040 --> 00:02:03,980
+The people you walk past don’t know that you were preoccupied or shy.
 
 37
-00:01:58,560 --> 00:02:01,200
-They may decide that you don’t like them.
+00:02:03,980 --> 00:02:06,620
+They may conclude that you dislike them.
 
 38
-00:02:01,200 --> 00:02:06,640
+00:02:06,620 --> 00:02:11,900
 Say you reach the mailboxes at the same time as a neighbor whose wife died last winter.
 
 39
-00:02:06,640 --> 00:02:10,960
+00:02:11,900 --> 00:02:16,220
 You can’t think of anything to say, so you study your envelopes and walk home.
 
 40
-00:02:10,960 --> 00:02:12,740
-You weren’t rude to him.
+00:02:16,220 --> 00:02:18,780
+You weren’t rude, but you weren’t kind.
 
 41
-00:02:12,740 --> 00:02:17,060
+00:02:18,780 --> 00:02:23,260
 On Thursday he is there again, and this time you look up and smile.
 
 42
-00:02:17,060 --> 00:02:18,580
+00:02:23,260 --> 00:02:24,700
 He smiles too.
 
 43
-00:02:18,580 --> 00:02:21,940
+00:02:24,700 --> 00:02:28,140
 Then he tells you that his wife’s roses have started to bloom,
 
 44
-00:02:21,940 --> 00:02:24,938
+00:02:28,140 --> 00:02:31,146
 and he asks if you would like to see them.
 

@@ -1,160 +1,160 @@
 1
-00:00:00,780 --> 00:00:02,860
+00:00:00,460 --> 00:00:02,860
 Kept From Our Goals
 
 2
-00:00:02,860 --> 00:00:07,180
-How easier, nearer goals pull us off course
+00:00:02,860 --> 00:00:08,220
+How easier, more immediate goals divert us from greater ones
 
 3
-00:00:07,180 --> 00:00:13,180
+00:00:08,220 --> 00:00:14,220
 “We are kept from our goals not by obstacles but by a clear path to lesser goals.”
 
 4
-00:00:13,180 --> 00:00:15,100
+00:00:14,220 --> 00:00:16,140
 Robert Brault
 
 5
-00:00:15,100 --> 00:00:19,320
+00:00:16,140 --> 00:00:20,360
 The line is an aphorism, and its twist is that the clear path,
 
 6
-00:00:19,320 --> 00:00:22,440
+00:00:20,360 --> 00:00:23,480
 not the obstacle, is what stops us.
 
 7
-00:00:22,440 --> 00:00:27,160
-An easier, nearer goal can pull you away from a more ambitious one even
+00:00:23,480 --> 00:00:28,280
+An easier, more immediate goal can divert you from an ambitious one even
 
 8
-00:00:27,160 --> 00:00:29,480
+00:00:28,280 --> 00:00:30,600
 when nothing stands in your way.
 
 9
-00:00:29,480 --> 00:00:32,680
-A hard road at least tells you that it is hard.
+00:00:30,600 --> 00:00:33,300
+You notice an obstacle right away,
 
 10
-00:00:32,680 --> 00:00:36,660
-The easy road beside it can look like progress.
+00:00:33,300 --> 00:00:38,820
+but you can follow an easier path for years and believe you are making progress.
 
 11
-00:00:36,660 --> 00:00:39,540
+00:00:38,820 --> 00:00:41,860
 But sometimes the nearer goal is the better one,
 
 12
-00:00:39,540 --> 00:00:43,380
-and the big goal is the one that needs to change.
+00:00:41,860 --> 00:00:45,780
+and the ambitious goal is the one to reconsider.
 
 13
-00:00:43,380 --> 00:00:46,660
-An easy goal can pull you away from a great one.
+00:00:45,780 --> 00:00:50,660
+What keeps you from a great goal may not be an obstacle but an easier goal.
 
 14
-00:00:46,660 --> 00:00:52,180
-Before you take the easier path, ask whether you still want what you set out to do.
+00:00:50,660 --> 00:00:56,680
+Before you take the easier path, ask whether you still want what you set out to achieve.
 
 15
-00:00:52,180 --> 00:00:58,180
-Is there an easier goal that is taking your time from the one you want most?
+00:00:56,680 --> 00:01:02,680
+Is an easier goal consuming the time you need for the one you want most?
 
 16
-00:00:58,180 --> 00:01:00,500
-The Pull of the Reachable
+00:01:02,680 --> 00:01:05,240
+The Appeal of the Attainable
 
 17
-00:01:00,500 --> 00:01:04,340
+00:01:05,240 --> 00:01:09,160
 A hard goal and an easy one rarely compete as equals.
 
 18
-00:01:04,340 --> 00:01:07,700
-Reaching the hard one could be years off and may not happen;
+00:01:09,160 --> 00:01:13,480
+The hard one may take years, and success is uncertain.
 
 19
-00:01:07,700 --> 00:01:11,700
-reaching the near one is a few steps away and almost certain.
+00:01:13,480 --> 00:01:17,160
+The easy one is a few steps away and almost assured.
 
 20
-00:01:11,700 --> 00:01:14,580
-So we spend our effort where a next step is visible,
+00:01:17,160 --> 00:01:20,280
+So we invest our effort where the next step is visible,
 
 21
-00:01:14,580 --> 00:01:19,300
-and we do not reject the larger aim so much as stop focusing on it.
+00:01:20,280 --> 00:01:24,920
+and we don’t reject the larger goal so much as gradually neglect it.
 
 22
-00:01:19,300 --> 00:01:24,900
-We let the smaller goal count as chosen simply because it was the one we could reach.
-
-23
-00:01:24,900 --> 00:01:30,080
+00:01:24,920 --> 00:01:30,000
 Kodak’s engineers built the first digital camera in 1975
 
-24
-00:01:30,080 --> 00:01:33,760
+23
+00:01:30,000 --> 00:01:33,600
 and a working digital SLR by 1989.
 
-25
-00:01:33,760 --> 00:01:39,120
+24
+00:01:33,600 --> 00:01:39,120
 The larger goal, leading photography into its next era, was theirs to take.
 
+25
+00:01:39,120 --> 00:01:43,280
+But film was highly profitable, and Kodak’s executives,
+
 26
-00:01:39,120 --> 00:01:42,880
-But film earned rich margins, and its executives,
+00:01:43,280 --> 00:01:47,800
+weighing dependable film revenue against an uncertain new business,
 
 27
-00:01:42,880 --> 00:01:47,040
-weighing steady film returns against an uncertain new business,
+00:01:47,800 --> 00:01:50,200
+repeatedly chose the nearer prize.
 
 28
-00:01:47,040 --> 00:01:49,600
-kept choosing the nearer prize.
+00:01:50,200 --> 00:01:56,440
+Competitors came to dominate the digital photography that Kodak had pioneered.
 
 29
-00:01:49,600 --> 00:01:54,240
-Rivals built the digital future Kodak had invented.
-
-30
-00:01:54,240 --> 00:01:57,200
+00:01:56,440 --> 00:01:59,240
 When the Nearer Goal Is the Right One
 
+30
+00:01:59,240 --> 00:02:03,400
+The quote treats every turn toward a smaller goal as a defeat.
+
 31
-00:01:57,200 --> 00:02:01,520
-The line treats every turn toward a smaller goal as a defeat.
+00:02:03,400 --> 00:02:07,000
+But the larger goal may no longer make sense.
 
 32
-00:02:01,520 --> 00:02:05,200
-It doesn’t ask whether the larger goal still makes sense.
+00:02:07,000 --> 00:02:09,320
+When an easier path appeals to you,
 
 33
-00:02:05,200 --> 00:02:10,060
-When an easier path opens, it can also show you that you have changed,
+00:02:09,320 --> 00:02:15,240
+the reason may be that you have changed or that the original goal was a poor fit.
 
 34
-00:02:10,060 --> 00:02:13,260
-or that the first goal was a poor fit.
+00:02:15,240 --> 00:02:20,920
+Suppose you set out to build a company, and years later a smaller role becomes available,
 
 35
-00:02:13,260 --> 00:02:15,980
-You set out to build the company, and years in,
+00:02:20,920 --> 00:02:23,720
+one that suits the life you actually want.
 
 36
-00:02:15,980 --> 00:02:20,540
-a smaller role opens, one that fits the life you actually want.
+00:02:23,720 --> 00:02:27,720
+By the quote’s standard, you would be settling for a lesser goal.
 
 37
-00:02:20,540 --> 00:02:24,580
-The quote calls this the lesser goal stealing the larger.
+00:02:27,720 --> 00:02:30,280
+But you set the larger goal when you were younger
 
 38
-00:02:24,580 --> 00:02:29,700
-But that larger goal was set by a younger you who did not know what the work would cost.
+00:02:30,280 --> 00:02:32,920
+and did not know what the work would cost.
 
 39
-00:02:29,700 --> 00:02:32,660
-Taking the nearer path is not surrender here.
+00:02:32,920 --> 00:02:38,280
+In that case, taking the nearer path is not surrender but a more informed decision,
 
 40
-00:02:32,660 --> 00:02:38,271
-It is you making a more informed decision, based on what you have learned from the work.
+00:02:38,280 --> 00:02:40,576
+based on what you have learned.
 
