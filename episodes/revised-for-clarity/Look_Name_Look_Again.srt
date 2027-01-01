@@ -63,134 +63,134 @@ But names can also help you see.
 The right name tells you what to look for,
 
 17
-00:00:51,320 --> 00:00:55,460
-and it helps you tell apart two things that seemed the same.
+00:00:51,320 --> 00:00:55,720
+and it helps you distinguish two things that seemed identical.
 
 18
-00:00:55,460 --> 00:00:59,460
+00:00:55,720 --> 00:00:59,640
 The trouble starts when you treat the name as the end of looking.
 
 19
-00:00:59,460 --> 00:01:01,460
-Look before you name a thing.
+00:00:59,640 --> 00:01:04,040
+Once you can name a thing, you may stop seeing what makes it unique.
 
 20
-00:01:01,460 --> 00:01:04,660
-Then let the name send you back to look again.
+00:01:04,040 --> 00:01:08,440
+Look closely first, and then let the name help you look again.
 
 21
-00:01:04,660 --> 00:01:10,420
+00:01:08,440 --> 00:01:14,200
 What do you pass every day that you could name but could not describe?
 
 22
-00:01:10,420 --> 00:01:12,140
+00:01:14,200 --> 00:01:15,860
 What’s There
 
 23
-00:01:12,140 --> 00:01:14,060
-When you don’t know what something is called,
+00:01:15,860 --> 00:01:19,220
+When you don’t know what something is called, you have to describe it,
 
 24
-00:01:14,060 --> 00:01:17,660
-you have to describe it, and to describe it you have to look.
+00:01:19,220 --> 00:01:22,820
+and a good description requires close observation.
 
 25
-00:01:17,660 --> 00:01:22,060
+00:01:22,820 --> 00:01:27,380
 You notice its color, its shape and how its parts fit together.
 
 26
-00:01:22,060 --> 00:01:24,700
+00:01:27,380 --> 00:01:30,020
 A name lets you skip that work.
 
 27
-00:01:24,700 --> 00:01:29,380
+00:01:30,020 --> 00:01:34,720
 In the late 1850s, Samuel Scudder went to Harvard
 
 28
-00:01:29,380 --> 00:01:33,060
+00:01:34,720 --> 00:01:38,320
 to study insects under the naturalist Louis Agassiz.
 
 29
-00:01:33,060 --> 00:01:35,860
+00:01:38,320 --> 00:01:41,120
 Agassiz handed him a preserved fish,
 
 30
-00:01:35,860 --> 00:01:40,020
+00:01:41,120 --> 00:01:45,280
 told him it was called a haemulon, and asked him to look at it.
 
 31
-00:01:40,020 --> 00:01:43,060
-In ten minutes Scudder thought he had seen everything.
+00:01:45,280 --> 00:01:50,290
+Scudder had the name from the start, and in ten minutes he thought he had seen everything.
 
 32
-00:01:43,060 --> 00:01:46,510
+00:01:50,290 --> 00:01:53,700
 Agassiz kept him looking at that fish for three days.
 
 33
-00:01:46,510 --> 00:01:50,600
-Scudder began to draw it, and he found features he had missed.
+00:01:53,700 --> 00:01:57,860
+When Scudder began to draw it, he discovered features he had missed.
 
 34
-00:01:50,600 --> 00:01:56,360
+00:01:57,860 --> 00:02:03,700
 He described its gill arches and lidless eyes before he knew what those parts were called.
 
 35
-00:01:56,360 --> 00:02:02,920
+00:02:03,700 --> 00:02:10,500
 On the first afternoon he told Agassiz, “I see how little I saw before.”
 
 36
-00:02:02,920 --> 00:02:04,880
+00:02:10,500 --> 00:02:12,100
 What’s More
 
 37
-00:02:04,880 --> 00:02:08,560
-A name can also carry what other people learned by looking.
+00:02:12,100 --> 00:02:16,020
+A name can also preserve what other people learned by looking.
 
 38
-00:02:08,560 --> 00:02:13,760
-Before two kinds of bird could have two names, someone had to notice how they differ.
+00:02:16,020 --> 00:02:21,540
+Before two kinds of birds could have two names, someone had to notice how they differ.
 
 39
-00:02:13,760 --> 00:02:17,600
+00:02:21,540 --> 00:02:25,460
 When you learn the names, you learn where to look for the difference.
 
 40
-00:02:17,600 --> 00:02:21,600
-A vague name can hide more than an exact one does.
+00:02:25,460 --> 00:02:30,200
+An exact name can reveal a difference that a vague one hides.
 
 41
-00:02:21,600 --> 00:02:24,940
+00:02:30,200 --> 00:02:33,160
 Say you hang a feeder outside your kitchen window.
 
 42
-00:02:24,940 --> 00:02:30,380
+00:02:33,160 --> 00:02:38,760
 You want to enjoy the birds without labels, so you leave the field guide on the shelf.
 
 43
-00:02:30,380 --> 00:02:34,300
+00:02:38,760 --> 00:02:42,680
 For a month you watch little brown birds come and go.
 
 44
-00:02:34,300 --> 00:02:38,300
+00:02:42,680 --> 00:02:46,680
 Then a neighbor points to one and says it is a song sparrow.
 
 45
-00:02:38,300 --> 00:02:41,500
+00:02:46,680 --> 00:02:50,120
 The bird beside it is a female house sparrow.
 
 46
-00:02:41,500 --> 00:02:43,040
+00:02:50,120 --> 00:02:51,240
 You look again.
 
 47
-00:02:43,040 --> 00:02:46,960
+00:02:51,240 --> 00:02:55,320
 The song sparrow has dark streaks on its breast that meet in a spot,
 
 48
-00:02:46,960 --> 00:02:49,760
+00:02:55,320 --> 00:02:58,120
 and the house sparrow’s breast is plain.
 
 49
-00:02:49,760 --> 00:02:54,985
+00:02:58,120 --> 00:03:03,390
 Both birds had been coming to your window all month, and you had missed the difference.
 

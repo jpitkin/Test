@@ -28,233 +28,241 @@ Doctrine and Covenants 38:30
 
 8
 00:00:26,160 --> 00:00:28,800
-Both lines are about being less afraid.
+Both lines offer a remedy for fear.
 
 9
 00:00:28,800 --> 00:00:32,720
 Curie’s line is a maxim followed by a call to learn.
 
 10
-00:00:32,720 --> 00:00:37,240
+00:00:32,720 --> 00:00:37,280
 The verse from the Doctrine and Covenants is a promise with a condition.
 
 11
-00:00:37,240 --> 00:00:43,160
+00:00:37,280 --> 00:00:43,120
 It was given in 1831 to members of a new church in New York.
 
 12
-00:00:43,160 --> 00:00:48,280
+00:00:43,120 --> 00:00:48,240
 The same revelation warned them that enemies were secretly plotting against their lives,
 
 13
-00:00:48,280 --> 00:00:51,160
+00:00:48,240 --> 00:00:51,120
 and it told them to move to Ohio.
 
 14
-00:00:51,160 --> 00:00:54,460
+00:00:51,120 --> 00:00:54,440
 The two lines differ on what causes the fear.
 
 15
-00:00:54,460 --> 00:00:59,100
+00:00:54,440 --> 00:00:58,920
 In Curie’s line, people are afraid because they don’t understand something.
 
 16
-00:00:59,100 --> 00:01:00,620
+00:00:58,920 --> 00:01:00,440
 The remedy is to learn,
 
 17
-00:01:00,620 --> 00:01:04,940
-and the fear can shrink even though the thing itself hasn’t changed.
+00:01:00,440 --> 00:01:04,840
+and the fear can diminish even though the thing itself hasn’t changed.
 
 18
-00:01:04,940 --> 00:01:10,700
-In the revelation, people are in real danger, and they are afraid if they aren’t ready.
+00:01:04,840 --> 00:01:10,440
+In the revelation, the danger is real, and being unprepared adds to the fear.
 
 19
-00:01:10,700 --> 00:01:13,360
+00:01:10,440 --> 00:01:13,060
 The remedy is to prepare.
 
 20
-00:01:13,360 --> 00:01:17,600
-A tapping sound in the attic at night is often the first kind of fear.
+00:01:13,060 --> 00:01:17,620
+A tapping sound in the attic at night often causes the first kind of fear.
 
 21
-00:01:17,600 --> 00:01:21,440
+00:01:17,620 --> 00:01:21,460
 You find a loose vent cover, and you can go back to sleep.
 
 22
-00:01:21,440 --> 00:01:24,560
-A hurricane forecast is the second kind.
+00:01:21,460 --> 00:01:24,980
+A hurricane forecast causes the second kind.
 
 23
-00:01:24,560 --> 00:01:26,720
+00:01:24,980 --> 00:01:27,140
 You can understand the storm very well
 
 24
-00:01:26,720 --> 00:01:32,940
+00:01:27,140 --> 00:01:33,280
 and still be afraid until the windows are boarded and your family knows where to go.
 
 25
-00:01:32,940 --> 00:01:34,860
+00:01:33,280 --> 00:01:35,280
 Some fears need an explanation.
 
 26
-00:01:34,860 --> 00:01:37,900
+00:01:35,280 --> 00:01:38,320
 Others need a plan.
 
 27
-00:01:37,900 --> 00:01:43,660
+00:01:38,320 --> 00:01:44,080
 In May 1910, Earth was about to pass through the tail of Halley’s Comet.
 
 28
-00:01:43,660 --> 00:01:47,660
+00:01:44,080 --> 00:01:48,080
 Astronomers had detected cyanogen, a poisonous gas,
 
 29
-00:01:47,660 --> 00:01:51,040
+00:01:48,080 --> 00:01:51,500
 in the tail, and many people were terrified.
 
 30
-00:01:51,040 --> 00:01:54,120
+00:01:51,500 --> 00:01:54,540
 Some sealed their homes and papered over the keyholes.
 
 31
-00:01:54,120 --> 00:01:56,480
+00:01:54,540 --> 00:01:56,940
 Peddlers sold comet pills.
 
 32
-00:01:56,480 --> 00:01:59,680
+00:01:56,940 --> 00:02:00,140
 The French astronomer Camille Flammarion pointed out
 
 33
-00:01:59,680 --> 00:02:05,040
+00:02:00,140 --> 00:02:05,500
 that the tail was far thinner than a cloud and would almost certainly do no harm.
 
 34
-00:02:05,040 --> 00:02:09,220
+00:02:05,500 --> 00:02:09,660
 Earth passed through, and no one died from the gas.
 
 35
-00:02:09,220 --> 00:02:14,420
+00:02:09,660 --> 00:02:14,940
 The people papering their keyholes were preparing, but for a danger that didn’t exist.
 
 36
-00:02:14,420 --> 00:02:18,020
+00:02:14,940 --> 00:02:18,460
 What they needed was an explanation they could trust.
 
 37
-00:02:18,020 --> 00:02:20,900
-Curie’s own work shows the other kind of fear.
+00:02:18,460 --> 00:02:23,340
+Curie’s own work shows that understanding can also reveal a real danger,
 
 38
-00:02:20,900 --> 00:02:25,900
-In the early years, she and her husband, Pierre, handled radium without protection.
+00:02:23,340 --> 00:02:25,420
+one that calls for a plan.
 
 39
-00:02:25,900 --> 00:02:28,460
-They enjoyed visiting their workroom at night, when,
+00:02:25,420 --> 00:02:30,540
+In the early years, she and her husband, Pierre, handled radium without protection.
 
 40
-00:02:28,460 --> 00:02:32,540
-she wrote, “the glowing tubes looked like faint, fairy lights.”
+00:02:30,540 --> 00:02:33,260
+They enjoyed visiting their workroom at night, when,
 
 41
-00:02:32,540 --> 00:02:36,780
-Pierre exposed his arm to radium for several hours as an experiment,
+00:02:33,260 --> 00:02:37,580
+she wrote, “the glowing tubes looked like faint, fairy lights.”
 
 42
-00:02:36,780 --> 00:02:39,100
-and the wound took months to heal.
+00:02:37,580 --> 00:02:41,900
+Pierre exposed his arm to radium for several hours as an experiment,
 
 43
-00:02:39,100 --> 00:02:44,360
-The more scientists learned about radium, the more reason they had to be careful with it.
+00:02:41,900 --> 00:02:43,980
+and the wound took months to heal.
 
 44
-00:02:44,360 --> 00:02:49,480
-In 1925, Curie served on a commission that recommended lead screens
+00:02:43,980 --> 00:02:46,880
+The more scientists learned about radium,
 
 45
-00:02:49,480 --> 00:02:54,440
-and regular blood tests for workers who prepared radioactive materials.
+00:02:46,880 --> 00:02:49,520
+the more reason they had to handle it cautiously.
 
 46
-00:02:54,440 --> 00:03:02,100
-She died in 1934 of a blood disease that was probably caused by years of radiation.
+00:02:49,520 --> 00:02:54,720
+In 1925, Curie served on a commission that recommended lead screens
 
 47
-00:03:02,100 --> 00:03:04,660
-Understanding radium didn’t make it safe.
+00:02:54,720 --> 00:02:59,520
+and regular blood tests for workers who prepared radioactive materials.
 
 48
-00:03:04,660 --> 00:03:08,420
-It showed people what they had to do to protect themselves.
+00:02:59,520 --> 00:03:06,940
+She died in 1934 of a blood disease that was probably caused by years of radiation.
 
 49
-00:03:08,420 --> 00:03:11,780
-The members in New York were in real danger too.
+00:03:06,940 --> 00:03:09,420
+Understanding radium didn’t make it safe.
 
 50
-00:03:11,780 --> 00:03:14,900
-They weren’t promised that their enemies would go away.
+00:03:09,420 --> 00:03:12,380
+It showed people how to protect themselves.
 
 51
-00:03:14,900 --> 00:03:18,580
-They were told how to prepare while the enemies were still there.
+00:03:12,380 --> 00:03:15,820
+The members in New York were in real danger too.
 
 52
-00:03:18,580 --> 00:03:21,380
-They believed the Lord was speaking to them,
+00:03:15,820 --> 00:03:18,860
+They weren’t promised that their enemies would go away.
 
 53
-00:03:21,380 --> 00:03:24,820
-so being prepared meant more than packing for Ohio.
+00:03:18,860 --> 00:03:22,620
+They were told how to prepare while the enemies were still there.
 
 54
-00:03:24,820 --> 00:03:28,420
-The revelation also asked them to become a righteous people
+00:03:22,620 --> 00:03:25,360
+They believed the Lord was speaking to them,
 
 55
-00:03:28,420 --> 00:03:31,860
-and to work with their hands at what He had commanded.
+00:03:25,360 --> 00:03:28,800
+so being prepared meant more than packing for Ohio.
 
 56
-00:03:31,860 --> 00:03:33,940
-The two remedies overlap.
+00:03:28,800 --> 00:03:32,400
+The revelation also asked them to become a righteous people
 
 57
-00:03:33,940 --> 00:03:38,260
-Just before the promise, the revelation tells the members to “treasure up wisdom,”
+00:03:32,400 --> 00:03:35,840
+and to work with their hands at what He had commanded.
 
 58
-00:03:38,260 --> 00:03:41,200
-so learning was part of their preparation.
+00:03:35,840 --> 00:03:37,920
+The two remedies overlap.
 
 59
-00:03:41,200 --> 00:03:45,920
-Curie’s line says that we may “fear less,” so some fear may remain.
+00:03:37,920 --> 00:03:42,240
+Just before the promise, the revelation tells the members to “treasure up wisdom,”
 
 60
-00:03:45,920 --> 00:03:49,040
-And neither remedy works at once for everyone.
+00:03:42,240 --> 00:03:45,080
+so learning was part of their preparation.
 
 61
-00:03:49,040 --> 00:03:51,600
-A patient can understand an operation,
+00:03:45,080 --> 00:03:49,880
+Curie’s line says that we may “fear less,” so some fear may remain.
 
 62
-00:03:51,600 --> 00:03:55,840
-follow every instruction and still be afraid the night before.
+00:03:49,880 --> 00:03:53,240
+And neither remedy works immediately for everyone.
 
 63
-00:03:55,840 --> 00:04:00,600
-Still, the difference decides what kind of help a frightened person needs.
+00:03:53,240 --> 00:03:55,800
+A patient can understand an operation,
 
 64
-00:04:00,600 --> 00:04:04,680
-Learning about the comet’s tail could show people that they were safe.
+00:03:55,800 --> 00:04:00,300
+follow every instruction and still be afraid the night before.
 
 65
-00:04:04,680 --> 00:04:09,265
+00:04:00,300 --> 00:04:05,340
+Still, the cause of the fear determines what kind of help a frightened person needs.
+
+66
+00:04:05,340 --> 00:04:09,500
+Learning about the comet’s tail could show people that they were safe.
+
+67
+00:04:09,500 --> 00:04:14,172
 Learning about radium showed them that they needed lead screens.
 
