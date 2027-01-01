@@ -35,222 +35,230 @@ and be ever mindful that nothing will take the place of persistence.”
 Walter Annenberg
 
 10
-00:00:32,820 --> 00:00:35,540
+00:00:32,820 --> 00:00:35,460
 The quote is an exhortation,
 
 11
-00:00:35,540 --> 00:00:40,340
+00:00:35,460 --> 00:00:40,260
 advice for the times when hard work leaves you doubting that you will succeed.
 
 12
-00:00:40,340 --> 00:00:44,740
-Most hard goals take longer than your first enthusiasm lasts.
+00:00:40,260 --> 00:00:44,100
+Most difficult goals outlast your initial enthusiasm.
 
 13
-00:00:44,740 --> 00:00:48,740
-Staying calm and trusting your own ability can help you keep working
+00:00:44,100 --> 00:00:47,540
+Staying calm and trusting your own competence can help you persevere
 
 14
-00:00:48,740 --> 00:00:50,580
-when you feel discouraged.
+00:00:47,540 --> 00:00:48,980
+when you are discouraged.
 
 15
-00:00:50,580 --> 00:00:55,240
+00:00:48,980 --> 00:00:52,740
 Annenberg calls for a belief that is “modest yet firm.”
 
 16
-00:00:55,240 --> 00:00:59,720
+00:00:52,740 --> 00:00:57,160
 If your belief is modest, you admit that you still have a lot to learn.
 
 17
-00:00:59,720 --> 00:01:03,880
+00:00:57,160 --> 00:01:00,920
 If it is firm, one bad month doesn’t convince you to quit.
 
 18
-00:01:03,880 --> 00:01:09,880
-Persistence can’t promise success, because luck and other people’s decisions count too.
+00:01:00,920 --> 00:01:06,840
+Persistence can’t guarantee success, because luck and other people’s decisions matter too.
 
 19
-00:01:09,880 --> 00:01:13,860
-But few hard goals are reached without persistence.
+00:01:06,840 --> 00:01:10,840
+But few difficult goals are achieved without persistence.
 
 20
-00:01:13,860 --> 00:01:19,380
+00:01:10,840 --> 00:01:16,600
 In 1995 the biochemist Katalin Karikó was told to give up her
 
 21
-00:01:19,380 --> 00:01:24,420
+00:01:16,600 --> 00:01:21,640
 research at the University of Pennsylvania or accept a demotion.
 
 22
-00:01:24,420 --> 00:01:26,740
-She wondered whether she was good enough.
+00:01:21,640 --> 00:01:23,800
+She wondered whether she was good enough,
 
 23
-00:01:26,740 --> 00:01:29,320
-She took the demotion and kept working.
+00:01:23,800 --> 00:01:27,400
+but she accepted the demotion and continued her research.
 
 24
-00:01:29,320 --> 00:01:32,680
+00:01:27,400 --> 00:01:30,940
 Ten years later, she and a colleague published a discovery
 
 25
-00:01:32,680 --> 00:01:36,280
-that was later used in COVID-19 vaccines.
+00:01:30,940 --> 00:01:35,020
+that was eventually used in COVID-19 vaccines.
 
 26
-00:01:36,280 --> 00:01:40,600
-Discouragement can fix your attention on what has already gone wrong.
+00:01:35,020 --> 00:01:39,580
+Discouragement can keep you preoccupied with what has already gone wrong.
 
 27
-00:01:40,600 --> 00:01:46,660
-When you are calm, you can turn back to the work that is still yours to do.
+00:01:39,580 --> 00:01:45,460
+When you are calm, you can return to the work that is still yours to do.
 
 28
-00:01:46,660 --> 00:01:48,560
+00:01:45,460 --> 00:01:47,340
 Definition
 
 29
-00:01:48,560 --> 00:01:51,360
-Hard goals take steady work over a long time,
+00:01:47,340 --> 00:01:49,980
+Difficult goals require sustained effort,
 
 30
-00:01:51,360 --> 00:01:54,560
+00:01:49,980 --> 00:01:53,180
 and at some point you are likely to feel discouraged.
 
 31
-00:01:54,560 --> 00:01:57,600
-You can feel that way and still continue.
+00:01:53,180 --> 00:01:56,140
+You can be discouraged and still continue.
 
 32
-00:01:57,600 --> 00:02:03,880
-Stay calm, remember what you do well, decide what matters most, and do that next.
+00:01:56,140 --> 00:02:02,060
+Stay calm, remember your strengths, decide what matters most, and do that next.
 
 33
-00:02:03,880 --> 00:02:10,200
+00:02:02,060 --> 00:02:07,375
 Persistence means continuing to work this way for as long as the goal requires.
 
 34
-00:02:10,200 --> 00:02:11,107
+00:02:07,375 --> 00:02:08,690
 Example
 
 35
-00:02:11,107 --> 00:02:16,440
+00:02:08,690 --> 00:02:14,840
 Katalin Karikó left Hungary for the United States in 1985
 
 36
-00:02:16,440 --> 00:02:19,880
+00:02:14,840 --> 00:02:18,280
 and later joined the University of Pennsylvania.
 
 37
-00:02:19,880 --> 00:02:22,860
+00:02:18,280 --> 00:02:21,000
 She believed that messenger RNA,
 
 38
-00:02:22,860 --> 00:02:28,220
+00:02:21,000 --> 00:02:26,860
 which carries the instructions cells use to make proteins, could treat disease.
 
 39
-00:02:28,220 --> 00:02:31,100
+00:02:26,860 --> 00:02:29,500
 Many scientists thought it was too unstable,
 
 40
-00:02:31,100 --> 00:02:35,180
+00:02:29,500 --> 00:02:33,580
 and her requests for funding were rejected again and again.
 
 41
-00:02:35,180 --> 00:02:42,840
+00:02:33,580 --> 00:02:40,780
 In 1995 the university demoted her, and her pay fell below that of her own lab technician.
 
 42
-00:02:42,840 --> 00:02:47,640
+00:02:40,780 --> 00:02:46,020
 “I also thought maybe I’m not good enough, not smart enough,” she said later.
 
 43
-00:02:47,640 --> 00:02:49,960
-But she went on with her experiments.
+00:02:46,020 --> 00:02:50,020
+But she still believed that messenger RNA could become a medicine,
 
 44
-00:02:49,960 --> 00:02:55,800
-Her advice for a setback is to “focus on what’s next because that’s what you can change.”
+00:02:50,020 --> 00:02:52,340
+and she continued her experiments.
 
 45
-00:02:55,800 --> 00:03:01,000
-In the late 1990s she met Drew Weissman, an immunologist,
+00:02:52,340 --> 00:02:58,260
+Her advice for a setback is to “focus on what’s next because that’s what you can change.”
 
 46
-00:03:01,000 --> 00:03:04,580
-at a photocopier, and they began to work together.
+00:02:58,260 --> 00:03:03,380
+In the late 1990s she met Drew Weissman, an immunologist,
 
 47
-00:03:04,580 --> 00:03:09,140
-The RNA they made in the lab caused harmful inflammation.
+00:03:03,380 --> 00:03:07,000
+at a photocopier, and they began to work together.
 
 48
-00:03:09,140 --> 00:03:11,060
-After years of experiments,
+00:03:07,000 --> 00:03:11,560
+The RNA they made in the lab caused harmful inflammation.
 
 49
-00:03:11,060 --> 00:03:14,900
-they found that a small chemical change could prevent most of it.
+00:03:11,560 --> 00:03:13,480
+After years of experiments,
 
 50
-00:03:14,900 --> 00:03:19,980
-When they published the discovery in 2005, few people noticed.
+00:03:13,480 --> 00:03:17,320
+they found that a small chemical change could prevent most of it.
 
 51
-00:03:19,980 --> 00:03:24,780
-In 2020 it was used in vaccines against COVID-19,
+00:03:17,320 --> 00:03:22,320
+When they published the discovery in 2005, few people noticed.
 
 52
-00:03:24,780 --> 00:03:30,460
-and in 2023 the two shared a Nobel Prize.
+00:03:22,320 --> 00:03:27,200
+In 2020 it was used in vaccines against COVID-19,
 
 53
-00:03:30,460 --> 00:03:32,060
-Mechanism
+00:03:27,200 --> 00:03:32,880
+and in 2023 the two shared a Nobel Prize.
 
 54
-00:03:32,060 --> 00:03:34,700
-Discouragement takes up your attention.
+00:03:32,880 --> 00:03:34,480
+Mechanism
 
 55
-00:03:34,700 --> 00:03:40,800
-You go over the rejection, how unfair it was, and the chance that you will fail again.
+00:03:34,480 --> 00:03:37,120
+Discouragement consumes your attention.
 
 56
-00:03:40,800 --> 00:03:45,120
-The time and energy you spend that way are not available for the work.
+00:03:37,120 --> 00:03:43,400
+You dwell on the rejection, its unfairness, and the possibility that you will fail again.
 
 57
-00:03:45,120 --> 00:03:47,840
-When you calm down, you can think clearly enough
+00:03:43,400 --> 00:03:47,720
+The time and energy you spend that way are not available for the work.
 
 58
-00:03:47,840 --> 00:03:51,600
-to choose the most important task and do it well.
+00:03:47,720 --> 00:03:49,640
+When you regain your composure,
 
 59
-00:03:51,600 --> 00:03:54,240
-Trusting your ability helps in another way.
+00:03:49,640 --> 00:03:54,760
+you can think clearly enough to choose the most important task and do it well.
 
 60
-00:03:54,240 --> 00:03:58,240
-People often quit when they decide that more effort won’t help.
+00:03:54,760 --> 00:03:57,960
+Confidence in your ability helps in another way.
 
 61
-00:03:58,240 --> 00:03:59,760
-If you believe you are capable,
+00:03:57,960 --> 00:04:01,640
+People often quit when they decide that further effort is futile.
 
 62
-00:03:59,760 --> 00:04:04,160
-a setback looks more like a problem you can solve, so you try again.
+00:04:01,640 --> 00:04:03,480
+If you believe you are competent,
 
 63
-00:04:04,160 --> 00:04:09,120
-Modesty makes the next try better, because you can admit a mistake and correct it.
+00:04:03,480 --> 00:04:08,120
+a setback looks more like a problem you can solve, so you try again.
 
 64
-00:04:09,120 --> 00:04:15,412
-Each correction improves your skill a little, and over the years those small gains add up.
+00:04:08,120 --> 00:04:13,240
+Modesty improves the next attempt, because you can admit a mistake and correct it.
+
+65
+00:04:13,240 --> 00:04:15,920
+Each correction improves your skill a little,
+
+66
+00:04:15,920 --> 00:04:19,706
+and over the years those small gains accumulate.
 

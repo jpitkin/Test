@@ -15,11 +15,11 @@ What Chesterton’s fence is, and how it helps you make things better
 They’re the ones who constantly ask, ‘What if?’
 
 5
-00:00:16,460 --> 00:00:17,847
+00:00:16,460 --> 00:00:17,793
 and ‘Why not?’
 
 6
-00:00:17,847 --> 00:00:20,820
+00:00:17,793 --> 00:00:20,820
 They’re not afraid to challenge conventional wisdom
 
 7
@@ -91,258 +91,282 @@ One sees no use for the fence and wants to clear it away.
 The other tells him, “Go away and think.”
 
 24
-00:01:09,920 --> 00:01:14,480
-The usual mix-up is to hear the rule as a defense of the status quo:
+00:01:09,920 --> 00:01:14,400
+The rule is often misunderstood as a defense of the status quo:
 
 25
-00:01:14,480 --> 00:01:17,520
+00:01:14,400 --> 00:01:17,120
 the fence is old, so leave it alone.
 
 26
-00:01:17,520 --> 00:01:22,240
+00:01:17,120 --> 00:01:21,680
 But the second reformer adds that once the first can explain the fence,
 
 27
-00:01:22,240 --> 00:01:24,640
+00:01:21,680 --> 00:01:24,000
 “I may allow you to destroy it.”
 
 28
-00:01:24,640 --> 00:01:28,800
-You can make the change once you understand what you are changing.
+00:01:24,000 --> 00:01:29,520
+The rule permits change, provided that you understand what you are changing.
 
 29
-00:01:28,800 --> 00:01:33,280
+00:01:29,520 --> 00:01:34,260
 Suppose you take over a job that includes a long Friday report.
 
 30
-00:01:33,280 --> 00:01:36,300
-It looks useless, so why not drop it?
+00:01:34,260 --> 00:01:37,540
+The report looks useless, so why not eliminate it?
 
 31
-00:01:36,300 --> 00:01:37,900
+00:01:37,540 --> 00:01:39,220
 You ask around first and learn
 
 32
-00:01:37,900 --> 00:01:42,780
-that the payroll clerk takes one number from the report to pay the part-time staff.
+00:01:39,220 --> 00:01:44,100
+that the payroll clerk uses one number from the report to pay the part-time staff.
 
 33
-00:01:42,780 --> 00:01:45,740
-You send the clerk that number and drop the rest.
+00:01:44,100 --> 00:01:47,460
+You send the clerk that number and discontinue the rest.
 
 34
-00:01:45,740 --> 00:01:50,620
-You get your Friday afternoon back, and the staff still get paid.
+00:01:47,460 --> 00:01:52,560
+You reclaim your Friday afternoon, and the staff still get paid.
 
 35
-00:01:50,620 --> 00:01:52,460
-Before you ask “Why not?”
+00:01:52,560 --> 00:01:56,640
+Challenge the status quo, but first learn why it exists.
 
 36
-00:01:52,460 --> 00:01:53,900
-ask “Why?”
+00:01:56,640 --> 00:02:02,880
+Once you understand the reason, you are more likely to make a real improvement.
 
 37
-00:01:53,900 --> 00:01:59,500
-When you know what the old way was for, you have a better chance of improving on it.
-
-38
-00:01:59,500 --> 00:02:01,060
+00:02:02,880 --> 00:02:04,400
 Step by Step
 
-39
-00:02:01,060 --> 00:02:01,980
+38
+00:02:04,400 --> 00:02:05,360
 1.
 
-40
-00:02:01,980 --> 00:02:04,620
+39
+00:02:05,360 --> 00:02:07,920
 Find out why the old way was started.
 
-41
-00:02:04,620 --> 00:02:08,540
+40
+00:02:07,920 --> 00:02:12,000
 Ask the people who use it, or the person who started it.
 
-42
-00:02:08,540 --> 00:02:13,280
-“I can’t see a reason” may only mean that you haven’t found the reason yet.
+41
+00:02:12,000 --> 00:02:16,240
+“I can’t see a reason” may only mean that you haven’t discovered it yet.
 
-43
-00:02:13,280 --> 00:02:16,480
+42
+00:02:16,240 --> 00:02:19,680
 The Friday report looked useless until you asked.
 
-44
-00:02:16,480 --> 00:02:21,440
+43
+00:02:19,680 --> 00:02:24,640
 What would you like to change at home or at work, and who could tell you how it started?
 
-45
-00:02:21,440 --> 00:02:22,320
+44
+00:02:24,640 --> 00:02:25,520
 2.
 
-46
-00:02:22,320 --> 00:02:24,800
+45
+00:02:25,520 --> 00:02:27,920
 Check whether the reason still stands.
 
-47
-00:02:24,800 --> 00:02:26,640
+46
+00:02:27,920 --> 00:02:30,040
 Some reasons expire.
 
-48
-00:02:26,640 --> 00:02:30,800
+47
+00:02:30,040 --> 00:02:33,960
 The report may have been written for a manager who retired years ago.
 
-49
-00:02:30,800 --> 00:02:36,120
-Other reasons are still good: the part-time staff need to be paid this week.
+48
+00:02:33,960 --> 00:02:39,360
+Other reasons remain valid: the part-time staff need to be paid this week.
 
-50
-00:02:36,120 --> 00:02:37,000
+49
+00:02:39,360 --> 00:02:40,280
 3.
 
-51
-00:02:37,000 --> 00:02:40,040
+50
+00:02:40,280 --> 00:02:43,320
 Change what you can, and keep what is still needed.
 
-52
-00:02:40,040 --> 00:02:45,160
+51
+00:02:43,320 --> 00:02:48,620
 Try the change on a small scale first, so you can go back if you missed something.
 
-53
-00:02:45,160 --> 00:02:47,560
+52
+00:02:48,620 --> 00:02:50,780
 Send the clerk the number for a few weeks,
 
-54
-00:02:47,560 --> 00:02:52,400
+53
+00:02:50,780 --> 00:02:55,500
 and see whether anyone else asks for the full report.
 
-55
-00:02:52,400 --> 00:02:53,920
+54
+00:02:55,500 --> 00:02:57,260
 An Example
 
+55
+00:02:57,260 --> 00:03:01,500
+In the 1940s and early 1950s,
+
 56
-00:02:53,920 --> 00:03:00,320
-Dick Fosbury changed the high jump by going over the bar backward, headfirst and face up.
+00:03:01,500 --> 00:03:05,660
+many British hospitals rarely let parents visit a sick child,
 
 57
-00:03:00,320 --> 00:03:06,880
-He worked by trial and error, not from a list of steps, but his story shows all three.
+00:03:05,660 --> 00:03:08,760
+and some didn’t allow visits at all.
 
 58
-00:03:06,880 --> 00:03:10,020
-First, why did jumpers do it the old way?
+00:03:08,760 --> 00:03:12,440
+The people who changed those rules didn’t work from a list of steps,
 
 59
-00:03:10,020 --> 00:03:13,140
-Jumpers used styles that brought them down on their feet,
+00:03:12,440 --> 00:03:15,480
+but their story shows all three.
 
 60
-00:03:13,140 --> 00:03:19,220
-or on their hands and a foot, because they landed in sand, sawdust or wood chips.
+00:03:15,480 --> 00:03:17,880
+First, why were the rules made?
 
 61
-00:03:19,220 --> 00:03:22,980
-A jumper who came down on his back could be badly hurt.
+00:03:17,880 --> 00:03:21,400
+Hospitals feared that visitors would bring in infections
 
 62
-00:03:22,980 --> 00:03:25,060
-Second, did the reason still stand?
+00:03:21,400 --> 00:03:24,120
+and that visits would upset the children.
 
 63
-00:03:25,060 --> 00:03:30,200
-At Fosbury’s high school in Medford, Oregon, the reason was going away.
+00:03:24,120 --> 00:03:28,320
+Some also said that visitors took up the staff’s time.
 
 64
-00:03:30,200 --> 00:03:35,000
-Before his junior year, the school replaced its wood chips with a softer material,
+00:03:28,320 --> 00:03:30,640
+Second, did the reasons still stand?
 
 65
-00:03:35,000 --> 00:03:37,480
-and he could land on his back safely.
+00:03:30,640 --> 00:03:35,840
+In 1945 an association of children’s doctors investigated
 
 66
-00:03:37,480 --> 00:03:40,040
-Many schools couldn’t afford the new material,
+00:03:35,840 --> 00:03:40,080
+and found no link between visiting and the spread of infection.
 
 67
-00:03:40,040 --> 00:03:43,080
-so there the old reason was still a good one.
+00:03:40,080 --> 00:03:44,680
+Hospitals also said that children were calmer without daily visits.
 
 68
-00:03:43,080 --> 00:03:46,040
-Fosbury himself compressed a couple of vertebrae
+00:03:44,680 --> 00:03:49,080
+But supporters of daily visits argued that the calm could hide distress,
 
 69
-00:03:46,040 --> 00:03:49,720
-because some schools still had hard landing pits.
+00:03:49,080 --> 00:03:53,160
+which appeared later at home as clinging and tantrums.
 
 70
-00:03:49,720 --> 00:03:51,840
+00:03:53,160 --> 00:03:55,400
 Third, change what you can.
 
 71
-00:03:51,840 --> 00:03:54,600
-Fosbury started in his sophomore year.
+00:03:55,400 --> 00:03:57,480
+In the English town of Worthing,
 
 72
-00:03:54,600 --> 00:03:59,480
-He used the scissors, an older style, and leaned back to clear the bar.
+00:03:57,480 --> 00:04:02,440
+mothers stood on their bicycles to peer over the hospital wall at their children.
 
 73
-00:03:59,480 --> 00:04:02,900
-Over the next two years he leaned back farther.
+00:04:02,440 --> 00:04:08,180
+After the authorities saw them, the hospital tried daily visits as an experiment.
 
 74
-00:04:02,900 --> 00:04:06,900
-By the end of high school he had nearly worked out the full jump.
+00:04:08,180 --> 00:04:09,380
+Several years later,
 
 75
-00:04:06,900 --> 00:04:11,140
-In 1968 he won the Olympic gold medal with it,
+00:04:09,380 --> 00:04:14,580
+its matron reported that not one infection had been traced to a visitor.
 
 76
-00:04:11,140 --> 00:04:17,220
-and the “Fosbury Flop” later became the standard way to high jump.
+00:04:14,580 --> 00:04:18,660
+Other hospitals tried daily visits too, and at one of them,
 
 77
-00:04:17,220 --> 00:04:19,940
-What Chesterton’s fence isn’t
+00:04:18,660 --> 00:04:22,380
+reluctant doctors and nurses became supporters.
 
 78
-00:04:19,940 --> 00:04:22,240
-A reason to keep everything.
+00:04:22,380 --> 00:04:25,660
+In 1959 a government committee recommended
 
 79
-00:04:22,240 --> 00:04:26,480
-Learning why a thing was done may show you that the reason is gone.
+00:04:25,660 --> 00:04:29,340
+that parents be allowed to visit at any reasonable hour,
 
 80
-00:04:26,480 --> 00:04:31,520
-Then you can drop the old way with more confidence than you had before.
+00:04:29,340 --> 00:04:33,020
+and open visiting later became national policy.
 
 81
-00:04:31,520 --> 00:04:34,480
-A question only the newcomer has to answer.
+00:04:33,020 --> 00:04:35,660
+Once people had examined the old reasons,
 
 82
-00:04:34,480 --> 00:04:38,800
-The people who defend the old way should be able to explain it too.
+00:04:35,660 --> 00:04:41,280
+they could change the rules without ignoring the danger of infection.
 
 83
-00:04:38,800 --> 00:04:43,200
-“We’ve always done it this way” tells you how long, not why.
+00:04:41,280 --> 00:04:43,840
+What Chesterton’s fence isn’t
 
 84
-00:04:43,200 --> 00:04:45,680
-An excuse to put off a decision.
+00:04:43,840 --> 00:04:45,920
+A reason to keep everything.
 
 85
-00:04:45,680 --> 00:04:48,800
-Finding the reason may take one phone call.
+00:04:45,920 --> 00:04:49,920
+You may learn that the original reason no longer applies.
 
 86
-00:04:48,800 --> 00:04:52,480
-If you have asked the people who would know and checked any records,
+00:04:49,920 --> 00:04:55,040
+Then you can abandon the old way with more confidence than you had before.
 
 87
-00:04:52,480 --> 00:04:55,944
+00:04:55,040 --> 00:04:58,360
+A question only the newcomer has to answer.
+
+88
+00:04:58,360 --> 00:05:02,440
+The people who defend the old way should be able to justify it too.
+
+89
+00:05:02,440 --> 00:05:07,000
+“We’ve always done it this way” tells you how long, not why.
+
+90
+00:05:07,000 --> 00:05:09,480
+An excuse to put off a decision.
+
+91
+00:05:09,480 --> 00:05:12,600
+Finding the reason may take one phone call.
+
+92
+00:05:12,600 --> 00:05:16,340
+If you have asked the people who would know and checked any records,
+
+93
+00:05:16,340 --> 00:05:19,731
 make a small change and watch what happens.
 
