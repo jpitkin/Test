@@ -1,5 +1,5 @@
 1
-00:00:00,540 --> 00:00:03,180
+00:00:00,460 --> 00:00:03,180
 A Beginner Again on Purpose
 
 2
@@ -35,218 +35,226 @@ The idea behind it, disrupting yourself, comes from business,
 where it means something more specific than shaking things up.
 
 10
-00:00:33,620 --> 00:00:38,240
+00:00:33,620 --> 00:00:38,160
 Disrupting yourself means choosing to leave something you already do well,
 
 11
-00:00:38,240 --> 00:00:44,640
+00:00:38,160 --> 00:00:44,640
 or a routine that feels safe, and start learning again, before change forces you to.
 
 12
-00:00:44,640 --> 00:00:48,400
-The usual mix-up is to hear “disruption” as chaos:
+00:00:44,640 --> 00:00:47,840
+People often mistake disruption for chaos:
 
 13
-00:00:48,400 --> 00:00:52,480
+00:00:47,840 --> 00:00:52,160
 tearing everything up, or changing for the sake of change.
 
 14
-00:00:52,480 --> 00:00:57,740
+00:00:52,160 --> 00:00:57,460
 In business, a disrupter is usually a newcomer that starts small and simple,
 
 15
-00:00:57,740 --> 00:01:00,700
+00:00:57,460 --> 00:01:00,500
 at the bottom of a market, and climbs from there.
 
 16
-00:01:00,700 --> 00:01:05,900
-To disrupt yourself is to put yourself back at the bottom of a learning curve on purpose,
+00:01:00,500 --> 00:01:03,940
+To disrupt yourself is to return deliberately to the bottom
 
 17
-00:01:05,900 --> 00:01:08,620
-while you still have solid footing.
+00:01:03,940 --> 00:01:07,860
+of a learning curve while you still have solid footing.
 
 18
-00:01:08,620 --> 00:01:12,780
-Say you have played the piano for twenty years and take up the guitar.
+00:01:07,860 --> 00:01:12,580
+Say you have built cabinets for twenty years and decide to build a wooden boat.
 
 19
-00:01:12,780 --> 00:01:16,220
-For a while you play worse than you have in years,
+00:01:12,580 --> 00:01:17,060
+For a while your work is slower and clumsier than it has been in years,
 
 20
-00:01:16,220 --> 00:01:18,940
-and you give up the comfort of being good at something.
+00:01:17,060 --> 00:01:19,620
+and you give up the comfort of expertise.
 
 21
-00:01:18,940 --> 00:01:21,900
-But your ear and sense of rhythm carry over,
+00:01:19,620 --> 00:01:23,380
+But your trained eye and your skill with tools carry over,
 
 22
-00:01:21,900 --> 00:01:26,220
-and in time the guitar opens music the piano couldn’t.
+00:01:23,380 --> 00:01:28,580
+and in time you learn to shape curves that cabinetry never required.
 
 23
-00:01:26,220 --> 00:01:29,660
-Disrupting yourself is choosing to become a beginner again,
+00:01:28,580 --> 00:01:32,260
+Choose to become a beginner again while you are still secure,
 
 24
-00:01:29,660 --> 00:01:36,140
-while you still have the footing to learn, rather than waiting for change to force it.
+00:01:32,260 --> 00:01:36,340
+before change leaves you no choice.
 
 25
-00:01:36,140 --> 00:01:37,460
+00:01:36,340 --> 00:01:37,660
 Step by Step
 
 26
-00:01:37,460 --> 00:01:38,300
+00:01:37,660 --> 00:01:38,500
 1.
 
 27
-00:01:38,300 --> 00:01:39,820
+00:01:38,500 --> 00:01:40,020
 Notice the plateau.
 
 28
-00:01:39,820 --> 00:01:41,900
+00:01:40,020 --> 00:01:42,020
 Look for where you have stopped learning:
 
 29
-00:01:41,900 --> 00:01:45,980
+00:01:42,020 --> 00:01:46,180
 work that feels easy, routines you run without thinking.
 
 30
-00:01:45,980 --> 00:01:50,980
+00:01:46,180 --> 00:01:51,180
 Ease is a sign of mastery, and also a sign that the learning has slowed.
 
 31
-00:01:50,980 --> 00:01:51,900
+00:01:51,180 --> 00:01:52,100
 2.
 
 32
-00:01:51,900 --> 00:01:54,280
+00:01:52,100 --> 00:01:54,440
 Pick a new curve close by.
 
 33
-00:01:54,280 --> 00:01:58,760
+00:01:54,440 --> 00:01:59,000
 Choose a step that uses what you already have but asks for something new.
 
 34
-00:01:58,760 --> 00:02:03,440
-For the piano player, the ear and the rhythm come along to the guitar.
+00:01:59,000 --> 00:02:03,840
+The cabinetmaker brings a trained eye and familiar tools to the boat.
 
 35
-00:02:03,440 --> 00:02:04,440
+00:02:03,840 --> 00:02:04,760
 3.
 
 36
-00:02:04,440 --> 00:02:05,827
+00:02:04,760 --> 00:02:06,120
 Expect the dip.
 
 37
-00:02:05,827 --> 00:02:08,360
+00:02:06,120 --> 00:02:08,680
 Plan to get worse before you get better.
 
 38
-00:02:08,360 --> 00:02:11,060
+00:02:08,680 --> 00:02:11,360
 Take small steps, give yourself time,
 
 39
-00:02:11,060 --> 00:02:17,140
+00:02:11,360 --> 00:02:17,520
 and set a date to judge your progress instead of judging it on the first hard day.
 
 40
-00:02:17,140 --> 00:02:18,900
+00:02:17,520 --> 00:02:19,200
 An Example
 
 41
-00:02:18,900 --> 00:02:22,340
+00:02:19,200 --> 00:02:22,720
 Whitney Johnson began on Wall Street as a secretary
 
 42
-00:02:22,340 --> 00:02:25,860
+00:02:22,720 --> 00:02:26,320
 and worked her way up to become an equity research analyst,
 
 43
-00:02:25,860 --> 00:02:29,920
+00:02:26,320 --> 00:02:30,460
 ranked by Institutional Investor for eight years in a row.
 
 44
-00:02:29,920 --> 00:02:34,640
-Near the top of that curve, in 2005, she left Wall Street,
+00:02:30,460 --> 00:02:37,100
+In 2005, near the top of that curve, she left Wall Street and became a beginner again.
 
 45
-00:02:34,640 --> 00:02:39,280
-and she later co-founded an investment firm, Rose Park Advisors,
+00:02:37,100 --> 00:02:40,620
+A children’s book and a television idea came to nothing,
 
 46
-00:02:39,280 --> 00:02:42,240
-with the Harvard professor Clayton Christensen,
+00:02:40,620 --> 00:02:44,140
+and a magazine she helped launch eventually failed.
 
 47
-00:02:42,240 --> 00:02:46,240
-whose theory of disruptive innovation gave the idea its name.
+00:02:44,140 --> 00:02:46,700
+Then, through volunteer work for her church,
 
 48
-00:02:46,240 --> 00:02:49,520
-The new work drew on what she knew about markets
+00:02:46,700 --> 00:02:49,940
+she met the Harvard professor Clayton Christensen,
 
 49
-00:02:49,520 --> 00:02:52,480
-but asked for new skills in building a firm.
+00:02:49,940 --> 00:02:53,780
+whose theory of disruptive innovation gave the idea its name.
 
 50
-00:02:52,480 --> 00:02:57,840
-She later built her 2015 book Disrupt Yourself around this kind of move:
+00:02:53,780 --> 00:02:58,500
+She became a founding partner of their investment firm, Rose Park Advisors,
 
 51
-00:02:57,840 --> 00:03:03,360
-stepping off a curve you have mastered and starting low on a new one.
+00:02:58,500 --> 00:03:02,900
+where she could apply what she knew about markets while learning to build a firm.
 
 52
-00:03:03,360 --> 00:03:06,160
-What disrupting yourself isn’t
+00:03:02,900 --> 00:03:08,180
+She later built her 2015 book Disrupt Yourself around this kind of move:
 
 53
-00:03:06,160 --> 00:03:07,900
-Changing everything.
+00:03:08,180 --> 00:03:13,300
+stepping off a curve you have mastered and starting low on a new one.
 
 54
-00:03:07,900 --> 00:03:11,420
-Tearing up your whole life at once leaves little to build on.
+00:03:13,300 --> 00:03:16,100
+What disrupting yourself isn’t
 
 55
-00:03:11,420 --> 00:03:17,660
-As Pauline Kezer put it, “Continuity gives us roots; change gives us branches.”
+00:03:16,100 --> 00:03:17,540
+Changing everything.
 
 56
-00:03:17,660 --> 00:03:18,460
-Panic.
+00:03:17,540 --> 00:03:21,380
+Tearing up your whole life at once leaves little to build on.
 
 57
-00:03:18,460 --> 00:03:21,580
-Ismail’s warning, “There is no middle ground,”
+00:03:21,380 --> 00:03:27,760
+As Pauline Kezer put it, “Continuity gives us roots; change gives us branches.”
 
 58
-00:03:21,580 --> 00:03:25,020
-can sound like a reason to change out of fear.
+00:03:27,760 --> 00:03:28,480
+Panic.
 
 59
-00:03:25,020 --> 00:03:29,260
-The best time to disrupt yourself is when you are secure enough to learn,
+00:03:28,480 --> 00:03:31,520
+Ismail’s warning, “There is no middle ground,”
 
 60
-00:03:29,260 --> 00:03:31,100
-not when you are cornered.
+00:03:31,520 --> 00:03:34,800
+can sound like a reason to change out of fear.
 
 61
-00:03:31,100 --> 00:03:31,900
-Quitting.
+00:03:34,800 --> 00:03:39,120
+The best time to disrupt yourself is when you are secure enough to learn,
 
 62
-00:03:31,900 --> 00:03:34,540
-You keep what you learned on the old curve.
+00:03:39,120 --> 00:03:41,040
+not when you are cornered.
 
 63
-00:03:34,540 --> 00:03:39,038
+00:03:41,040 --> 00:03:41,840
+Quitting.
+
+64
+00:03:41,840 --> 00:03:44,580
+You keep what you learned on the old curve.
+
+65
+00:03:44,580 --> 00:03:48,831
 Much of it carries over and gives you a head start on the new one.
 

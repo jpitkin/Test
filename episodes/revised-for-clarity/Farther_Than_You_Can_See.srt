@@ -1,284 +1,264 @@
 1
-00:00:00,540 --> 00:00:02,860
+00:00:00,540 --> 00:00:02,940
 Farther Than You Can See
 
 2
-00:00:02,860 --> 00:00:07,980
-What the ripple effect is, and why small acts travel
+00:00:02,940 --> 00:00:07,500
+How a small act can affect people you may never meet
 
 3
-00:00:07,980 --> 00:00:13,260
+00:00:07,500 --> 00:00:12,780
 “You cannot get through a single day without having an impact on the world around you.
 
 4
-00:00:13,260 --> 00:00:15,180
+00:00:12,780 --> 00:00:14,620
 What you do makes a difference,
 
 5
-00:00:15,180 --> 00:00:19,260
+00:00:14,620 --> 00:00:18,540
 and you have to decide what kind of difference you want to make.”
 
 6
-00:00:19,260 --> 00:00:20,780
+00:00:18,540 --> 00:00:20,360
 Jane Goodall
 
 7
-00:00:20,780 --> 00:00:26,860
+00:00:20,360 --> 00:00:26,360
 Goodall’s line is a challenge: a plain fact, followed by a call to act on that fact.
 
 8
-00:00:26,860 --> 00:00:32,940
-The fact rests on an idea that people often shrink to a slogan, “everything is connected.”
+00:00:26,360 --> 00:00:32,600
+The fact rests on an idea that people often reduce to a slogan, “everything is connected.”
 
 9
-00:00:32,940 --> 00:00:36,960
+00:00:32,600 --> 00:00:36,500
 Put plainly, that idea is the ripple effect.
 
 10
-00:00:36,960 --> 00:00:40,640
+00:00:36,500 --> 00:00:40,260
 The ripple effect is the way an action passes from the person it
 
 11
-00:00:40,640 --> 00:00:45,040
+00:00:40,260 --> 00:00:44,660
 touches to the people that person deals with next, and on from them,
 
 12
-00:00:45,040 --> 00:00:49,200
+00:00:44,660 --> 00:00:48,820
 until the action reaches people you may not see or meet.
 
 13
-00:00:49,200 --> 00:00:52,960
-The usual mix-up is to count only your direct effects:
+00:00:48,820 --> 00:00:52,500
+The common mistake is to count only your direct effects:
 
 14
-00:00:52,960 --> 00:00:57,500
+00:00:52,500 --> 00:00:57,060
 the person you helped or hurt, the job you finished or skipped.
 
 15
-00:00:57,500 --> 00:00:59,260
+00:00:57,060 --> 00:00:58,820
 Those are the first ring.
 
 16
-00:00:59,260 --> 00:01:02,300
-The ripple effect is the rings after the first,
+00:00:58,820 --> 00:01:02,420
+The ripple effect includes every ring beyond the first.
 
 17
-00:01:02,300 --> 00:01:07,260
-which you rarely see and which can reach more people than the first ring did.
+00:01:02,420 --> 00:01:04,420
+You rarely see those rings,
 
 18
-00:01:07,260 --> 00:01:11,420
-Think of a customer who snaps at a cashier over a slow line.
+00:01:04,420 --> 00:01:08,420
+yet together they can reach more people than the first one did.
 
 19
-00:01:11,420 --> 00:01:14,940
-The cashier is short with the next three customers.
+00:01:08,420 --> 00:01:12,800
+Think of a customer who snaps at a cashier over a slow line.
 
 20
-00:01:14,940 --> 00:01:17,900
-One of them goes home and snaps at a child.
+00:01:12,800 --> 00:01:15,840
+The cashier is short with the next three customers.
 
 21
-00:01:17,900 --> 00:01:20,460
-The first customer saw none of that.
+00:01:15,840 --> 00:01:19,040
+One of them goes home and snaps at a child.
 
 22
-00:01:20,460 --> 00:01:22,460
-The same chain runs the other way
+00:01:19,040 --> 00:01:21,600
+The first customer saw none of that.
 
 23
-00:01:22,460 --> 00:01:26,860
-when the customer is patient and thanks the cashier by name.
+00:01:21,600 --> 00:01:23,600
+The same chain runs the other way
 
 24
-00:01:26,860 --> 00:01:29,980
-What you do to one person passes on to others,
+00:01:23,600 --> 00:01:28,160
+when the customer is patient and thanks the cashier by name.
 
 25
-00:01:29,980 --> 00:01:34,920
-so even a small act reaches farther than you can see.
+00:01:28,160 --> 00:01:30,940
+Whatever you do today will affect someone,
 
 26
-00:01:34,920 --> 00:01:36,360
-Step by Step
+00:01:30,940 --> 00:01:34,300
+and the effect can spread to people you will never meet.
 
 27
-00:01:36,360 --> 00:01:37,240
-1.
+00:01:34,300 --> 00:01:38,220
+Decide what kind of difference you want to make.
 
 28
-00:01:37,240 --> 00:01:40,040
-Look one step past the person in front of you.
+00:01:38,220 --> 00:01:39,700
+Step by Step
 
 29
-00:01:40,040 --> 00:01:44,760
-Ask who this person will deal with next, and how your act will change that.
+00:01:39,700 --> 00:01:40,620
+1.
 
 30
-00:01:44,760 --> 00:01:48,280
-The cashier has a line of customers behind you.
+00:01:40,620 --> 00:01:43,420
+Look one step past the person in front of you.
 
 31
-00:01:48,280 --> 00:01:49,080
-2.
+00:01:43,420 --> 00:01:48,440
+Ask who this person will deal with next, and how your act will change that.
 
 32
-00:01:49,080 --> 00:01:51,480
-Count the small, repeated acts.
+00:01:48,440 --> 00:01:51,720
+The cashier has a line of customers behind you.
 
 33
-00:01:51,480 --> 00:01:54,980
-A habit sends out the same ripple day after day,
+00:01:51,720 --> 00:01:52,520
+2.
 
 34
-00:01:54,980 --> 00:02:00,540
-so your usual tone at home or at work can reach more people than one large act.
+00:01:52,520 --> 00:01:54,920
+Count the small, repeated acts.
 
 35
-00:02:00,540 --> 00:02:01,380
-3.
+00:01:54,920 --> 00:01:58,200
+A habit sends out the same ripple day after day,
 
 36
-00:02:01,380 --> 00:02:03,540
-Choose the ripple on purpose.
+00:01:58,200 --> 00:02:03,920
+so your usual tone at home or at work can reach more people than one large act.
 
 37
-00:02:03,540 --> 00:02:05,620
-You will have an effect either way,
+00:02:03,920 --> 00:02:04,760
+3.
 
 38
-00:02:05,620 --> 00:02:11,680
-so decide what you want that effect to be before the moment comes, as Goodall urges.
+00:02:04,760 --> 00:02:07,120
+Choose the ripple on purpose.
 
 39
-00:02:11,680 --> 00:02:14,520
-An Example
+00:02:07,120 --> 00:02:09,040
+You will have an effect either way,
 
 40
-00:02:14,520 --> 00:02:18,360
-George Eliot ends her novel Middlemarch with Dorothea Brooke,
+00:02:09,040 --> 00:02:16,000
+so decide what you want that effect to be before the moment comes, as Goodall urges.
 
 41
-00:02:18,360 --> 00:02:21,160
-a woman whose good deeds brought her no fame.
+00:02:16,000 --> 00:02:17,760
+An Example
 
 42
-00:02:21,160 --> 00:02:26,200
-Eliot writes that “the effect of her being on those around her was incalculably
+00:02:17,760 --> 00:02:24,500
+In Boston in 1837, Samuel Gridley Howe began teaching Laura Bridgman,
 
 43
-00:02:26,200 --> 00:02:32,540
-diffusive: for the growing good of the world is partly dependent on unhistoric acts.”
+00:02:24,500 --> 00:02:27,540
+a seven-year-old girl who was deaf and blind.
 
 44
-00:02:32,540 --> 00:02:34,940
-Take Dorothea through the three steps.
+00:02:27,540 --> 00:02:34,980
+Charles Dickens met her in 1842 and described her in a book about his travels in America.
 
 45
-00:02:34,940 --> 00:02:37,660
-First, look past the person in front of her.
+00:02:34,980 --> 00:02:37,620
+More than forty years later, in Alabama,
 
 46
-00:02:37,660 --> 00:02:40,580
-When the town turned against the young doctor Lydgate,
+00:02:37,620 --> 00:02:43,060
+Kate Keller read his account and sought help for her own deaf and blind daughter, Helen.
 
 47
-00:02:40,580 --> 00:02:44,060
-Dorothea stood by him and lent him money to repay a loan
+00:02:43,060 --> 00:02:45,300
+The teacher who came, Anne Sullivan,
 
 48
-00:02:44,060 --> 00:02:46,540
-that had tied his name to a scandal.
+00:02:45,300 --> 00:02:50,340
+had lived in the same house with Laura at school and had studied Howe’s reports.
 
 49
-00:02:46,540 --> 00:02:49,660
-Her later visit to his wife, Rosamond,
+00:02:50,340 --> 00:02:55,420
+Helen Keller became a celebrated author and an advocate for people with disabilities.
 
 50
-00:02:49,660 --> 00:02:54,380
-moved Rosamond to an honest act that changed Dorothea’s own life.
+00:02:55,420 --> 00:02:57,540
+Howe never met Helen.
 
 51
-00:02:54,380 --> 00:02:56,860
-Second, count the small acts.
+00:02:57,540 --> 00:03:00,260
+He had died four years before she was born.
 
 52
-00:02:56,860 --> 00:02:59,500
-None of what Dorothea did was historic,
+00:03:00,260 --> 00:03:02,620
+He had set out to teach one child,
 
 53
-00:02:59,500 --> 00:03:04,300
-and Eliot’s point is that the good came from many such acts over a lifetime.
+00:03:02,620 --> 00:03:07,100
+and his work helped another child he could not have foreseen.
 
 54
-00:03:04,300 --> 00:03:06,370
-Third, choose the ripple.
-
-55
-00:03:06,370 --> 00:03:11,960
-Dorothea chose generosity again and again, and Eliot credits people like her,
-
-56
-00:03:11,960 --> 00:03:14,520
-“who lived faithfully a hidden life,”
-
-57
-00:03:14,520 --> 00:03:20,280
-for the fact that “things are not so ill with you and me as they might have been.”
-
-58
-00:03:20,280 --> 00:03:22,840
+00:03:07,100 --> 00:03:09,740
 What the ripple effect isn’t
 
-59
-00:03:22,840 --> 00:03:25,520
+55
+00:03:09,740 --> 00:03:12,140
 A belief that all things are one.
 
-60
-00:03:25,520 --> 00:03:29,840
+56
+00:03:12,140 --> 00:03:16,620
 Some writers mean “everything is connected” as a spiritual claim.
 
-61
-00:03:29,840 --> 00:03:32,560
+57
+00:03:16,620 --> 00:03:19,660
 The ripple effect doesn’t need that belief.
 
-62
-00:03:32,560 --> 00:03:36,240
+58
+00:03:19,660 --> 00:03:23,020
 It travels through people and what they do next.
 
-63
-00:03:36,240 --> 00:03:38,080
+59
+00:03:23,020 --> 00:03:24,940
 The butterfly effect.
 
-64
-00:03:38,080 --> 00:03:40,960
+60
+00:03:24,940 --> 00:03:27,820
 That phrase comes from weather science and suggests
 
-65
-00:03:40,960 --> 00:03:44,860
+61
+00:03:27,820 --> 00:03:31,420
 that a tiny act can set off a storm far away.
 
-66
-00:03:44,860 --> 00:03:47,420
+62
+00:03:31,420 --> 00:03:34,220
 Most ripples are small and fade.
 
-67
-00:03:47,420 --> 00:03:52,620
+63
+00:03:34,220 --> 00:03:39,640
 They matter because they add up, not because each one changes history.
 
-68
-00:03:52,620 --> 00:03:55,260
+64
+00:03:39,640 --> 00:03:42,040
 Blame for every choice downstream.
 
-69
-00:03:55,260 --> 00:03:58,780
+65
+00:03:42,040 --> 00:03:45,640
 The cashier still chose how to treat the next customer.
 
-70
-00:03:58,780 --> 00:04:00,780
-You answer for what you send out,
-
-71
-00:04:00,780 --> 00:04:05,422
-not for each choice other people make after your act reaches them.
+66
+00:03:45,640 --> 00:03:51,882
+You are responsible for your own act, not for every choice other people make afterward.
 
