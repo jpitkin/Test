@@ -1,5 +1,5 @@
 1
-00:00:00,540 --> 00:00:02,780
+00:00:00,460 --> 00:00:02,780
 The Right Questions
 
 2
@@ -23,90 +23,94 @@ The line is an aphorism on wisdom and inquiry.
 We often think of a wise person as someone who has the answers.
 
 7
-00:00:21,580 --> 00:00:25,180
-Lévi-Strauss looks at the questions instead.
+00:00:21,580 --> 00:00:25,900
+Lévi-Strauss emphasizes the questions instead.
 
 8
-00:00:25,180 --> 00:00:29,500
-The question you ask decides where you look and what you notice.
+00:00:25,900 --> 00:00:30,300
+The question you ask determines where you look and what you notice.
 
 9
-00:00:29,500 --> 00:00:34,420
-You usually can’t recognize the right question without some experience,
+00:00:30,300 --> 00:00:35,160
+Recognizing the right question usually requires experience,
 
 10
-00:00:34,420 --> 00:00:39,220
-and much of that experience comes from asking questions that led nowhere.
+00:00:35,160 --> 00:00:39,720
+and much of that experience comes from asking questions that proved fruitless.
 
 11
-00:00:39,220 --> 00:00:41,620
+00:00:39,720 --> 00:00:42,680
 Anyone can repeat a right answer.
 
 12
-00:00:41,620 --> 00:00:44,900
+00:00:42,680 --> 00:00:45,960
 It takes wisdom to ask the right question.
 
 13
-00:00:44,900 --> 00:00:50,740
+00:00:45,960 --> 00:00:51,800
 What question have you been asking for a long time that may be the wrong one?
 
 14
-00:00:50,740 --> 00:00:53,060
+00:00:51,800 --> 00:00:54,120
 The Question Posed
 
 15
-00:00:53,060 --> 00:00:55,940
+00:00:54,120 --> 00:00:57,000
 With the right question, your work has a direction.
 
 16
-00:00:55,940 --> 00:00:59,460
+00:00:57,000 --> 00:01:00,520
 With the wrong one, you can work hard and learn little.
 
 17
-00:00:59,460 --> 00:01:07,220
-In 1849 John Snow argued that water carried cholera, and few doctors believed him.
+00:01:00,520 --> 00:01:07,640
+In 1849 John Snow argued that cholera was transmitted by contaminated water,
 
 18
-00:01:07,220 --> 00:01:09,860
-Most of them blamed foul air.
+00:01:07,640 --> 00:01:10,040
+but he persuaded few doctors.
 
 19
-00:01:09,860 --> 00:01:16,500
-When cholera struck London again in 1854, he asked where the dead had drawn their water,
+00:01:10,040 --> 00:01:12,620
+Most of them blamed foul air.
 
 20
-00:01:16,500 --> 00:01:20,500
-and he traced many of the deaths to one pump on Broad Street.
+00:01:12,620 --> 00:01:19,180
+When cholera struck London again in 1854, he asked where the dead had drawn their water,
 
 21
-00:01:20,500 --> 00:01:24,180
-Officials took the handle off the pump.
+00:01:19,180 --> 00:01:23,260
+and he traced many of the deaths to one pump on Broad Street.
 
 22
-00:01:24,180 --> 00:01:26,260
-The Question Earned
+00:01:23,260 --> 00:01:26,780
+Officials removed the pump handle.
 
 23
-00:01:26,260 --> 00:01:31,680
-People often learn to ask the right question by asking the wrong one first.
+00:01:26,780 --> 00:01:28,860
+The Question Earned
 
 24
-00:01:31,680 --> 00:01:37,120
-Say you are a new teacher, and you ask an older one how to keep the class quiet.
+00:01:28,860 --> 00:01:34,380
+People often discover the right question only after asking the wrong one.
 
 25
-00:01:37,120 --> 00:01:38,960
-She once asked the same thing,
+00:01:34,380 --> 00:01:39,820
+Say you are a new teacher, and you ask an older one how to keep the class quiet.
 
 26
-00:01:38,960 --> 00:01:43,200
-and she spent two years moving desks and handing out penalties.
+00:01:39,820 --> 00:01:41,900
+She once asked the same question,
 
 27
-00:01:43,200 --> 00:01:47,840
-Now she asks, “Which part of the lesson do they stop understanding?”
+00:01:41,900 --> 00:01:46,620
+and she spent two years rearranging desks and handing out penalties.
 
 28
-00:01:47,840 --> 00:01:52,746
+00:01:46,620 --> 00:01:51,220
+Now she asks, “Which part of the lesson do they stop understanding?”
+
+29
+00:01:51,220 --> 00:01:56,223
 You try her question the next day, and you find the page where you lost them.
 

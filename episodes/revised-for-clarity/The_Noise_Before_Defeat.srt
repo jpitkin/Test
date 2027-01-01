@@ -3,150 +3,150 @@
 The Noise Before Defeat
 
 2
-00:00:03,100 --> 00:00:07,500
-A plan needs steps, and steps need a plan
+00:00:03,100 --> 00:00:08,380
+A plan requires action, and action requires a plan
 
 3
-00:00:07,500 --> 00:00:11,500
+00:00:08,380 --> 00:00:12,380
 “Strategy without tactics is the slowest route to victory.
 
 4
-00:00:11,500 --> 00:00:15,607
+00:00:12,380 --> 00:00:16,653
 Tactics without strategy is the noise before defeat.”
 
 5
-00:00:15,607 --> 00:00:17,580
+00:00:16,653 --> 00:00:18,800
 Sun Tzu
 
 6
-00:00:17,580 --> 00:00:22,100
+00:00:18,800 --> 00:00:23,040
 The quote is a maxim, a rule for how to plan and act.
 
 7
-00:00:22,100 --> 00:00:26,900
-A long-term plan with no daily steps moves slowly, if at all.
+00:00:23,040 --> 00:00:28,480
+A long-term plan without daily steps advances slowly, if at all.
 
 8
-00:00:26,900 --> 00:00:29,940
-Busy daily work with no plan behind it can feel like
+00:00:28,480 --> 00:00:33,200
+Constant activity without a plan can feel like progress while it exhausts people
 
 9
-00:00:29,940 --> 00:00:33,300
-progress while it wears people out and leads nowhere.
+00:00:33,200 --> 00:00:35,040
+and accomplishes little.
 
 10
-00:00:33,300 --> 00:00:35,540
+00:00:35,040 --> 00:00:37,500
 Groups face the same risk.
 
 11
-00:00:35,540 --> 00:00:41,300
-A team that works hard on tasks no one has tied to a shared goal can use up its time
+00:00:37,500 --> 00:00:42,860
+A team that works hard on tasks unrelated to a shared goal can deplete its time
 
 12
-00:00:41,300 --> 00:00:43,940
-and money before it gains anything.
+00:00:42,860 --> 00:00:45,660
+and money before it achieves anything.
 
 13
-00:00:43,940 --> 00:00:47,700
-But a plan made far from the work is often wrong.
+00:00:45,660 --> 00:00:49,500
+But a plan made far from the work is often flawed.
 
 14
-00:00:47,700 --> 00:00:51,700
+00:00:49,500 --> 00:00:53,740
 The people doing the daily work see problems the planners can’t,
 
 15
-00:00:51,700 --> 00:00:56,600
-and good planners change the plan when they hear about those problems.
+00:00:53,740 --> 00:00:58,300
+and good planners revise the plan when they learn of those problems.
 
 16
-00:00:56,600 --> 00:01:00,680
-A plan with no daily work behind it is slow to succeed.
+00:00:58,300 --> 00:01:01,740
+A plan without daily work is slow to succeed.
 
 17
-00:01:00,680 --> 00:01:05,400
-Daily work with no plan can keep you busy until you fail.
+00:01:01,740 --> 00:01:06,380
+Daily work without a plan can keep you busy until you fail.
 
 18
-00:01:05,400 --> 00:01:11,320
+00:01:06,380 --> 00:01:11,580
 What work is keeping you busy without moving you toward a larger goal?
 
 19
-00:01:11,320 --> 00:01:12,920
+00:01:11,580 --> 00:01:14,040
 What’s There
 
 20
-00:01:12,920 --> 00:01:16,140
-A clear goal tells people which tasks matter,
+00:01:14,040 --> 00:01:17,400
+With a clear goal, people can tell which tasks matter,
 
 21
-00:01:16,140 --> 00:01:19,500
-and good tactics turn that goal into daily progress.
+00:01:17,400 --> 00:01:21,320
+and with good tactics, they make daily progress toward it.
 
 22
-00:01:19,500 --> 00:01:23,100
-When either is missing, effort goes to waste.
+00:01:21,320 --> 00:01:25,000
+If either is missing, much of the effort is wasted.
 
 23
-00:01:23,100 --> 00:01:26,620
+00:01:25,000 --> 00:01:28,520
 The Allies planned the invasion of Normandy for more than a year,
 
 24
-00:01:26,620 --> 00:01:29,580
-and the plan depended on careful daily work.
+00:01:28,520 --> 00:01:32,060
+and the plan depended on meticulous daily work.
 
 25
-00:01:29,580 --> 00:01:34,960
-They kept German forces waiting at Calais with a false story about where they would land.
+00:01:32,060 --> 00:01:37,180
+By deceiving the Germans about the landing site, they kept enemy forces waiting at Calais.
 
 26
-00:01:34,960 --> 00:01:36,640
-They built the parts of two harbors,
+00:01:37,180 --> 00:01:39,260
+They built components for two harbors,
 
 27
-00:01:36,640 --> 00:01:40,160
-which were put together after the landings to bring in supplies.
+00:01:39,260 --> 00:01:42,620
+which were assembled after the landings to bring in supplies.
 
 28
-00:01:40,160 --> 00:01:47,440
+00:01:42,620 --> 00:01:49,940
 On June 6, 1944, about 156,000 troops landed by sea and air.
 
 29
-00:01:47,440 --> 00:01:50,740
+00:01:49,940 --> 00:01:53,700
 By the end of August, Paris was free.
 
 30
-00:01:50,740 --> 00:01:53,340
+00:01:53,700 --> 00:01:55,380
 What’s More
 
 31
-00:01:53,340 --> 00:01:56,780
+00:01:55,380 --> 00:01:59,060
 Planners also need to listen to the people doing the work.
 
 32
-00:01:56,780 --> 00:02:01,420
-If you treat the plan as fixed, you may miss what they have learned.
+00:01:59,060 --> 00:02:04,020
+If you regard the plan as fixed, you may overlook what they have learned.
 
 33
-00:02:01,420 --> 00:02:03,500
+00:02:04,020 --> 00:02:06,480
 Say you manage a small clinic,
 
 34
-00:02:03,500 --> 00:02:08,360
+00:02:06,480 --> 00:02:10,800
 and this year’s plan is to shorten the wait by adding evening hours.
 
 35
-00:02:08,360 --> 00:02:10,200
-The staff at the front desk tell you
+00:02:10,800 --> 00:02:12,640
+The front desk staff tell you
 
 36
-00:02:10,200 --> 00:02:14,680
-that the real delay is the forms patients fill out when they arrive.
+00:02:12,640 --> 00:02:18,000
+that the real cause of the delay is the paperwork patients complete when they arrive.
 
 37
-00:02:14,680 --> 00:02:17,320
+00:02:18,000 --> 00:02:20,640
 You add the evening hours anyway.
 
 38
-00:02:17,320 --> 00:02:22,271
-A year later you are paying more people, and the patients are still waiting.
+00:02:20,640 --> 00:02:25,663
+A year later your payroll is larger, and the patients are still waiting.
 

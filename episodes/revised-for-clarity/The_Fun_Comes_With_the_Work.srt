@@ -1,140 +1,140 @@
 1
-00:00:00,460 --> 00:00:03,100
+00:00:00,380 --> 00:00:03,020
 The Fun Comes With the Work
 
 2
-00:00:03,100 --> 00:00:08,300
-Enjoyment keeps you going, and often it arrives with skill
+00:00:03,020 --> 00:00:08,620
+Enjoyment helps you persevere, and it often develops with skill
 
 3
-00:00:08,300 --> 00:00:13,180
+00:00:08,620 --> 00:00:13,500
 “People rarely succeed at anything unless they have fun doing it.”
 
 4
-00:00:13,180 --> 00:00:15,100
+00:00:13,500 --> 00:00:15,420
 Dale Carnegie
 
 5
-00:00:15,100 --> 00:00:20,160
+00:00:15,420 --> 00:00:20,360
 The quote is a truism, a statement most people accept as true.
 
 6
-00:00:20,160 --> 00:00:24,560
-The road to anything worthwhile mixes work we enjoy with work we don’t.
+00:00:20,360 --> 00:00:24,760
+Any worthwhile pursuit combines work we enjoy with work we don’t.
 
 7
-00:00:24,560 --> 00:00:28,320
-We often think of fun as easy entertainment or leisure,
+00:00:24,760 --> 00:00:28,600
+We often equate fun with easy entertainment or leisure,
 
 8
-00:00:28,320 --> 00:00:32,080
+00:00:28,600 --> 00:00:32,360
 but it can also be the satisfaction of taking on a challenge,
 
 9
-00:00:32,080 --> 00:00:34,880
+00:00:32,360 --> 00:00:35,320
 especially when you treat it as an adventure.
 
 10
-00:00:34,880 --> 00:00:37,240
-When you enjoy what you are doing,
+00:00:35,320 --> 00:00:41,140
+When you enjoy what you are doing, it is easier to persevere through the hard parts.
 
 11
-00:00:37,240 --> 00:00:41,480
-the energy to keep going through the hard parts comes more easily.
-
-12
-00:00:41,480 --> 00:00:44,280
-Enjoyment fuels perseverance.
-
-13
-00:00:44,280 --> 00:00:47,000
+00:00:41,140 --> 00:00:43,780
 But fun doesn’t always come first.
 
-14
-00:00:47,000 --> 00:00:53,020
-Many things are dull until you get good at them, and the enjoyment arrives with the skill.
+12
+00:00:43,780 --> 00:00:47,220
+Many pursuits are tedious until you become proficient,
 
-15
-00:00:53,020 --> 00:00:55,660
+13
+00:00:47,220 --> 00:00:50,260
+and the enjoyment arrives with the skill.
+
+14
+00:00:50,260 --> 00:00:53,220
 A person who waits to have fun before committing
 
-16
-00:00:55,660 --> 00:00:59,420
+15
+00:00:53,220 --> 00:00:57,160
 may quit just before the work becomes enjoyable.
 
+16
+00:00:57,160 --> 00:01:00,680
+Hard work alone rarely leads to success.
+
 17
-00:00:59,420 --> 00:01:03,420
-Hard work alone rarely carries people to success.
+00:01:00,680 --> 00:01:03,720
+People also need to enjoy what they are doing,
 
 18
-00:01:03,420 --> 00:01:10,040
-They also need to enjoy what they are doing, even if the enjoyment takes a while to come.
+00:01:03,720 --> 00:01:07,160
+even if the enjoyment takes time to develop.
 
 19
-00:01:10,040 --> 00:01:14,840
-Is there something you gave up on because it wasn’t fun yet?
+00:01:07,160 --> 00:01:12,200
+Is there something you abandoned because it wasn’t fun yet?
 
 20
-00:01:14,840 --> 00:01:16,440
+00:01:12,200 --> 00:01:14,000
 What’s There
 
 21
-00:01:16,440 --> 00:01:20,360
-Enjoyment keeps people coming back when the work gets hard.
+00:01:14,000 --> 00:01:19,120
+People who enjoy their work are more likely to persist when it becomes difficult.
 
 22
-00:01:20,360 --> 00:01:24,280
+00:01:19,120 --> 00:01:23,040
 Someone who loves the problem returns to it after a setback,
 
 23
-00:01:24,280 --> 00:01:28,800
-while someone who is only pushing through can run out of will.
+00:01:23,040 --> 00:01:27,440
+while someone who relies on willpower alone can exhaust it.
 
 24
-00:01:28,800 --> 00:01:32,880
+00:01:27,440 --> 00:01:31,980
 Carnegie heard this thought from the chairman of a large rubber company.
 
 25
-00:01:32,880 --> 00:01:35,200
+00:01:31,980 --> 00:01:34,140
 The chairman had known people who succeeded
 
 26
-00:01:35,200 --> 00:01:39,280
+00:01:34,140 --> 00:01:38,140
 because they had a “rip-roaring good time” running their business.
 
 27
-00:01:39,280 --> 00:01:41,920
+00:01:38,140 --> 00:01:40,780
 Later he saw the fun become work.
 
 28
-00:01:41,920 --> 00:01:48,060
+00:01:40,780 --> 00:01:46,780
 The business grew dull, they lost all joy in it, and they failed.
 
 29
-00:01:48,060 --> 00:01:49,580
+00:01:46,780 --> 00:01:48,380
 What’s More
 
 30
-00:01:49,580 --> 00:01:54,540
-The fun may not be there on the first day, and you may have to help it along.
+00:01:48,380 --> 00:01:53,000
+The fun may not come immediately, and you may have to cultivate it.
 
 31
-00:01:54,540 --> 00:01:57,340
+00:01:53,000 --> 00:01:55,800
 Say you start learning piano as an adult.
 
 32
-00:01:57,340 --> 00:02:01,740
+00:01:55,800 --> 00:02:00,200
 The first months are scales and wrong notes, and none of it is fun.
 
 33
-00:02:01,740 --> 00:02:05,100
-You decide piano isn’t for you and stop.
+00:02:00,200 --> 00:02:03,480
+You conclude that piano isn’t for you and quit.
 
 34
-00:02:05,100 --> 00:02:10,620
+00:02:03,480 --> 00:02:09,300
 A friend who started the same month ends every practice with one simple song she loves.
 
 35
-00:02:10,620 --> 00:02:14,911
+00:02:09,300 --> 00:02:13,503
 A year later she plays many songs, just for the fun of it.
 
