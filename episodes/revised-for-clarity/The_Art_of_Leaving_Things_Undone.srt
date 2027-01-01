@@ -1,172 +1,160 @@
 1
-00:00:00,460 --> 00:00:03,260
+00:00:00,460 --> 00:00:03,340
 The Art of Leaving Things Undone
 
 2
-00:00:03,260 --> 00:00:08,220
-Sorting the essential from the rest is the harder part
+00:00:03,340 --> 00:00:08,620
+Distinguishing the essential from the rest is the harder skill
 
 3
-00:00:08,220 --> 00:00:11,180
+00:00:08,620 --> 00:00:11,580
 “Besides the noble art of getting things done,
 
 4
-00:00:11,180 --> 00:00:14,860
+00:00:11,580 --> 00:00:15,260
 there is a nobler art of leaving things undone.”
 
 5
-00:00:14,860 --> 00:00:19,800
+00:00:15,260 --> 00:00:20,200
 “The wisdom of life consists in the elimination of non-essentials.”
 
 6
-00:00:19,800 --> 00:00:21,640
+00:00:20,200 --> 00:00:22,040
 Lin Yutang
 
 7
-00:00:21,640 --> 00:00:28,280
+00:00:22,040 --> 00:00:28,600
 The line is an aphorism, and its twist is that leaving things undone is the nobler art.
 
 8
-00:00:28,280 --> 00:00:34,200
+00:00:28,600 --> 00:00:34,680
 Lin Yutang calls getting things done a noble art, and leaving things undone a nobler one.
 
 9
-00:00:34,200 --> 00:00:38,500
-He says it is wise to remove what does not matter from your life.
+00:00:34,680 --> 00:00:38,520
+He considers it wise to eliminate what is not essential.
 
 10
-00:00:38,500 --> 00:00:41,220
-Most of us grade ourselves on getting things done
+00:00:38,520 --> 00:00:41,480
+Most of us judge ourselves by what we accomplish
 
 11
-00:00:41,220 --> 00:00:44,820
-and rarely notice the skill of leaving things undone.
+00:00:41,480 --> 00:00:45,400
+and rarely recognize the skill of leaving things undone.
 
 12
-00:00:44,820 --> 00:00:46,980
+00:00:45,400 --> 00:00:47,560
 We measure a day by what we finished,
 
 13
-00:00:46,980 --> 00:00:51,140
-when our lives are shaped as much by the things we choose not to do.
+00:00:47,560 --> 00:00:51,480
+but our lives are shaped as much by what we choose not to do.
 
 14
-00:00:51,140 --> 00:00:54,980
-Doing less, on purpose, can be the wiser act.
+00:00:51,480 --> 00:00:55,300
+Deliberately doing less can be the wiser course.
 
 15
-00:00:54,980 --> 00:00:59,860
+00:00:55,300 --> 00:01:00,100
 Getting things done is an art, and leaving things undone is a greater one.
 
 16
-00:00:59,860 --> 00:01:03,620
-Sort out what matters most, and let the rest go.
+00:01:00,100 --> 00:01:04,020
+Determine what is essential, and let the rest go.
 
 17
-00:01:03,620 --> 00:01:08,900
+00:01:04,020 --> 00:01:09,300
 What on your to-do list is worth doing, and what should you skip?
 
 18
-00:01:08,900 --> 00:01:11,220
+00:01:09,300 --> 00:01:11,820
 Leaving Things Undone
 
 19
-00:01:11,220 --> 00:01:15,300
-Refusing a task can take more skill than completing one.
+00:01:11,820 --> 00:01:16,220
+Declining a task can require more discernment than completing one.
 
 20
-00:01:15,300 --> 00:01:19,380
-The rarer discipline is to look at a full list and cross things off,
+00:01:16,220 --> 00:01:21,820
+You have to accept that some good work will go undone so that you can do the best work.
 
 21
-00:01:19,380 --> 00:01:24,260
-to accept that some good work will go undone so the best work can get done.
+00:01:21,820 --> 00:01:27,500
+If you never leave anything undone, you may be too busy to build anything lasting.
 
 22
-00:01:24,260 --> 00:01:30,420
-A person who never leaves anything undone risks staying too busy to build much that lasts.
-
-23
-00:01:30,420 --> 00:01:33,340
+00:01:27,500 --> 00:01:30,220
 Lin’s own example was the mail.
 
-24
-00:01:33,340 --> 00:01:35,580
+23
+00:01:30,220 --> 00:01:32,460
 He wrote that most letters don’t need an answer
 
-25
-00:01:35,580 --> 00:01:38,300
+24
+00:01:32,460 --> 00:01:35,180
 if you keep them in a drawer for three months.
 
-26
-00:01:38,300 --> 00:01:40,780
+25
+00:01:35,180 --> 00:01:37,660
 Read them then, and you may see what a waste
 
-27
-00:01:40,780 --> 00:01:43,340
+26
+00:01:37,660 --> 00:01:40,220
 of time it would have been to answer them all.
 
-28
-00:01:43,340 --> 00:01:46,220
+27
+00:01:40,220 --> 00:01:43,100
 You could try the same thing with your inbox.
 
-29
-00:01:46,220 --> 00:01:49,100
+28
+00:01:43,100 --> 00:01:45,980
 Set aside the messages that aren’t urgent.
 
-30
-00:01:49,100 --> 00:01:53,640
+29
+00:01:45,980 --> 00:01:50,520
 After a week, see how many still need a reply.
 
-31
-00:01:53,640 --> 00:01:55,640
+30
+00:01:50,520 --> 00:01:52,600
 Knowing Which Is Which
 
+31
+00:01:52,600 --> 00:01:56,680
+It is easy to say that you will eliminate the non-essentials.
+
 32
-00:01:55,640 --> 00:01:59,240
-It is easy to say that you will drop the non-essentials.
+00:01:56,680 --> 00:01:59,080
+Identifying them is harder.
 
 33
-00:01:59,240 --> 00:02:01,800
-First you have to know which things they are.
+00:01:59,080 --> 00:02:02,920
+What seems disposable on Monday can prove important later,
 
 34
-00:02:01,800 --> 00:02:06,120
-But you often cannot know which is which when the choice is in front of you.
+00:02:02,920 --> 00:02:07,520
+and you may discover its value only after you have let it go.
 
 35
-00:02:06,120 --> 00:02:09,880
-What looks disposable on Monday can turn out to have mattered,
-
-36
-00:02:09,880 --> 00:02:13,540
-and you only find out after you have already let it go.
-
-37
-00:02:13,540 --> 00:02:16,180
-The sorting is the hard part.
-
-38
-00:02:16,180 --> 00:02:19,860
+00:02:07,520 --> 00:02:11,040
 Say you clear your month to finish a big project at work.
 
-39
-00:02:19,860 --> 00:02:24,820
-You cancel the standing call with an old colleague, skip your kid’s recital,
+36
+00:02:11,040 --> 00:02:16,080
+You cancel the standing call with an old colleague, skip your child’s recital,
 
-40
-00:02:24,820 --> 00:02:29,220
-let three friendships go quiet, and call all of it non-essential.
+37
+00:02:16,080 --> 00:02:20,880
+let three friendships lapse, and dismiss all of it as non-essential.
 
-41
-00:02:29,220 --> 00:02:31,700
+38
+00:02:20,880 --> 00:02:23,120
 Months after the project is finished,
 
-42
-00:02:31,700 --> 00:02:35,460
+39
+00:02:23,120 --> 00:02:27,140
 you call one of those friends, and the two of you have little to say.
 
-43
-00:02:35,460 --> 00:02:38,311
-You had crossed off something essential.
+40
+00:02:27,140 --> 00:02:30,119
+You had eliminated something essential.
 

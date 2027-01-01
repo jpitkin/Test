@@ -19,134 +19,138 @@ Do you wait to feel sure of yourself before you begin something?
 you know who you are and you know what you want.”
 
 6
-00:00:17,420 --> 00:00:19,420
+00:00:17,420 --> 00:00:19,340
 Lao Tzu
 
 7
-00:00:19,420 --> 00:00:25,580
+00:00:19,340 --> 00:00:25,580
 The line is a declaration, a confident statement that the answer is already within you.
 
 8
-00:00:25,580 --> 00:00:29,020
-You may already have a sense of who you are and what you want,
+00:00:25,580 --> 00:00:29,580
+You may already have an intuition about who you are and what you want,
 
 9
-00:00:29,020 --> 00:00:31,500
-and that sense deserves your attention.
+00:00:29,580 --> 00:00:32,540
+and that intuition deserves your attention.
 
 10
-00:00:31,500 --> 00:00:34,940
-But it is easy to assume that the answer is finished,
+00:00:32,540 --> 00:00:36,340
+But it is easy to assume that the answer is complete,
 
 11
-00:00:34,940 --> 00:00:39,160
-and that it will come to you if you sit still and listen hard enough.
+00:00:36,340 --> 00:00:40,100
+and that it will emerge if you sit still and listen intently.
 
 12
-00:00:39,160 --> 00:00:42,120
-Then you can wait for years to feel sure.
+00:00:40,100 --> 00:00:42,980
+Then you can wait years for certainty.
 
 13
-00:00:42,120 --> 00:00:46,120
+00:00:42,980 --> 00:00:47,140
 Deep down, you may already know who you are and what you want.
 
 14
-00:00:46,120 --> 00:00:51,320
-Trust that knowledge enough to act on it, and you can come to know yourself better.
+00:00:47,140 --> 00:00:49,540
+Trust that knowledge enough to act on it,
 
 15
-00:00:51,320 --> 00:00:58,500
-What is something you sense about yourself that you haven’t yet tested against the world?
+00:00:49,540 --> 00:00:52,980
+and you can come to understand yourself more fully.
 
 16
-00:00:58,500 --> 00:01:02,340
-What you know about yourself is real, but there is more to learn.
+00:00:52,980 --> 00:00:59,180
+What intuition about yourself have you yet to test in the real world?
 
 17
-00:01:02,340 --> 00:01:06,420
-You learn who you are by watching what you do when something is at stake,
+00:00:59,180 --> 00:01:03,260
+Your self-knowledge is real, but it is incomplete.
 
 18
-00:01:06,420 --> 00:01:10,260
-and you often learn what you want by wanting the wrong things first
+00:01:03,260 --> 00:01:07,500
+You learn who you are by observing what you do when something is at stake,
 
 19
-00:01:10,260 --> 00:01:12,740
-and finding that they fall flat.
+00:01:07,500 --> 00:01:11,500
+and you often discover what you want by first pursuing the wrong things
 
 20
-00:01:12,740 --> 00:01:17,840
-If you only think about yourself, you can go over the same questions for years.
+00:01:11,500 --> 00:01:14,300
+and finding them unsatisfying.
 
 21
-00:01:17,840 --> 00:01:21,680
-You learn more when you try something and see how it goes.
+00:01:14,300 --> 00:01:18,940
+Through introspection alone, you can revisit the same questions for years.
 
 22
-00:01:21,680 --> 00:01:27,760
-At Cambridge, Charles Darwin was preparing to be a clergyman, as his father had proposed,
+00:01:18,940 --> 00:01:23,340
+You make more progress when you try something and observe the result.
 
 23
-00:01:27,760 --> 00:01:31,680
-but nothing there gave him as much pleasure as collecting beetles.
+00:01:23,340 --> 00:01:29,420
+At Cambridge, Charles Darwin was preparing to be a clergyman, as his father had proposed,
 
 24
-00:01:31,680 --> 00:01:34,700
-Then he spent five years on the Beagle.
+00:01:29,420 --> 00:01:33,600
+but nothing there gave him as much pleasure as collecting beetles.
 
 25
-00:01:34,700 --> 00:01:39,020
-At first he shot the birds and animals for his collection himself,
+00:01:33,600 --> 00:01:36,160
+Then he spent five years on the Beagle.
 
 26
-00:01:39,020 --> 00:01:40,940
-because he also loved shooting.
+00:01:36,160 --> 00:01:40,640
+At first he shot the birds and animals for his collection himself,
 
 27
-00:01:40,940 --> 00:01:43,660
-Little by little he gave the gun to his servant,
+00:01:40,640 --> 00:01:42,640
+because he also loved shooting.
 
 28
-00:01:43,660 --> 00:01:47,100
-so that he had more time for his study of the land.
+00:01:42,640 --> 00:01:45,680
+Gradually he entrusted the shooting to his servant,
 
 29
-00:01:47,100 --> 00:01:50,620
-Looking back, he wrote that he had discovered that observing
+00:01:45,680 --> 00:01:49,280
+so that he could devote more time to studying the land.
 
 30
-00:01:50,620 --> 00:01:54,520
-and reasoning gave him a much higher pleasure than sport.
+00:01:49,280 --> 00:01:52,800
+Looking back, he wrote that he had discovered that observing
 
 31
-00:01:54,520 --> 00:01:56,120
-He already loved the work.
+00:01:52,800 --> 00:01:56,640
+and reasoning gave him a much higher pleasure than sport.
 
 32
-00:01:56,120 --> 00:01:58,520
-Doing it showed him how much.
+00:01:56,640 --> 00:01:58,480
+He already loved the work.
 
 33
-00:01:58,520 --> 00:02:01,800
-Suppose you are certain you would thrive as a teacher.
+00:01:58,480 --> 00:02:01,040
+The voyage showed him how much.
 
 34
-00:02:01,800 --> 00:02:05,320
-You picture the room, the patience, the good you would do.
+00:02:01,040 --> 00:02:04,240
+Suppose you are certain you would thrive as a teacher.
 
 35
-00:02:05,320 --> 00:02:09,160
-Then you volunteer to tutor one struggling student for a month.
+00:02:04,240 --> 00:02:08,060
+You picture the room, the patience, the good you would do.
 
 36
-00:02:09,160 --> 00:02:11,720
-Some evenings the certainty holds.
+00:02:08,060 --> 00:02:11,660
+Then you volunteer to tutor one struggling student for a month.
 
 37
-00:02:11,720 --> 00:02:17,400
-On others you feel frustration you did not expect, or more joy than you imagined.
+00:02:11,660 --> 00:02:14,140
+On some evenings you remain certain.
 
 38
-00:02:17,400 --> 00:02:21,400
-Either way, that month tells you something the daydream doesn’t.
+00:02:14,140 --> 00:02:19,820
+On others you feel unexpected frustration, or more joy than you imagined.
+
+39
+00:02:19,820 --> 00:02:24,237
+Either way, that month teaches you something the daydream could not.
 

@@ -23,162 +23,154 @@ Dwight D.
 Eisenhower
 
 7
-00:00:16,300 --> 00:00:21,260
+00:00:16,300 --> 00:00:21,420
 The definition works as a maxim, a short rule for how to lead.
 
 8
-00:00:21,260 --> 00:00:25,420
-Eisenhower draws a line between two ways of getting a thing done.
+00:00:21,420 --> 00:00:25,740
+Eisenhower distinguishes between two ways of getting something done.
 
 9
-00:00:25,420 --> 00:00:29,660
-You can make someone act through your rank, your pressure, or your reach,
+00:00:25,740 --> 00:00:28,620
+You can compel people through rank or pressure,
 
 10
-00:00:29,660 --> 00:00:34,060
-or you can make them act because they now want the same thing you want.
+00:00:28,620 --> 00:00:31,580
+or you can persuade them to want what you want.
 
 11
-00:00:34,060 --> 00:00:37,320
+00:00:31,580 --> 00:00:34,860
 He reserves the word leadership for the second.
 
 12
-00:00:37,320 --> 00:00:43,320
-The follower’s own desire, not the leader’s authority, is what carries the work forward.
+00:00:34,860 --> 00:00:40,380
+The follower’s own desire, not the leader’s authority, sustains the work.
 
 13
-00:00:43,320 --> 00:00:46,760
-Eisenhower’s definition covers how to lead.
+00:00:40,380 --> 00:00:44,460
+Eisenhower’s definition describes how leadership works.
 
 14
-00:00:46,760 --> 00:00:49,960
-It doesn’t ask whether the work is worth doing.
+00:00:44,460 --> 00:00:47,820
+It doesn’t address whether the work is worth doing.
 
 15
-00:00:49,960 --> 00:00:54,880
-Good leaders help people want to do the work instead of forcing them to do it.
+00:00:47,820 --> 00:00:52,960
+Good leaders inspire people to want to do the work instead of compelling them.
 
 16
-00:00:54,880 --> 00:00:57,920
+00:00:52,960 --> 00:00:55,920
 They also make sure the work is worth doing.
 
 17
-00:00:57,920 --> 00:01:03,520
+00:00:55,920 --> 00:01:01,520
 What are you asking other people to do, and why is it worth doing?
 
 18
-00:01:03,520 --> 00:01:06,080
-The Follower’s Own Wanting
+00:01:01,520 --> 00:01:04,000
+The Follower’s Own Desire
 
 19
-00:01:06,080 --> 00:01:08,720
-Force can get you one round of effort.
+00:01:04,000 --> 00:01:07,440
+Coercion may produce a single burst of effort.
 
 20
-00:01:08,720 --> 00:01:12,900
-A person who wants the outcome keeps at it when no one is watching,
+00:01:07,440 --> 00:01:11,380
+People who want the outcome persist when no one is watching,
 
 21
-00:01:12,900 --> 00:01:16,260
-and fills the gaps no command anticipated.
+00:01:11,380 --> 00:01:15,140
+and they solve problems that no command anticipated.
 
 22
-00:01:16,260 --> 00:01:18,740
-Eisenhower spent a war learning that men
+00:01:15,140 --> 00:01:18,980
+Eisenhower, who had commanded armies in wartime,
 
 23
-00:01:18,740 --> 00:01:23,220
-who believe in a purpose move differently than men who merely comply,
+00:01:18,980 --> 00:01:23,220
+understood the difference between commitment and mere compliance.
 
 24
-00:01:23,220 --> 00:01:26,420
-and his definition fits that experience.
-
-25
-00:01:26,420 --> 00:01:31,620
+00:01:23,220 --> 00:01:28,420
 In March 1783, Continental Army officers met at Newburgh,
 
-26
-00:01:31,620 --> 00:01:34,900
+25
+00:01:28,420 --> 00:01:31,680
 New York, angry over unpaid wages.
 
-27
-00:01:34,900 --> 00:01:38,500
+26
+00:01:31,680 --> 00:01:35,280
 An anonymous letter had urged them to defy Congress.
 
-28
-00:01:38,500 --> 00:01:41,380
+27
+00:01:35,280 --> 00:01:38,160
 George Washington could have relied on his rank.
 
-29
-00:01:41,380 --> 00:01:45,140
+28
+00:01:38,160 --> 00:01:41,920
 He appealed to them instead, then paused to put on his spectacles,
 
-30
-00:01:45,140 --> 00:01:49,540
+29
+00:01:41,920 --> 00:01:46,320
 saying he had grown gray in their service and was now going blind.
 
-31
-00:01:49,540 --> 00:01:51,780
+30
+00:01:46,320 --> 00:01:48,560
 Many of the officers wept.
 
-32
-00:01:51,780 --> 00:01:55,860
+31
+00:01:48,560 --> 00:01:52,640
 They voted unanimously to stand with Congress.
 
-33
-00:01:55,860 --> 00:01:58,260
-What They Are Led Toward
+32
+00:01:52,640 --> 00:01:54,800
+A Goal Worth Wanting
 
-34
-00:01:58,260 --> 00:02:00,340
+33
+00:01:54,800 --> 00:01:56,880
 By this definition alone,
 
+34
+00:01:56,880 --> 00:02:01,360
+a person who makes others eager to burn a village is as much a leader as one
+
 35
-00:02:00,340 --> 00:02:05,300
-a person who gets others to want to burn a village is as much a leader as a person
+00:02:01,360 --> 00:02:04,080
+who makes them eager to build a bridge.
 
 36
-00:02:05,300 --> 00:02:08,120
-who gets them to want to build a bridge.
+00:02:04,080 --> 00:02:08,700
+The skill of persuasion serves a liar as well as an honest leader,
 
 37
-00:02:08,120 --> 00:02:12,200
-The skill of influencing someone to want what you want serves a liar as
+00:02:08,700 --> 00:02:12,700
+and the quote offers no way to distinguish between them.
 
 38
-00:02:12,200 --> 00:02:17,960
-well as an honest leader, and the quote offers no way to tell the two apart.
-
-39
-00:02:17,960 --> 00:02:20,040
+00:02:12,700 --> 00:02:14,780
 Picture a gifted manager.
 
+39
+00:02:14,780 --> 00:02:17,420
+She persuades you to want the extra hours,
+
 40
-00:02:20,040 --> 00:02:25,000
-She makes you want the extra hours, want the stretch target, want to give up the vacation.
+00:02:17,420 --> 00:02:21,740
+embrace the ambitious target and even sacrifice your vacation.
 
 41
-00:02:25,000 --> 00:02:27,580
-You leave every meeting fired up.
+00:02:21,740 --> 00:02:24,520
+You leave every meeting energized.
 
 42
-00:02:27,580 --> 00:02:31,660
-A year later, you are burned out, but the project served her promotion.
+00:02:24,520 --> 00:02:29,400
+A year later, you are burned out, and the project has served only her promotion.
 
 43
-00:02:31,660 --> 00:02:34,700
+00:02:29,400 --> 00:02:32,440
 Nothing she did fails Eisenhower’s test.
 
 44
-00:02:34,700 --> 00:02:36,300
-She got you to want it.
-
-45
-00:02:36,300 --> 00:02:37,740
-The wanting was real,
-
-46
-00:02:37,740 --> 00:02:42,091
-and it was aimed at something that was not worth a year of your life.
+00:02:32,440 --> 00:02:37,738
+Your desire was genuine, but the goal was not worth a year of your life.
 

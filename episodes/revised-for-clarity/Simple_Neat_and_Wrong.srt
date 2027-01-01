@@ -27,126 +27,122 @@ Mencken
 The line is an epigram, a witty saying with a sharp point.
 
 8
-00:00:20,860 --> 00:00:26,620
-When you are tired of a hard problem, your mind looks for the path of least resistance,
+00:00:20,860 --> 00:00:25,900
+When a hard problem exhausts you, you look for the path of least resistance,
 
 9
-00:00:26,620 --> 00:00:32,460
-and you can confuse a comfortable, easily understood answer with an accurate one.
+00:00:25,900 --> 00:00:31,660
+and you can mistake a comfortable, easily understood answer for an accurate one.
 
 10
-00:00:32,460 --> 00:00:34,220
-Groups do the same thing.
+00:00:31,660 --> 00:00:34,060
+Groups are vulnerable too.
 
 11
-00:00:34,220 --> 00:00:39,480
-When a group is under strain, it will often follow anyone who offers a clear,
+00:00:34,060 --> 00:00:40,060
+A group under strain will often follow anyone who offers a clear, reassuring story,
 
 12
-00:00:39,480 --> 00:00:44,200
-reassuring story, value looking decisive over being competent,
+00:00:40,060 --> 00:00:46,940
+value decisiveness over competence, and sacrifice long-term success for short-term relief.
 
 13
-00:00:44,200 --> 00:00:48,360
-and trade long-term success for short-term relief.
-
-14
-00:00:48,360 --> 00:00:50,920
+00:00:46,940 --> 00:00:49,420
 But some simple answers are right.
 
+14
+00:00:49,420 --> 00:00:54,360
+Rejecting every simple answer is itself a neat, wrong solution,
+
 15
-00:00:50,920 --> 00:00:54,360
-A rule against simple answers can be its own neat,
+00:00:54,360 --> 00:00:57,640
+and it can lead you to dismiss the one that works.
 
 16
-00:00:54,360 --> 00:00:59,140
-wrong solution, and it can lead you to dismiss the one that works.
+00:00:57,640 --> 00:01:03,240
+When a problem is complex, a simple answer can be appealing and still be wrong.
 
 17
-00:00:59,140 --> 00:01:04,340
-When a problem is hard, a simple answer can feel right and still be wrong.
-
-18
-00:01:04,340 --> 00:01:06,980
+00:01:03,240 --> 00:01:05,880
 Test the answer before you trust it.
 
+18
+00:01:05,880 --> 00:01:08,680
+Where in your life have you accepted a simple
+
 19
-00:01:06,980 --> 00:01:09,460
-Is there a hard problem in your life
+00:01:08,680 --> 00:01:13,460
+answer to a complex problem without testing it?
 
 20
-00:01:09,460 --> 00:01:14,500
-where a simple answer appealed to you before you tested it?
-
-21
-00:01:14,500 --> 00:01:16,160
+00:01:13,460 --> 00:01:15,060
 What’s There
 
+21
+00:01:15,060 --> 00:01:20,500
+Simple answers are most appealing when a problem is hard and people are weary of it.
+
 22
-00:01:16,160 --> 00:01:21,440
-Simple answers appeal most when a problem is hard and people are tired of it.
+00:01:20,500 --> 00:01:23,540
+A clear rule seems to settle the argument.
 
 23
-00:01:21,440 --> 00:01:24,400
-A clear rule seems to end the argument.
+00:01:23,540 --> 00:01:26,980
+But a hard problem usually has multiple causes,
 
 24
-00:01:24,400 --> 00:01:28,800
-But a hard problem is usually hard because many things feed it,
+00:01:26,980 --> 00:01:32,240
+and an answer that addresses only one of them leaves the others intact.
 
 25
-00:01:28,800 --> 00:01:33,800
-and an answer that touches only one of them leaves the rest in place.
-
-26
-00:01:33,800 --> 00:01:39,960
+00:01:32,240 --> 00:01:38,400
 In January 1920 the United States banned the sale of alcohol nationwide,
 
-27
-00:01:39,960 --> 00:01:43,960
+26
+00:01:38,400 --> 00:01:42,400
 hoping to end drunkenness and the harm it did to families.
 
-28
-00:01:43,960 --> 00:01:49,480
-Drinking moved into speakeasies, and organized crime grew rich supplying it.
+27
+00:01:42,400 --> 00:01:48,880
+Drinking moved into speakeasies, and organized crime grew rich by supplying the alcohol.
 
-29
-00:01:49,480 --> 00:01:55,320
+28
+00:01:48,880 --> 00:01:54,660
 In December 1933 the country repealed the ban.
 
-30
-00:01:55,320 --> 00:01:56,920
+29
+00:01:54,660 --> 00:01:56,260
 What’s More
 
-31
-00:01:56,920 --> 00:02:00,120
+30
+00:01:56,260 --> 00:01:59,460
 If you treat every simple answer as a trap,
 
-32
-00:02:00,120 --> 00:02:01,880
+31
+00:01:59,460 --> 00:02:01,220
 you can reject the one that works
 
-33
-00:02:01,880 --> 00:02:06,920
+32
+00:02:01,220 --> 00:02:06,340
 and keep searching for an answer as complicated as the problem feels.
 
-34
-00:02:06,920 --> 00:02:09,800
+33
+00:02:06,340 --> 00:02:08,820
 Say your sleep has been poor for months.
 
-35
-00:02:09,800 --> 00:02:14,520
+34
+00:02:08,820 --> 00:02:13,880
 You read about supplements, sleep trackers and therapy, and you try several.
 
-36
-00:02:14,520 --> 00:02:18,120
+35
+00:02:13,880 --> 00:02:17,560
 A friend suggests you stop drinking coffee after noon.
 
-37
-00:02:18,120 --> 00:02:22,680
-It sounds too simple for a problem this stubborn, so you don’t try it.
+36
+00:02:17,560 --> 00:02:22,920
+The suggestion sounds too simple for such a persistent problem, so you dismiss it.
 
-38
-00:02:22,680 --> 00:02:26,968
-Months later you do, and within two weeks you are sleeping better.
+37
+00:02:22,920 --> 00:02:27,437
+Months later you try it, and within two weeks you are sleeping better.
 
