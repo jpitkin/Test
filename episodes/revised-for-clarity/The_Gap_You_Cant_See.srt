@@ -39,206 +39,202 @@ The second is a proverb,
 a Bible verse in which “wise in his own conceit” means wise in his own opinion.
 
 11
-00:00:39,500 --> 00:00:43,900
+00:00:39,500 --> 00:00:44,060
 Both lines warn about people who act as if they know more than they do.
 
 12
-00:00:43,900 --> 00:00:47,980
-The difference is whether the person can see the gap in what he knows.
+00:00:44,060 --> 00:00:48,220
+The difference is whether the person is aware of the gap in his knowledge.
 
 13
-00:00:47,980 --> 00:00:51,820
-Someone who pretends to know can see the gap, and he hides it.
+00:00:48,220 --> 00:00:52,540
+Someone who pretends to know is aware of the gap and conceals it.
 
 14
-00:00:51,820 --> 00:00:58,020
-Someone who is wise in his own opinion doesn’t see a gap, so he isn’t hiding anything.
+00:00:52,540 --> 00:00:58,840
+Someone who is wise in his own opinion doesn’t see a gap, so he has nothing to conceal.
 
 15
-00:00:58,020 --> 00:00:59,780
+00:00:58,840 --> 00:01:00,600
 They need different kinds of help.
 
 16
-00:00:59,780 --> 00:01:04,580
+00:01:00,600 --> 00:01:05,400
 The person who is pretending can stop today by saying, “I don’t know.”
 
 17
-00:01:04,580 --> 00:01:09,780
+00:01:05,400 --> 00:01:10,600
 The man in the proverb can’t say that honestly, because he believes he does know.
 
 18
-00:01:09,780 --> 00:01:14,940
-First he has to find out that he is wrong, and he sees no reason to check.
+00:01:10,600 --> 00:01:15,820
+First he has to discover that he is wrong, and he sees no reason to check.
 
 19
-00:01:14,940 --> 00:01:18,540
+00:01:15,820 --> 00:01:19,500
 That may be why the proverb has more hope for a fool.
 
 20
-00:01:18,540 --> 00:01:21,100
-You can’t see every gap in what you know.
+00:01:19,500 --> 00:01:25,820
+Admit what you don’t know, and let other people show you the gaps you can’t see.
 
 21
-00:01:21,100 --> 00:01:24,460
-Listen to the people who can.
-
-22
-00:01:24,460 --> 00:01:29,740
+00:01:25,820 --> 00:01:31,180
 Suppose you are in a meeting and someone mentions a contract clause you don’t recognize.
 
-23
-00:01:29,740 --> 00:01:34,720
-The people around you nod, so you nod too, and you plan to look it up later.
+22
+00:01:31,180 --> 00:01:36,040
+No one else asks about it, so you don’t either, and you plan to look it up later.
 
-24
-00:01:34,720 --> 00:01:36,160
+23
+00:01:36,040 --> 00:01:37,640
 You know what you don’t understand,
 
-25
-00:01:36,160 --> 00:01:41,200
+24
+00:01:37,640 --> 00:01:42,600
 and you spend the rest of the meeting worried that someone will ask you about the clause.
 
-26
-00:01:41,200 --> 00:01:43,760
+25
+00:01:42,600 --> 00:01:45,080
 Tyson’s advice fits you well.
 
-27
-00:01:43,760 --> 00:01:48,720
+26
+00:01:45,080 --> 00:01:50,040
 You can ask what the clause means, and you may understand it a minute later.
 
-28
-00:01:48,720 --> 00:01:53,740
+27
+00:01:50,040 --> 00:01:55,060
 Now suppose you have been explaining that clause to new employees for ten years,
 
-29
-00:01:53,740 --> 00:01:55,020
+28
+00:01:55,060 --> 00:01:56,340
 and you have it wrong.
 
-30
-00:01:55,020 --> 00:01:56,780
+29
+00:01:56,340 --> 00:01:58,100
 You aren’t worried at all.
 
-31
-00:01:56,780 --> 00:02:01,260
+30
+00:01:58,100 --> 00:02:02,580
 If someone asked whether you were pretending, you could honestly say no.
 
-32
-00:02:01,260 --> 00:02:03,260
+31
+00:02:02,580 --> 00:02:04,580
 You might even tell the new employees
 
-33
-00:02:03,260 --> 00:02:06,380
+32
+00:02:04,580 --> 00:02:07,700
 that there is no shame in admitting what they don’t know,
 
-34
-00:02:06,380 --> 00:02:10,140
+33
+00:02:07,700 --> 00:02:11,460
 and then go on to explain the clause the wrong way.
 
-35
-00:02:10,140 --> 00:02:12,760
-The two problems can run together.
+34
+00:02:11,460 --> 00:02:14,060
+The two problems can overlap.
 
-36
-00:02:12,760 --> 00:02:16,280
+35
+00:02:14,060 --> 00:02:17,580
 A person who bluffs for long enough may start to believe the bluff,
 
-37
-00:02:16,280 --> 00:02:20,280
+36
+00:02:17,580 --> 00:02:21,500
 and some people who sound certain have doubts they don’t mention.
 
-38
-00:02:20,280 --> 00:02:24,600
+37
+00:02:21,500 --> 00:02:25,740
 But being honest about your doubts solves only the first problem.
 
-39
-00:02:24,600 --> 00:02:28,120
+38
+00:02:25,740 --> 00:02:29,260
 With the second, you have no doubts to admit.
 
-40
-00:02:28,120 --> 00:02:31,240
-The proverb’s comparison is a harsh one.
+39
+00:02:29,260 --> 00:02:32,120
+The proverb’s comparison is harsh.
 
-41
-00:02:31,240 --> 00:02:33,720
+40
+00:02:32,120 --> 00:02:34,680
 The verses just before it are about fools,
 
-42
-00:02:33,720 --> 00:02:39,560
+41
+00:02:34,680 --> 00:02:40,600
 and one of them compares a fool who repeats his folly to a dog that returns to its vomit.
 
-43
-00:02:39,560 --> 00:02:44,360
+42
+00:02:40,600 --> 00:02:45,480
 The next verse, the one quoted here, is about a man who is worse off.
 
-44
-00:02:44,360 --> 00:02:49,000
+43
+00:02:45,480 --> 00:02:49,960
 One way to understand the comparison is that a fool may still listen to someone
 
-45
-00:02:49,000 --> 00:02:54,680
+44
+00:02:49,960 --> 00:02:55,760
 who knows better, while a man who is sure of his own wisdom doesn’t think anyone does.
 
-46
-00:02:54,680 --> 00:02:58,760
+45
+00:02:55,760 --> 00:02:59,760
 The book of Acts tells about a man with a gap he couldn’t see.
 
-47
-00:02:58,760 --> 00:03:02,520
+46
+00:02:59,760 --> 00:03:03,520
 Apollos was an eloquent preacher who knew the scriptures well,
 
-48
-00:03:02,520 --> 00:03:06,120
+47
+00:03:03,520 --> 00:03:07,200
 and he spoke boldly in the synagogue at Ephesus.
 
-49
-00:03:06,120 --> 00:03:10,460
+48
+00:03:07,200 --> 00:03:11,500
 But the only baptism he knew about was the baptism of John.
 
-50
-00:03:10,460 --> 00:03:11,660
+49
+00:03:11,500 --> 00:03:12,700
 He wasn’t bluffing.
 
-51
-00:03:11,660 --> 00:03:16,460
+50
+00:03:12,700 --> 00:03:17,500
 He was teaching what he had learned, and he didn’t know that there was more to learn.
 
-52
-00:03:16,460 --> 00:03:21,020
+51
+00:03:17,500 --> 00:03:22,140
 Aquila and Priscilla, a husband and wife who made tents for a living,
 
-53
-00:03:21,020 --> 00:03:24,060
+52
+00:03:22,140 --> 00:03:25,100
 heard him speak and noticed what was missing.
 
-54
-00:03:24,060 --> 00:03:29,060
+53
+00:03:25,100 --> 00:03:30,120
 They took him with them and explained “the way of God more perfectly.”
 
-55
-00:03:29,060 --> 00:03:31,860
+54
+00:03:30,120 --> 00:03:32,920
 Acts doesn’t record what Apollos said to them.
 
-56
-00:03:31,860 --> 00:03:34,980
+55
+00:03:32,920 --> 00:03:36,040
 It does say that he went on to Achaia, in Greece,
 
-57
-00:03:34,980 --> 00:03:37,940
+56
+00:03:36,040 --> 00:03:39,000
 with a letter of recommendation from the believers,
 
-58
-00:03:37,940 --> 00:03:40,740
+57
+00:03:39,000 --> 00:03:41,800
 and that he was a great help to the people there.
 
-59
-00:03:40,740 --> 00:03:42,740
+58
+00:03:41,800 --> 00:03:43,720
 It seems that he listened.
 
-60
-00:03:42,740 --> 00:03:47,340
+59
+00:03:43,720 --> 00:03:48,380
 Apollos and the man in the proverb both had a gap they couldn’t see.
 
-61
-00:03:47,340 --> 00:03:51,269
+60
+00:03:48,380 --> 00:03:52,315
 Apollos let two tentmakers show him where it was.
 

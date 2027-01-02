@@ -19,11 +19,11 @@ as the night the day, thou canst not then be false to any man.”
 William Shakespeare
 
 6
-00:00:20,040 --> 00:00:23,680
+00:00:20,040 --> 00:00:23,720
 The quote is a maxim, a short rule for how to live.
 
 7
-00:00:23,680 --> 00:00:29,320
+00:00:23,720 --> 00:00:29,320
 Today the first half is usually quoted alone: “To thine own self be true.”
 
 8
@@ -35,210 +35,202 @@ People use it to say be yourself, follow your heart,
 and don’t let other people decide who you are.
 
 10
-00:00:35,640 --> 00:00:38,020
+00:00:35,640 --> 00:00:38,060
 That is often good advice.
 
 11
-00:00:38,020 --> 00:00:39,220
+00:00:38,060 --> 00:00:39,180
 Read that way, though,
 
 12
-00:00:39,220 --> 00:00:44,340
-the line can sound like permission to put your own feelings ahead of your promises.
+00:00:39,180 --> 00:00:44,140
+the line can become an excuse to put your own feelings ahead of your promises.
 
 13
-00:00:44,340 --> 00:00:46,420
+00:00:44,140 --> 00:00:46,300
 In Shakespeare’s play Hamlet,
 
 14
-00:00:46,420 --> 00:00:50,500
+00:00:46,300 --> 00:00:50,300
 a father named Polonius says these words to his son Laertes,
 
 15
-00:00:50,500 --> 00:00:52,900
+00:00:50,300 --> 00:00:52,780
 who is about to sail for France.
 
 16
-00:00:52,900 --> 00:00:56,840
+00:00:52,780 --> 00:00:56,700
 They come at the end of a list of practical advice:
 
 17
-00:00:56,840 --> 00:00:58,920
+00:00:56,700 --> 00:00:58,780
 Think before you speak.
 
 18
-00:00:58,920 --> 00:01:01,560
+00:00:58,780 --> 00:01:01,500
 Keep the friends you have tested.
 
 19
-00:01:01,560 --> 00:01:03,800
+00:01:01,500 --> 00:01:03,660
 Stay out of quarrels.
 
 20
-00:01:03,800 --> 00:01:06,360
+00:01:03,660 --> 00:01:06,220
 Don’t borrow or lend money.
 
 21
-00:01:06,360 --> 00:01:12,040
+00:01:06,220 --> 00:01:11,900
 Then Polonius gives the rule he puts above the rest, along with his reason for it.
 
 22
-00:01:12,040 --> 00:01:16,680
+00:01:11,900 --> 00:01:16,520
 A man who is true to himself will not be false to other people.
 
 23
-00:01:16,680 --> 00:01:18,920
-The setting restores that second half,
+00:01:16,520 --> 00:01:20,280
+The second half of the sentence gives you a way to test the first.
 
 24
-00:01:18,920 --> 00:01:22,280
-and the second half gives you a way to check the first.
-
-25
-00:01:22,280 --> 00:01:27,160
+00:01:20,280 --> 00:01:25,240
 If you are being false to other people, you aren’t being true to yourself.
 
+25
+00:01:25,240 --> 00:01:29,880
+You can’t be true to yourself while you deceive the people who trust you.
+
 26
-00:01:27,160 --> 00:01:28,760
-Be true to yourself,
-
-27
-00:01:28,760 --> 00:01:33,880
-and test it by asking whether you have been honest with the people who trust you.
-
-28
-00:01:33,880 --> 00:01:39,640
+00:01:29,880 --> 00:01:36,040
 Who is still counting on you for something you have already decided not to do?
 
-29
-00:01:39,640 --> 00:01:41,040
+27
+00:01:36,040 --> 00:01:37,320
 In Its Setting
 
-30
-00:01:41,040 --> 00:01:45,320
+28
+00:01:37,320 --> 00:01:41,560
 Laertes is leaving for Paris, where his father can’t watch him.
 
-31
-00:01:45,320 --> 00:01:50,200
+29
+00:01:41,560 --> 00:01:46,520
 The earlier rules cover friends, quarrels, clothes and money.
 
+30
+00:01:46,520 --> 00:01:49,240
+The last one covers whatever the others omit,
+
+31
+00:01:49,240 --> 00:01:54,420
+because it depends on Laertes’s own integrity and not on who is watching.
+
 32
-00:01:50,200 --> 00:01:53,080
-The last one covers whatever the others miss,
-
-33
-00:01:53,080 --> 00:01:56,520
-because it depends on Laertes and not on who is watching.
-
-34
-00:01:56,520 --> 00:01:59,000
+00:01:54,420 --> 00:01:56,740
 Polonius fails his own test.
 
-35
-00:01:59,000 --> 00:02:04,040
+33
+00:01:56,740 --> 00:02:01,780
 In the next act he sends a servant to Paris to hint at faults Laertes may not have,
 
-36
-00:02:04,040 --> 00:02:07,960
+34
+00:02:01,780 --> 00:02:05,700
 so that people will reveal how his son is really behaving.
 
-37
-00:02:07,960 --> 00:02:11,340
+35
+00:02:05,700 --> 00:02:08,900
 He calls the trick a “bait of falsehood.”
 
-38
-00:02:11,340 --> 00:02:14,460
+36
+00:02:08,900 --> 00:02:12,440
 The advice is better than the man who gives it.
 
-39
-00:02:14,460 --> 00:02:17,660
+37
+00:02:12,440 --> 00:02:15,400
 The golfer Bobby Jones passed the test.
 
-40
-00:02:17,660 --> 00:02:21,964
+38
+00:02:15,400 --> 00:02:19,704
 In the first round of the 1925 U.S.
 
-41
-00:02:21,964 --> 00:02:27,460
+39
+00:02:19,704 --> 00:02:25,000
 Open, he was about to hit from the rough when he felt his club move the ball slightly.
 
-42
-00:02:27,460 --> 00:02:31,700
+40
+00:02:25,000 --> 00:02:29,660
 No one else seems to have seen it, and the officials left the decision to him.
 
-43
-00:02:31,700 --> 00:02:35,140
+41
+00:02:29,660 --> 00:02:32,860
 Jones said the ball had moved and took the penalty.
 
-44
-00:02:35,140 --> 00:02:39,700
+42
+00:02:32,860 --> 00:02:37,420
 He finished tied for first, then lost the playoff by one stroke.
 
-45
-00:02:39,700 --> 00:02:42,740
+43
+00:02:37,420 --> 00:02:40,460
 When people praised him, he reportedly answered,
 
-46
-00:02:42,740 --> 00:02:47,440
+44
+00:02:40,460 --> 00:02:45,020
 “You might as well praise me for not robbing a bank.”
 
-47
-00:02:47,440 --> 00:02:49,120
+45
+00:02:45,020 --> 00:02:46,860
 In Our Use
 
-48
-00:02:49,120 --> 00:02:51,200
+46
+00:02:46,860 --> 00:02:49,220
 The common use has a point.
 
-49
-00:02:51,200 --> 00:02:54,160
+47
+00:02:49,220 --> 00:02:51,940
 If you pretend to be someone else to win approval,
 
-50
-00:02:54,160 --> 00:02:58,800
+48
+00:02:51,940 --> 00:02:56,500
 you are being false to yourself and to the people you are trying to please.
 
-51
-00:02:58,800 --> 00:03:04,720
-But if you quote only the first half, your own feelings become the only test.
+49
+00:02:56,500 --> 00:03:02,340
+But if you quote only the first half, your own feelings become the only standard.
 
-52
-00:03:04,720 --> 00:03:07,680
+50
+00:03:02,340 --> 00:03:05,540
 Say you agreed to run a small business with a friend,
 
-53
-00:03:07,680 --> 00:03:10,240
+51
+00:03:05,540 --> 00:03:08,280
 and a year later your heart isn’t in it.
 
-54
-00:03:10,240 --> 00:03:14,080
+52
+00:03:08,280 --> 00:03:11,880
 If being true to yourself only means following your feelings,
 
-55
-00:03:14,080 --> 00:03:17,360
+53
+00:03:11,880 --> 00:03:15,160
 you might start looking for another job while you tell your friend
 
-56
-00:03:17,360 --> 00:03:19,200
+54
+00:03:15,160 --> 00:03:17,080
 that everything is fine.
 
-57
-00:03:19,200 --> 00:03:23,300
+55
+00:03:17,080 --> 00:03:20,920
 You would be following your heart and deceiving your friend.
 
-58
-00:03:23,300 --> 00:03:27,700
+56
+00:03:20,920 --> 00:03:25,560
 If you take the whole sentence as your rule, you tell your friend first.
 
-59
-00:03:27,700 --> 00:03:29,220
+57
+00:03:25,560 --> 00:03:27,240
 You may still leave.
 
-60
-00:03:29,220 --> 00:03:31,540
+58
+00:03:27,240 --> 00:03:29,400
 But your friend hears the truth from you,
 
-61
-00:03:31,540 --> 00:03:35,657
+59
+00:03:29,400 --> 00:03:33,481
 with time to find another partner or make a new plan.
 

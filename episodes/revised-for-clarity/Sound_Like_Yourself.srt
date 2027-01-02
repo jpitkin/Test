@@ -1,176 +1,188 @@
 1
-00:00:00,460 --> 00:00:02,860
+00:00:00,460 --> 00:00:02,780
 Sound Like Yourself
 
 2
-00:00:02,860 --> 00:00:06,780
-Copying can teach you what you do best
+00:00:02,780 --> 00:00:06,380
+Your best work won’t be a copy
 
 3
-00:00:06,780 --> 00:00:11,580
+00:00:06,380 --> 00:00:11,180
 “Be yourself; no base imitator of another, but your best self.
 
 4
-00:00:11,580 --> 00:00:14,380
+00:00:11,180 --> 00:00:14,060
 There is something which you can do better than another.
 
 5
-00:00:14,380 --> 00:00:18,260
+00:00:14,060 --> 00:00:17,800
 Listen to the inward voice and bravely obey that.
 
 6
-00:00:18,260 --> 00:00:22,260
+00:00:17,800 --> 00:00:21,880
 Do the things at which you are great, not what you were never made for.”
 
 7
-00:00:22,260 --> 00:00:24,660
+00:00:21,880 --> 00:00:24,280
 Ralph Waldo Emerson
 
 8
-00:00:24,660 --> 00:00:26,900
+00:00:24,280 --> 00:00:26,520
 The quote is an exhortation.
 
 9
-00:00:26,900 --> 00:00:31,540
+00:00:26,520 --> 00:00:31,080
 It urges you to do your own best work instead of copying someone else’s.
 
 10
-00:00:31,540 --> 00:00:35,160
-The word “base” here means unworthy.
+00:00:31,080 --> 00:00:35,740
+The word “base” here means inferior or unworthy.
 
 11
-00:00:35,160 --> 00:00:38,840
+00:00:35,740 --> 00:00:39,500
 You have abilities that other people don’t have in the same measure.
 
 12
-00:00:38,840 --> 00:00:43,160
-When you copy another person’s work, you put those abilities aside,
+00:00:39,500 --> 00:00:43,500
+When you copy another person’s work, you neglect those abilities,
 
 13
-00:00:43,160 --> 00:00:46,520
+00:00:43,500 --> 00:00:46,860
 and the copy is rarely as good as the original.
 
 14
-00:00:46,520 --> 00:00:50,600
-You are more likely to do your best work when you notice what you do well,
+00:00:46,860 --> 00:00:51,020
+You are more likely to excel when you identify what you do well,
 
 15
-00:00:50,600 --> 00:00:54,140
-trust your own judgment and put your effort there.
+00:00:51,020 --> 00:00:55,120
+trust your own judgment and concentrate your effort there.
 
 16
-00:00:54,140 --> 00:00:57,500
+00:00:55,120 --> 00:00:58,400
 But when you are starting out, you may not know what you do best.
 
 17
-00:00:57,500 --> 00:00:59,660
+00:00:58,400 --> 00:01:00,640
 Copying is one way to learn.
 
 18
-00:00:59,660 --> 00:01:05,820
+00:01:00,640 --> 00:01:06,640
 An art student copies a master’s drawing, and a new cook follows a grandmother’s recipe.
 
 19
-00:01:05,820 --> 00:01:07,740
+00:01:06,640 --> 00:01:08,640
 Copying teaches skill.
 
 20
-00:01:07,740 --> 00:01:13,420
-Later, the places where you want to do the work differently can show you what is your own.
+00:01:08,640 --> 00:01:12,080
+Later, when you find yourself wanting to do the work differently,
 
 21
-00:01:13,420 --> 00:01:18,620
-Learn by copying the people you admire, then do the work that is your own.
+00:01:12,080 --> 00:01:14,700
+you begin to discover your own style.
 
 22
-00:01:18,620 --> 00:01:23,580
-What do you do differently from the person who taught you the most?
+00:01:14,700 --> 00:01:17,900
+Copy other people only while you are learning.
 
 23
-00:01:23,580 --> 00:01:25,260
-What’s There
+00:01:17,900 --> 00:01:21,100
+Then do what you do best, in your own way.
 
 24
-00:01:25,260 --> 00:01:29,020
-An imitator is measured against the person being copied.
+00:01:21,100 --> 00:01:26,060
+What do you do differently from the person who taught you the most?
 
 25
-00:01:29,020 --> 00:01:33,640
-However skilled the copy may be, people already have the original.
+00:01:26,060 --> 00:01:27,740
+What’s There
 
 26
-00:01:33,640 --> 00:01:38,520
-When you do the work in your own way, you give people a reason to come to you.
+00:01:27,740 --> 00:01:31,500
+An imitator is measured against the person being copied.
 
 27
-00:01:38,520 --> 00:01:43,640
-Ray Charles began his career singing like Nat King Cole, and he became good at it.
+00:01:31,500 --> 00:01:36,100
+However skilled the copy may be, people already have the original.
 
 28
-00:01:43,640 --> 00:01:48,200
-But he noticed that people told him he sounded like Cole and didn’t know his name.
+00:01:36,100 --> 00:01:41,060
+When you do the work in your own way, you give people a reason to come to you.
 
 29
-00:01:48,200 --> 00:01:54,520
-He remembered his mother’s advice, “Be yourself, boy,” and began to sing in his own voice.
+00:01:41,060 --> 00:01:45,140
+Ray Charles began his career by imitating Nat King Cole,
 
 30
-00:01:54,520 --> 00:02:01,640
-In 1954 he recorded “I Got a Woman,” which set a gospel sound to words about romance.
+00:01:45,140 --> 00:01:48,180
+and he did it skillfully enough to find work.
 
 31
-00:02:01,640 --> 00:02:05,800
-The next year it became his first national hit.
+00:01:48,180 --> 00:01:53,660
+But he noticed that people told him he sounded like Cole and didn’t know his name.
 
 32
-00:02:05,800 --> 00:02:07,320
-What’s More
+00:01:53,660 --> 00:01:57,180
+He remembered that his mother had always told him to be himself,
 
 33
-00:02:07,320 --> 00:02:12,160
-To copy a piece of work closely, you have to notice how it was made.
+00:01:57,180 --> 00:01:59,980
+and he began to sing in his own voice.
 
 34
-00:02:12,160 --> 00:02:16,640
-You also find out which parts come easily to you and which parts don’t.
+00:01:59,980 --> 00:02:07,820
+In 1954 he recorded “I Got a Woman,” which set a gospel sound to words about romance.
 
 35
-00:02:16,640 --> 00:02:19,280
-That is hard to know before you try.
+00:02:07,820 --> 00:02:13,960
+The next year it became his first number one song on the rhythm and blues chart.
 
 36
-00:02:19,280 --> 00:02:22,480
-Almost any skill feels awkward in the first month,
+00:02:13,960 --> 00:02:15,400
+What’s More
 
 37
-00:02:22,480 --> 00:02:26,560
-so it is too soon to decide what you were not made to do.
+00:02:15,400 --> 00:02:20,040
+To copy a piece of work closely, you have to notice how it was made.
 
 38
-00:02:26,560 --> 00:02:31,320
-Say you want to write songs, and you are determined not to copy anyone.
+00:02:20,040 --> 00:02:24,520
+You also discover which parts come easily to you and which don’t.
 
 39
-00:02:31,320 --> 00:02:36,520
-You write ten, all with the same three chords, because those are the chords you know.
+00:02:24,520 --> 00:02:30,440
+Almost any skill feels awkward in the first month, so don’t judge your talent too soon.
 
 40
-00:02:36,520 --> 00:02:39,800
-By spring you decide you were not made for songwriting,
+00:02:30,440 --> 00:02:34,780
+Say you want to make quilts, and you are determined not to copy anyone.
 
 41
-00:02:39,800 --> 00:02:42,280
-and you put the guitar in the closet.
+00:02:34,780 --> 00:02:37,820
+You make four small ones, all in plain squares,
 
 42
-00:02:42,280 --> 00:02:44,760
-Your neighbor started the same week.
+00:02:37,820 --> 00:02:41,660
+because squares are the only shape you know how to piece together.
 
 43
-00:02:44,760 --> 00:02:47,940
-She is still learning her favorite singer’s songs,
+00:02:41,660 --> 00:02:45,180
+By spring you decide that you were not made for quilting,
 
 44
-00:02:47,940 --> 00:02:52,394
-and last night she changed the ending of one because she liked hers better.
+00:02:45,180 --> 00:02:47,580
+and you put the fabric in the closet.
+
+45
+00:02:47,580 --> 00:02:50,040
+Your neighbor started the same week.
+
+46
+00:02:50,040 --> 00:02:52,440
+She is still following her aunt’s patterns,
+
+47
+00:02:52,440 --> 00:02:57,807
+and last night she redesigned a border because she wanted it to look like her own garden.
 
